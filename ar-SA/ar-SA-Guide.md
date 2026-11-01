@@ -1,8 +1,8 @@
-[🌐 Languages / Langues](https://github.com/overthetop78/GW-GUI/wiki/Home)
+[🌐 Languages / Langues](https://github.com/overthetop78/Retro-Media-Lab/wiki/Home)
 
-# دليل المستخدم GW GUI
+# دليل المستخدم Retro Media Lab
 
-GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة وكتابتها وتحويلها وفحصها ومحاكاتها. يمكنه التحكم في أجهزة Greaseweazle، والعمل مع ملفات صور الأقراص من خلال محركه الداخلي، وتشغيل تكوينات الأجهزة المُحاكاة المحفوظة.
+Retro Media Lab هو تطبيق Windows لقراءة صور الأقراص المرنة وكتابتها وتحويلها وفحصها ومحاكاتها. يمكنه التحكم في أجهزة Greaseweazle، والعمل مع ملفات صور الأقراص من خلال محركه الداخلي، وتشغيل تكوينات الأجهزة المُحاكاة المحفوظة.
 
 يصف هذا الدليل الواجهة الإنجليزية الموضحة في الإصدار الحالي من التطبيق. تم كتابته كمصدر لدليل المستخدم القابل للطباعة: توضح لقطات الشاشة عناصر التحكم، بينما يشرح النص المحيط ما يجب اختياره، ولماذا تختاره، وكيفية التحقق من النتيجة.
 
@@ -10,7 +10,7 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 ### كيفية استخدام هذا الدليل
 
-إذا كانت هذه هي المرة الأولى التي تستخدم فيها GW GUI، فأكمل [البدء](#getting-started)، ثم اتبع [قراءة قرص](#reading-a-disk). إذا تم تكوين التطبيق بالفعل، فانتقل مباشرة إلى الفصل الخاص بالعملية التي تريد تنفيذها. تعمل فصول الخيارات كمرجع عندما يطلب منك أحد الإجراءات تغيير محرك الأقراص أو المحرك أو ملف التعريف أو إعداد الجهاز الذي تمت محاكاته.
+إذا كانت هذه هي المرة الأولى التي تستخدم فيها Retro Media Lab، فأكمل [البدء](#getting-started)، ثم اتبع [قراءة قرص](#reading-a-disk). إذا تم تكوين التطبيق بالفعل، فانتقل مباشرة إلى الفصل الخاص بالعملية التي تريد تنفيذها. تعمل فصول الخيارات كمرجع عندما يطلب منك أحد الإجراءات تغيير محرك الأقراص أو المحرك أو ملف التعريف أو إعداد الجهاز الذي تمت محاكاته.
 
 تظهر أسماء الواجهات بخط **غامق**. يتم عرض أسماء الملفات والمسارات والأوامر والقيم الحرفية كـ `code`. ملاحظات تشرح السلوك الطبيعي. تحدد التحذيرات العمليات التي قد تغير القرص أو وحدة التحكم أو التكوين المخزن.
 
@@ -40,7 +40,7 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 ## فهم سير العمل
 
-يفصل GW GUI عمليات القرص الفعلي عن عمليات ملفات الصور:
+يفصل Retro Media Lab عمليات القرص الفعلي عن عمليات ملفات الصور:
 
 | الهدف | الإدخال | الإخراج | الصفحة الموصى بها |
 |---|---|---|---|
@@ -63,7 +63,7 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 - مسار تم تكوينه إلى `gw.exe` عند استخدام محرك Greaseweazle Host Tools.
 - ملفات ROM التي تم الحصول عليها بشكل قانوني عندما يتطلبها الجهاز الذي تمت محاكاته.
 
-يتحقق التطبيق من وقت تشغيل .NET المطلوب عند بدء التشغيل. إذا كان مفقودًا، فاتبع مطالبة التثبيت، ثم أعد تشغيل GW GUI.
+يتحقق التطبيق من وقت تشغيل .NET المطلوب عند بدء التشغيل. إذا كان مفقودًا، فاتبع مطالبة التثبيت، ثم أعد تشغيل Retro Media Lab.
 
 ### قبل توصيل الأجهزة
 
@@ -75,11 +75,11 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 4. تأكد من أن حجم محرك الأقراص وكثافته يتطابقان مع القرص.
 5. حماية القرص المصدر من الكتابة عندما يكون ذلك ممكنًا.
 
-لا يمكن لـ GW GUI منع الأضرار الناجمة عن الكابلات غير الصحيحة، أو الطاقة غير المناسبة، أو محرك الأقراص غير الآمن ميكانيكيًا. اختبر الأجهزة غير المألوفة باستخدام قرص مستهلك أولاً.
+لا يمكن لـ Retro Media Lab منع الأضرار الناجمة عن الكابلات غير الصحيحة، أو الطاقة غير المناسبة، أو محرك الأقراص غير الآمن ميكانيكيًا. اختبر الأجهزة غير المألوفة باستخدام قرص مستهلك أولاً.
 
 ### الإطلاق الأول
 
-1. افتح `gwgui.exe`.
+1. افتح `retromedialab.exe`.
 2. افتح **الخيارات**.
 3. في **وحدات التحكم ومحركات الأقراص**، ابحث عن وحدة التحكم وقم بتكوين محرك الأقراص.
 4. تحقق أو حدد المسار إلى `gw.exe`.
@@ -92,7 +92,7 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 ### اختيار المحرك
 
-يمكن لـ GW GUI الكشف عن أكثر من تطبيق لبعض العمليات. يستدعي المحرك **Greaseweazle Host Tools** `gw.exe` الذي تم تكوينه؛ يتعامل محرك GW GUI الداخلي مع العمليات المدعومة داخل التطبيق. اختيار المحرك واضح ومستقل للقراءة والكتابة والتحويل وDisk Explorer. إذا كانت العملية غير مدعومة من قبل المحرك المحدد، يقوم GW GUI بالإبلاغ عن هذه الحالة بدلاً من تغيير المحركات تلقائيًا.
+يمكن لـ Retro Media Lab الكشف عن أكثر من تطبيق لبعض العمليات. يستدعي المحرك **Greaseweazle Host Tools** `gw.exe` الذي تم تكوينه؛ يتعامل محرك Retro Media Lab الداخلي مع العمليات المدعومة داخل التطبيق. اختيار المحرك واضح ومستقل للقراءة والكتابة والتحويل وDisk Explorer. إذا كانت العملية غير مدعومة من قبل المحرك المحدد، يقوم Retro Media Lab بالإبلاغ عن هذه الحالة بدلاً من تغيير المحركات تلقائيًا.
 
 ## النافذة الرئيسية
 
@@ -129,7 +129,7 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 افتح علامة التبويب **قراءة** لالتقاط قرص مرن فعلي كصورة.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-read-en.png" alt="علامة تبويب القراءة" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-read-en.png" alt="علامة تبويب القراءة" width="78%"></p>
 
 ### الإجراء الأساسي
 
@@ -186,7 +186,7 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 افتح علامة التبويب **الكتابة** لكتابة صورة موجودة على قرص مرن فعلي.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-write-en.png" alt="علامة تبويب الكتابة" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-write-en.png" alt="علامة تبويب الكتابة" width="78%"></p>
 
 ### الإجراء الأساسي
 
@@ -225,7 +225,7 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 تعمل علامة التبويب **التحويل** على تحويل الصورة المصدر إلى تنسيق وجهة واحد أو أكثر.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-conversion-en.png" alt="علامة تبويب التحويل" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-conversion-en.png" alt="علامة تبويب التحويل" width="78%"></p>
 
 ### الإجراء الأساسي
 
@@ -263,7 +263,7 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 تعرض علامة التبويب **التصور** بنية الصورة وتوزيع بياناتها.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-visualization-en.png" alt="علامة تبويب التصور" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-visualization-en.png" alt="علامة تبويب التصور" width="78%"></p>
 
 1. انقر **فتح صورة قرص**.
 2. احتفظ بتمكين **الاكتشاف التلقائي**، أو حدد الجهاز وقم بالتنسيق يدويًا.
@@ -292,7 +292,7 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 تقوم علامة التبويب **Disk Explorer** باستعراض صور القرص المدعومة كتسلسل هرمي للملفات.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-disk-explorer-en.png" alt="علامة تبويب مستكشف الأقراص" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-disk-explorer-en.png" alt="علامة تبويب مستكشف الأقراص" width="78%"></p>
 
 1. افتح صورة موجودة أو اقرأ قرصًا.
 2. حافظ على تمكين **الاكتشاف التلقائي** إلا إذا كنت بحاجة إلى فرض جهاز أو تنسيق.
@@ -316,7 +316,7 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 تقوم علامة التبويب **الأدوات** بتجميع عمليات الصيانة Greaseweazle.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-tools-en.png" alt="علامة تبويب الأدوات" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-tools-en.png" alt="علامة تبويب الأدوات" width="78%"></p>
 
 حدد أمرًا من القائمة الموجودة على اليسار، وراجع معلماته، ثم انقر فوق **تنفيذ**. يجب عدم استخدام الأوامر المدمرة أو أوامر تغيير الأجهزة إلا بعد التحقق من وحدة التحكم ومحرك الأقراص المحددين.
 
@@ -330,7 +330,7 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 تسرد علامة التبويب **المحاكاة** التكوينات المحفوظة. حدد واحدًا وانقر فوق **فتح**. تظهر كل آلة قيد التشغيل في علامة التبويب الخاصة بها.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-emulation-welcome-en.png" alt="شاشة ترحيب المحاكاة" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-emulation-welcome-en.png" alt="شاشة ترحيب المحاكاة" width="78%"></p>
 
 قم بإنشاء الأجهزة وتحريرها في **Options > Emulation > Configurations** و **Options > Emulation > Amiga**.
 
@@ -338,7 +338,7 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 ### ضوابط تشغيل الآلة
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-emulation-running-en.png" alt="جهاز محاكى قيد التشغيل" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-emulation-running-en.png" alt="جهاز محاكى قيد التشغيل" width="78%"></p>
 
 يوفر شريط أدوات الجهاز قيد التشغيل عناصر التحكم في الطاقة والإيقاف المؤقت وإعادة التعيين وحالة الحفظ وحالة التحميل والالتقاط والعرض. ويظهر أيضًا:
 
@@ -379,7 +379,7 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 ### عام
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-general-en.png" alt="الخيارات العامة" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-general-en.png" alt="الخيارات العامة" width="72%"></p>
 
 تحتوي علامة التبويب **عام** على:
 
@@ -395,7 +395,7 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 ### سجلات
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-logs-en.png" alt="خيارات السجل" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-logs-en.png" alt="خيارات السجل" width="72%"></p>
 
 يمكن تكوين التسجيل بشكل مستقل لكل عملية. بالنسبة لكل فئة، اختر ما إذا كنت تريد حفظ السجلات أم لا، وقم بتعيين الحد الأقصى لحجم الملف، وقرر ما إذا كان يجب الاحتفاظ بالسجلات السابقة أم لا. حجم `0` يعني غير محدود. **فتح المجلد** يفتح دليل السجل الحالي.
 
@@ -403,7 +403,7 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 ### وحدات التحكم ومحركات الأقراص
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-controllers-and-drives-en.png" alt="وحدات التحكم ومحركات الأقراص" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-controllers-and-drives-en.png" alt="وحدات التحكم ومحركات الأقراص" width="72%"></p>
 
 استخدم علامة التبويب هذه من أجل:
 
@@ -433,15 +433,15 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 ### محركات
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-engines-en.png" alt="اختيار المحرك" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-engines-en.png" alt="اختيار المحرك" width="72%"></p>
 
-اختر المحرك بشكل مستقل للقراءة والكتابة والتحويل وDisk Explorer. يتم استخدام المحرك المحدد بشكل صارم: إذا لم يتمكن من تنفيذ العملية المطلوبة، فإن GW GUI يبلغ عن القيد بدلاً من تبديل المحركات بصمت.
+اختر المحرك بشكل مستقل للقراءة والكتابة والتحويل وDisk Explorer. يتم استخدام المحرك المحدد بشكل صارم: إذا لم يتمكن من تنفيذ العملية المطلوبة، فإن Retro Media Lab يبلغ عن القيد بدلاً من تبديل المحركات بصمت.
 
 هذا الاستقلال مقصود. على سبيل المثال، قد تستخدم القراءات الفعلية Greaseweazle Host Tools بينما يستخدم تحويل الصور واستكشافها المحرك الداخلي. قم بتسجيل اختيارات المحرك في ملف تعريف أو مذكرة مشروع عندما تكون إمكانية التكرار مهمة.
 
 ### الملفات الشخصية
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-profiles-en.png" alt="ملفات التعريف" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-profiles-en.png" alt="ملفات التعريف" width="72%"></p>
 
 تقوم ملفات التعريف بتخزين الإعدادات القابلة لإعادة الاستخدام لعمليات القراءة والكتابة والتحويل. حدد الفئة ذات الصلة لإدارة ملفات التعريف الخاصة بها. يتم عرض ملف التعريف المحدد في شريط الحالة بالنافذة الرئيسية وفي شاشات التشغيل.
 
@@ -453,7 +453,7 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 ### مجلدات المحاكاة العامة
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-general-en.png" alt="خيارات المحاكاة العامة" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-general-en.png" alt="خيارات المحاكاة العامة" width="72%"></p>
 
 قم بتعيين مجلد تخزين المحاكاة المشترك والمجلدات الافتراضية للالتقاطات والحالات المحفوظة. **فتح المجلد** يفتح الموقع المشترك في File Explorer.
 
@@ -461,7 +461,7 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 ### الاختصارات العالمية
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-shortcuts-en.png" alt="اختصارات المحاكاة" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-shortcuts-en.png" alt="اختصارات المحاكاة" width="72%"></p>
 
 ابحث عن إجراء أو تعيين مفتاح، وقم بتعيين الاختصارات أو إزالتها، واستعادة الإعدادات الافتراضية، ومسح التعارضات. يحدد عمود الحالة التعيينات الصالحة والمتضاربة.
 
@@ -469,7 +469,7 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 ### التكوينات المحفوظة
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-configurations-en.png" alt="تكوينات المحاكاة المحفوظة" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-configurations-en.png" alt="تكوينات المحاكاة المحفوظة" width="72%"></p>
 
 تسرد هذه الصفحة الأجهزة المحفوظة. حدد التكوين لتحريره في علامة التبويب **Amiga**. يمكنك تحديث القائمة أو حذف التكوين المحدد.
 
@@ -481,7 +481,7 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 ### عام
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-general-en.png" alt="إعدادات Amiga العامة" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-general-en.png" alt="إعدادات Amiga العامة" width="72%"></p>
 
 اختر طراز Amiga، واحفظ التكوين، ثم قم بتثبيت إصدار المحاكي أو استبداله، وحدد المجلدات الافتراضية للأقراص الثابتة والوسائط الأخرى. **إصدارات البحث** تستعلم عن مصدر إصدار المحاكي الرسمي.
 
@@ -489,7 +489,7 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 ### CPU
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-cpu-en.png" alt="إعدادات معالج Amiga" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-cpu-en.png" alt="إعدادات معالج Amiga" width="72%"></p>
 
 تعرض صفحة CPU المعالج الذي تم تحديده بواسطة طراز الجهاز وتوفر دقة متوافقة وخيارات FPU والسرعة. تظل الخيارات التي لا تنطبق على النموذج المحدد معطلة.
 
@@ -502,7 +502,7 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 ### RAM
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-ram-en.png" alt="إعدادات ذاكرة Amiga" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-ram-en.png" alt="إعدادات ذاكرة Amiga" width="72%"></p>
 
 قم بتكوين Chip RAM، وSlow RAM، وFast RAM، وذاكرة التوسعة المدعومة. تشرح رسائل التوافق القيود المفروضة على الجهاز المحدد، ويتم عرض إجمالي الذاكرة التي تم تكوينها في الأسفل.
 
@@ -510,17 +510,17 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 ### ROM
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-rom-en.png" alt="إعدادات ROM في Amiga" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-rom-en.png" alt="إعدادات ROM في Amiga" width="72%"></p>
 
 حدد نظام Kickstart ROM ومفتاح ROM الاختياري الممتد ومفتاح ROM. تعرض قائمة ROM المكتشفة الأسماء والمراجعات والتوافق مع النموذج المحدد. حدد ROM الذي تم اكتشافه وانقر فوق **استخدام**، أو استعرض للوصول إلى ملف يدويًا.
 
-لا يتم توفير ملفات ROM بواسطة GW GUI. استخدم ROM المسموح لك قانونًا باستخدامه.
+لا يتم توفير ملفات ROM بواسطة Retro Media Lab. استخدم ROM المسموح لك قانونًا باستخدامه.
 
 تُفضل القائمة المكتشفة على التخمين من اسم الملف: فهي تُبلغ عن هوية ومراجعة ROM وتقيم التوافق مع النموذج المحدد. **متوافق** هو الاختيار الطبيعي؛ **متوافق جزئيًا** يشير إلى أن ROM قد يتم تشغيله ولكنه لا يتطابق تمامًا مع الجهاز. **التحديث** يعيد فحص مواقع ROM التي تم تكوينها. **الاستخدام** يعين ROM المحدد والمكتشف للتكوين.
 
 ### فيديو
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-video-en.png" alt="إعدادات فيديو Amiga" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-video-en.png" alt="إعدادات فيديو Amiga" width="72%"></p>
 
 قم بتكوين معيار الفيديو، ونسبة العرض إلى الارتفاع، والدقة، ووضع الخط، واقتصاص الحدود، والعارض، وعمق الألوان، وتخطي الإطار، وغاما، وتثبيت الوميض. تتوفر إعدادات مجموعة الشرائح الإضافية في أسفل الصفحة عندما يدعمها الطراز المحدد.
 
@@ -541,7 +541,7 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 ### صوتي
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-audio-en.png" alt="إعدادات صوت Amiga" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-audio-en.png" alt="إعدادات صوت Amiga" width="72%"></p>
 
 قم بتمكين الصوت أو تعطيله، واختر جهاز الإخراج وزمن الوصول، ثم قم بتكوين الاستيفاء، وتصفية Amiga، ونوع المرشح، وفصل الاستريو، وصوت محرك الأقراص المرنة، وحجم صوت القرص المضغوط.
 
@@ -549,7 +549,7 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 ### تخزين
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-storage-en.png" alt="إعدادات تخزين Amiga" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-storage-en.png" alt="إعدادات تخزين Amiga" width="72%"></p>
 
 تسرد صفحة التخزين معرفات الأجهزة وأنواعها ونماذجها والوسائط المرتبطة بها والإجراءات المتاحة. قم بإضافة الأجهزة أو تكوينها أو إزالتها هنا. يمكن إدخال الأقراص المرنة والأقراص المضغوطة أو استبدالها مباشرةً من جهاز قيد التشغيل.
 
@@ -557,7 +557,7 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 ### لوحة المفاتيح
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-keyboard-en.png" alt="إعدادات لوحة مفاتيح Amiga" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-keyboard-en.png" alt="إعدادات لوحة مفاتيح Amiga" width="72%"></p>
 
 ابحث عن مفاتيح Amiga وتعيينات المضيف، أو قم بتعيين مفاتيح جديدة، أو إزالة التعيينات، أو استعادة الإعدادات الافتراضية، أو مسح التعارضات. يوضح عمود الحالة ما إذا كان كل تعيين صالحًا أم لا.
 
@@ -565,7 +565,7 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 ### الفأر
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-mouse-en.png" alt="إعدادات فأرة Amiga" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-mouse-en.png" alt="إعدادات فأرة Amiga" width="72%"></p>
 
 قم بتعيين سرعة الماوس الفعلية، واختر العصا التناظرية التي تتحكم في الماوس، واضبط المنطقة الميتة التناظرية والسرعة، وقم بتكوين تعيينات إجراءات الماوس. استعادة الإعدادات الافتراضية أو مسح تعارضات التعيين عند الضرورة.
 
@@ -573,7 +573,7 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 ### وحدات التحكم
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-controllers-en.png" alt="إعدادات وحدات تحكم Amiga" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-controllers-en.png" alt="إعدادات وحدات تحكم Amiga" width="72%"></p>
 
 اكتشف وحدات التحكم المتصلة، وقم بتعيين الأجهزة وأنواع وحدات التحكم لمنافذ Amiga، وقم بتكوين تعيينات وحدات التحكم وإعدادات التشغيل التوربيني. تعتمد الاختيارات المتاحة على الأجهزة المكتشفة والجهاز المحدد.
 
@@ -585,15 +585,15 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 ### معلومات وحدة التحكم
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-controller-information-en.png" alt="معلومات وحدة التحكم" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-controller-information-en.png" alt="معلومات وحدة التحكم" width="62%"></p>
 
 يعرض المعلومات التي أبلغت عنها وحدة التحكم المحددة. قم بتوسيع **الإخراج الأولي** عندما تحتاج إلى استجابة الأمر الكاملة.
 
-استخدم هذا كأمر التشخيص الأول. تؤكد الاستجابة الناجحة أن GW GUI يمكنه بدء تشغيل أدوات المضيف المكونة القابلة للتنفيذ والتواصل مع الجهاز المحدد. قم بتسجيل معلومات البرامج الثابتة والأجهزة قبل إجراء التحديث.
+استخدم هذا كأمر التشخيص الأول. تؤكد الاستجابة الناجحة أن Retro Media Lab يمكنه بدء تشغيل أدوات المضيف المكونة القابلة للتنفيذ والتواصل مع الجهاز المحدد. قم بتسجيل معلومات البرامج الثابتة والأجهزة قبل إجراء التحديث.
 
 ### عرض النطاق الترددي USB
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-usb-bandwidth-en.png" alt="عرض نطاق USB" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-usb-bandwidth-en.png" alt="عرض نطاق USB" width="62%"></p>
 
 يقيس عرض النطاق الترددي للاتصالات USB المتاح. استخدمه لتشخيص عمليات النقل غير المستقرة أو اتصال USB غير المناسب.
 
@@ -601,7 +601,7 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 ### سرعة القيادة
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-drive-speed-en.png" alt="سرعة محرك الأقراص" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-drive-speed-en.png" alt="سرعة محرك الأقراص" width="62%"></p>
 
 يقيس سرعة دوران محرك الأقراص. قم بزيادة عدد القياسات عندما تحتاج إلى نتيجة أكثر تمثيلاً.
 
@@ -609,7 +609,7 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 ### تسعى الرأس
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-seek-head-en.png" alt="تحريك الرأس" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-seek-head-en.png" alt="تحريك الرأس" width="62%"></p>
 
 ينقل رأس محرك الأقراص إلى الأسطوانة المحددة. **السماح للأسطوانات القصوى** يسمح بوضعيات مقيدة بشكل طبيعي، و**الحفاظ على المحرك نشطًا** يترك المحرك قيد التشغيل أثناء التشغيل. استخدم المواضع المتطرفة فقط عندما يتطلبها إجراء الجهاز بشكل صريح.
 
@@ -617,7 +617,7 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 ### تشخيص محاذاة محرك الأقراص
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-drive-alignment-en.png" alt="تشخيص محاذاة محرك الأقراص" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-drive-alignment-en.png" alt="تشخيص محاذاة محرك الأقراص" width="62%"></p>
 
 يقوم بتشغيل القراءات المتكررة لتحليل محاذاة محرك الأقراص. وهو يدعم اختيار المسار، وعدد الثورات والقراءة، وتنسيق فك التشفير، والتدفق الخام، والفهرس، والسرعة، وPLL، ودبوس الكثافة، والقطاع الصلب، وTG43، وخيارات البيانات العكسية. يتطلب عمل المحاذاة معرفة بالوسائط المرجعية المناسبة والأجهزة.
 
@@ -625,7 +625,7 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 ### دبابيس الأجهزة
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-hardware-pins-en.png" alt="أطراف الأجهزة" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-hardware-pins-en.png" alt="أطراف الأجهزة" width="62%"></p>
 
 يقرأ أو يغير دبوس وحدة التحكم المدعومة. حدد الدبوس، وقم بتمكين **تغيير الدبوس** فقط عند كتابة قيمة، وحدد **المستوى العالي** عندما يتطلب ذلك تشغيل الأجهزة المقصود.
 
@@ -633,7 +633,7 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 ### إعادة ضبط وحدة التحكم
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-reset-controller-en.png" alt="إعادة تعيين وحدة التحكم" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-reset-controller-en.png" alt="إعادة تعيين وحدة التحكم" width="62%"></p>
 
 إعادة ضبط وحدة التحكم Greaseweazle. استخدم هذا عندما يتم اكتشاف وحدة التحكم ولكنها لم تعد تستجيب بشكل طبيعي.
 
@@ -641,7 +641,7 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 ### التأخير
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-delays-en.png" alt="تأخيرات وحدة التحكم" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-delays-en.png" alt="تأخيرات وحدة التحكم" width="62%"></p>
 
 يقرأ أو يغير قيم توقيت وحدة التحكم، بما في ذلك التحديد، وخطوة الرأس، والتسوية، والمحرك، وإلغاء التحديد التلقائي، وتوقيت الكتابة، وتأخير قناع الفهرس. قم بتمكين القيم التي تنوي تعديلها فقط.
 
@@ -649,7 +649,7 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 ### البرامج الثابتة
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-firmware-en.png" alt="تحديث البرنامج الثابت" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-firmware-en.png" alt="تحديث البرنامج الثابت" width="62%"></p>
 
 تحديثات البرامج الثابتة لوحدة التحكم. تم وضع علامة واضحة على **تحديث أداة تحميل التشغيل** على أنها محفوفة بالمخاطر ويجب أن تظل معطلة ما لم يتطلب إجراء البرنامج الثابت الرسمي ذلك. لا تقم بفصل وحدة التحكم أثناء التحديث.
 
@@ -659,7 +659,7 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 افتح سجل العملية لفحص السجلات المحفوظة حسب العملية.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/operation-history-en.png" alt="سجل العمليات" width="68%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/operation-history-en.png" alt="سجل العمليات" width="68%"></p>
 
 حدد السجل الموجود على اليسار لعرض محتوياته. **تصدير** يحفظ نسخة للتشخيص أو الدعم. قد تحتوي المسارات وأسطر الأوامر على أسماء مجلدات شخصية، لذا قم بمراجعة السجلات المصدرة قبل مشاركتها.
 
@@ -673,7 +673,7 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 ## بيانات التطبيق والاستخدام المحمول
 
-يبقي GW GUI بيانات المستخدم منفصلة عن ثنائيات التطبيق. اعتمادًا على الحزمة والوضع المحددين، يتم تخزين الإعدادات والسجلات والأدوات التي تم تنزيلها ومكونات المحاكي واللقطات والحالات وتكوينات الجهاز إما في دليل `Data` للتطبيق أو في مواقع بيانات المستخدم التي تم تكوينها.
+يبقي Retro Media Lab بيانات المستخدم منفصلة عن ثنائيات التطبيق. اعتمادًا على الحزمة والوضع المحددين، يتم تخزين الإعدادات والسجلات والأدوات التي تم تنزيلها ومكونات المحاكي واللقطات والحالات وتكوينات الجهاز إما في دليل `Data` للتطبيق أو في مواقع بيانات المستخدم التي تم تكوينها.
 
 قبل استبدال التثبيت المحمول أو نقله، احتفظ بمجلد التطبيق الكامل معًا وقم بعمل نسخة احتياطية من المجلد `Data`. لا تقم بنقل الملفات الفردية من `lib`، لأن التطبيق يحل مكتباته الخاصة ومكتبات الطرف الثالث من تلك البنية.
 
@@ -762,7 +762,7 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 4. تحقق من حالة وحدة التحكم وتكوين محرك الأقراص.
 5. قم بتشغيل **معلومات وحدة التحكم** إذا نجح الكشف ولكن فشلت الأوامر.
 
-إذا لم يظهر بعد، فجرب منفذ وكابل USB مباشر آخر، ثم أعد المسح الضوئي. تحقق من Windows Device Manager بحثًا عن جهاز تسلسلي تم اكتشافه حديثًا. عادةً ما تشير وحدة التحكم المرئية لنظام التشغيل Windows ولكنها غائبة عن GW GUI إلى منفذ مشغول أو تكوين قديم أو مشكلة في أدوات المضيف؛ تشير وحدة التحكم الغائبة عن Windows إلى USB أو الطاقة أو برنامج التشغيل أو الأجهزة.
+إذا لم يظهر بعد، فجرب منفذ وكابل USB مباشر آخر، ثم أعد المسح الضوئي. تحقق من Windows Device Manager بحثًا عن جهاز تسلسلي تم اكتشافه حديثًا. عادةً ما تشير وحدة التحكم المرئية لنظام التشغيل Windows ولكنها غائبة عن Retro Media Lab إلى منفذ مشغول أو تكوين قديم أو مشكلة في أدوات المضيف؛ تشير وحدة التحكم الغائبة عن Windows إلى USB أو الطاقة أو برنامج التشغيل أو الأجهزة.
 
 ### لا يمكن العثور على `gw.exe`
 
@@ -772,7 +772,7 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 ### تستخدم إحدى العمليات المحرك الخطأ
 
-افتح **خيارات > المحركات** وتحقق من المحرك المخصص لهذه العملية بالضبط. GW GUI لا يعود بصمت إلى المحرك الآخر.
+افتح **خيارات > المحركات** وتحقق من المحرك المخصص لهذه العملية بالضبط. Retro Media Lab لا يعود بصمت إلى المحرك الآخر.
 
 إعدادات المحرك منفصلة: تغيير محرك التحويل لا يغير القراءة أو الكتابة أو Disk Explorer. أعد فتح العملية الفاشلة بعد حفظ الخيار وقم بتأكيد الأمر الذي تم إنشاؤه في وحدة التحكم.
 
@@ -815,7 +815,7 @@ GW GUI هو تطبيق Windows لقراءة صور الأقراص المرنة �
 
 ## مسرد
 
-| مصطلح | المعنى في GW GUI |
+| مصطلح | المعنى في Retro Media Lab |
 |---|---|
 | المراقب المالي | واجهة الأجهزة Greaseweazle متصلة عبر USB |
 | محرك | محرك الأقراص المرنة الفعلي المتصل بوحدة التحكم |

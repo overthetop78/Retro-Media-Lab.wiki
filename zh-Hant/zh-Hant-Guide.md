@@ -1,8 +1,8 @@
-[🌐 Languages / Langues](https://github.com/overthetop78/GW-GUI/wiki/Home)
+[🌐 Languages / Langues](https://github.com/overthetop78/Retro-Media-Lab/wiki/Home)
 
-# GW GUI 用戶指南
+# Retro Media Lab 用戶指南
 
-GW GUI 是一個用於讀取、寫作、轉換、檢查和模擬軟盤圖像的Windows應用程序。 它可以控制 Greaseweazle 硬件,通過其內部引擎與磁盤圖像文件合作,並運行保存的仿真機配置.
+Retro Media Lab 是一個用於讀取、寫作、轉換、檢查和模擬軟盤圖像的Windows應用程序。 它可以控制 Greaseweazle 硬件,通過其內部引擎與磁盤圖像文件合作,並運行保存的仿真機配置.
 
 本指南描述了當前版本應用程序中顯示的英語界面. 它被寫成可打印用戶手冊的來源:截圖說明了控制,而周圍的文本解釋了選擇什麼,爲什麼選擇,以及如何驗證結果.
 
@@ -10,7 +10,7 @@ GW GUI 是一個用於讀取、寫作、轉換、檢查和模擬軟盤圖像的W
 
 ### 如何使用此指南
 
-如果這是你第一次使用 GW GUI完整 [開始](#getting-started),然後跟隨 [讀取磁盤](#reading-a-disk)。如果應用程序已經配置,則直接跳轉到章節,用於您要執行的操作。 當程序要求您更改驅動器、引擎、配置文件或模擬機器設置時,選項章節可作爲參考。
+如果這是你第一次使用 Retro Media Lab完整 [開始](#getting-started),然後跟隨 [讀取磁盤](#reading-a-disk)。如果應用程序已經配置,則直接跳轉到章節,用於您要執行的操作。 當程序要求您更改驅動器、引擎、配置文件或模擬機器設置時,選項章節可作爲參考。
 
 界面名稱顯示於 **粗體**。文件名稱、路徑、命令和字面值顯示爲 `code`。註釋解釋正常行爲;警告顯示可能改變磁盤、控制器或存儲配置的操作。
 
@@ -40,7 +40,7 @@ GW GUI 是一個用於讀取、寫作、轉換、檢查和模擬軟盤圖像的W
 
 ## 瞭解工作流程
 
-GW GUI 從圖像文件操作中分離物理磁盤操作 :
+Retro Media Lab 從圖像文件操作中分離物理磁盤操作 :
 
 | 目標 | 投入 | 產出 | 建議頁 |
 |---|---|---|---|
@@ -63,7 +63,7 @@ GW GUI 從圖像文件操作中分離物理磁盤操作 :
 - 配置路徑到 `gw.exe` 當使用時 Greaseweazle Host Tools 發動機。
 - 合法獲得 ROM 當一個仿真機器需要時,文件。
 
-應用程序檢查啓動時所需的.NET運行時間。 如果丟失, 請跟隨安裝提示, 然後重新啓動 GW GUI.
+應用程序檢查啓動時所需的.NET運行時間。 如果丟失, 請跟隨安裝提示, 然後重新啓動 Retro Media Lab.
 
 ### 連接硬件前
 
@@ -75,11 +75,11 @@ GW GUI 從圖像文件操作中分離物理磁盤操作 :
 4. 確認驅動器大小和密度與磁盤相符 。
 5. 可能時寫入保護源盤 。
 
-GW GUI 無法防止不正確的電纜、不適當的電源或機械不安全驅動器造成的損壞。 先用消耗性磁盤測試不熟悉的硬件.
+Retro Media Lab 無法防止不正確的電纜、不適當的電源或機械不安全驅動器造成的損壞。 先用消耗性磁盤測試不熟悉的硬件.
 
 ### 第一次發射
 
-1. 打開 `gwgui.exe`.
+1. 打開 `retromedialab.exe`.
 2. 打開 **選項**.
 3. 單位 **控制器和驅動器**,掃描控制器並配置驅動器。
 4. 校驗或選擇路徑 `gw.exe`.
@@ -92,7 +92,7 @@ GW GUI 無法防止不正確的電纜、不適當的電源或機械不安全驅�
 
 ### 選擇引擎
 
-GW GUI 在一些業務中,可能暴露出不止一個執行。 該 **Greaseweazle Host Tools** 引擎引用配置 `gw.exe`; 內部 GW GUI 引擎處理器支持應用程序內部的操作。 對讀、寫、轉換和 Disk Explorer。如果一個操作被選中的引擎不支持, GW GUI 報告這種情況,而不是自動更改引擎。
+Retro Media Lab 在一些業務中,可能暴露出不止一個執行。 該 **Greaseweazle Host Tools** 引擎引用配置 `gw.exe`; 內部 Retro Media Lab 引擎處理器支持應用程序內部的操作。 對讀、寫、轉換和 Disk Explorer。如果一個操作被選中的引擎不支持, Retro Media Lab 報告這種情況,而不是自動更改引擎。
 
 ## 主窗口
 
@@ -129,7 +129,7 @@ GW GUI 在一些業務中,可能暴露出不止一個執行。 該 **Greaseweazl
 
 打開 **讀取** 選項卡,將物理軟盤顯示爲圖像。
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-read-en.png" alt="讀取標籤" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-read-en.png" alt="讀取標籤" width="78%"></p>
 
 ### 基本程序
 
@@ -186,7 +186,7 @@ A級 **簡介 ** 應用已保存的一組已讀參數。 僅在知道其中包�
 
 打開 **寫入** 選項卡,將已有圖像寫入物理軟盤。
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-write-en.png" alt="寫入標籤" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-write-en.png" alt="寫入標籤" width="78%"></p>
 
 ### 基本程序
 
@@ -225,7 +225,7 @@ A級 **簡介 ** 應用已保存的一組已讀參數。 僅在知道其中包�
 
 該 **改劃** 選項卡將源圖像轉換爲一個或多個目的格式。
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-conversion-en.png" alt="轉換標籤" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-conversion-en.png" alt="轉換標籤" width="78%"></p>
 
 ### 基本程序
 
@@ -263,7 +263,7 @@ A級 **簡介 ** 應用已保存的一組已讀參數。 僅在知道其中包�
 
 該 **可視化** 選項卡顯示圖像的結構和數據分佈。
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-visualization-en.png" alt="可視化標籤" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-visualization-en.png" alt="可視化標籤" width="78%"></p>
 
 1. 點擊 **打開磁盤映像**.
 2. 保留 **自動檢測** 啓用,或手動選擇機器和格式。
@@ -292,7 +292,7 @@ A級 **簡介 ** 應用已保存的一組已讀參數。 僅在知道其中包�
 
 該 **Disk Explorer** 選項卡瀏覽支持磁盤圖像爲文件等級。
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-disk-explorer-en.png" alt="Disk Explorer 選項卡" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-disk-explorer-en.png" alt="Disk Explorer 選項卡" width="78%"></p>
 
 1. 打開已有圖像或讀取磁盤。
 2. 保留 **自動檢測** 啓用,除非您需要強制使用機器或格式。
@@ -316,7 +316,7 @@ Disk Explorer 並不意味着每個原始軌道都被完全解碼。 使用卷�
 
 該 **工具** 選項卡組 Greaseweazle 維修業務。
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-tools-en.png" alt="工具標籤" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-tools-en.png" alt="工具標籤" width="78%"></p>
 
 從左邊的列表中選擇一個命令,審查其參數,然後單擊 **執行**。只有在驗證了選定的控制器和驅動器之後,纔可使用破壞或硬件改變命令。
 
@@ -330,7 +330,7 @@ Disk Explorer 並不意味着每個原始軌道都被完全解碼。 使用卷�
 
 該 **模擬 ** 選項卡列表已保存配置。 選擇一個並單擊 ** 打開**。每個運行的機器都出現在自己的標籤中。
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-emulation-welcome-en.png" alt="模擬歡迎屏幕" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-emulation-welcome-en.png" alt="模擬歡迎屏幕" width="78%"></p>
 
 在其中創建和編輯機器 **選項 > 模擬 > 配置 ** 和 ** 選項 > 模擬 > Amiga**.
 
@@ -338,7 +338,7 @@ Disk Explorer 並不意味着每個原始軌道都被完全解碼。 使用卷�
 
 ### 運行機器控制
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-emulation-running-en.png" alt="運行模擬機器" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-emulation-running-en.png" alt="運行模擬機器" width="78%"></p>
 
 運行機器工具欄提供功率,暫停,重置,保存狀態,負載狀態,捕獲,以及顯示控制. 它還顯示:
 
@@ -379,7 +379,7 @@ Disk Explorer 並不意味着每個原始軌道都被完全解碼。 使用卷�
 
 ### 常規
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-general-en.png" alt="一般選項" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-general-en.png" alt="一般選項" width="72%"></p>
 
 該 **常規** 選項卡包含:
 
@@ -395,7 +395,7 @@ Disk Explorer 並不意味着每個原始軌道都被完全解碼。 使用卷�
 
 ### 日誌
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-logs-en.png" alt="日誌選項" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-logs-en.png" alt="日誌選項" width="72%"></p>
 
 日誌可以爲每個操作獨立配置. 對於每個類別,選擇是否保存日誌,設置最大文件大小,並決定是否保留以前的日誌. 大小爲 `0` 意爲無限. **打開文件夾** 打開當前日誌目錄。
 
@@ -403,7 +403,7 @@ Disk Explorer 並不意味着每個原始軌道都被完全解碼。 使用卷�
 
 ### 控制器和驅動器
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-controllers-and-drives-en.png" alt="控制器和驅動器" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-controllers-and-drives-en.png" alt="控制器和驅動器" width="72%"></p>
 
 使用此標籤到 :
 
@@ -433,15 +433,15 @@ Disk Explorer 並不意味着每個原始軌道都被完全解碼。 使用卷�
 
 ### 發動機
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-engines-en.png" alt="選擇引擎" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-engines-en.png" alt="選擇引擎" width="72%"></p>
 
-獨立選擇讀、寫、轉換的引擎 Disk Explorer。所選引擎被嚴格使用:如果無法執行請求的操作, GW GUI 報告限制,而不是靜態切換引擎。
+獨立選擇讀、寫、轉換的引擎 Disk Explorer。所選引擎被嚴格使用:如果無法執行請求的操作, Retro Media Lab 報告限制,而不是靜態切換引擎。
 
 這種獨立性是故意的。 例如,物理讀取可能使用 Greaseweazle Host Tools 而圖像轉換和探索則使用內部引擎. 當可複製性重要時,在配置文件或項目註釋中記錄引擎選擇.
 
 ### 簡介
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-profiles-en.png" alt="簡介" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-profiles-en.png" alt="簡介" width="72%"></p>
 
 配置文件存儲用於讀、寫和轉換操作的可重用設置。 選擇管理其配置文件的相關類別。 在主窗口狀態欄和操作屏幕中顯示一個選中的配置 。
 
@@ -453,7 +453,7 @@ Disk Explorer 並不意味着每個原始軌道都被完全解碼。 使用卷�
 
 ### 常規仿真文件夾
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-general-en.png" alt="常規仿真選項" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-general-en.png" alt="常規仿真選項" width="72%"></p>
 
 設置共享仿真存儲文件夾和默認文件夾以獲取並保存狀態 。 **打開文件夾** 打開文件瀏覽器中的共享位置。
 
@@ -461,7 +461,7 @@ Disk Explorer 並不意味着每個原始軌道都被完全解碼。 使用卷�
 
 ### 全局快捷鍵
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-shortcuts-en.png" alt="模擬快捷鍵" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-shortcuts-en.png" alt="模擬快捷鍵" width="72%"></p>
 
 搜索動作或密鑰指派,指定或刪除快捷鍵,恢復默認,並清除衝突。 狀態欄列出有效和相互衝突的任務。
 
@@ -469,7 +469,7 @@ Disk Explorer 並不意味着每個原始軌道都被完全解碼。 使用卷�
 
 ### 已保存的配置
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-configurations-en.png" alt="保存的仿真配置" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-configurations-en.png" alt="保存的仿真配置" width="72%"></p>
 
 此頁面列出保存的機器 。 選擇要編輯的配置 **Amiga** 選項卡。 您可以刷新列表或刪除選中的配置 。
 
@@ -481,7 +481,7 @@ Disk Explorer 並不意味着每個原始軌道都被完全解碼。 使用卷�
 
 ### 常規
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-general-en.png" alt="Amiga 常規設置" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-general-en.png" alt="Amiga 常規設置" width="72%"></p>
 
 選擇 Amiga 模型,保存配置,安裝或替換模擬器版本,並定義硬盤和其他介質的默認文件夾. **搜索版本** 詢問官方仿真版源 。
 
@@ -489,7 +489,7 @@ Disk Explorer 並不意味着每個原始軌道都被完全解碼。 使用卷�
 
 ### CPU
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-cpu-en.png" alt="Amiga CPU 設置" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-cpu-en.png" alt="Amiga CPU 設置" width="72%"></p>
 
 該 CPU 頁面顯示機器模型所選擇的處理器並提供兼容的精確度, FPU和速度選擇。 不適用於選定模式的選項仍然禁用。
 
@@ -502,7 +502,7 @@ Disk Explorer 並不意味着每個原始軌道都被完全解碼。 使用卷�
 
 ### RAM
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-ram-en.png" alt="Amiga RAM 設置" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-ram-en.png" alt="Amiga RAM 設置" width="72%"></p>
 
 配置芯片 RAM慢點 RAM快捷 RAM,並支持擴展內存。 兼容性消息解釋對所選機器的限制,所配置的全部內存顯示在底部.
 
@@ -510,17 +510,17 @@ Disk Explorer 並不意味着每個原始軌道都被完全解碼。 使用卷�
 
 ### ROM
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-rom-en.png" alt="Amiga ROM 設置" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-rom-en.png" alt="Amiga ROM 設置" width="72%"></p>
 
 選擇系統 Kickstart ROM,可選擴展 ROM,以及 ROM 鍵。 檢測到的...ROM 列表顯示名稱、修訂和與選定模型的兼容性。 選擇檢測到的 ROM 並單擊 **使用**,或手動瀏覽文件。
 
-ROM 文件不由 GW GUI。使用法律允許使用的ROM。
+ROM 文件不由 Retro Media Lab。使用法律允許使用的ROM。
 
 檢測到的列表比從文件名猜測要好: 它報告 ROM 身份和修訂,並評價與選定模型的兼容性。 **兼容性 ** 是正常的選擇; ** 部分兼容 ** 表示 ROM 可能啓動但與機器不符 ** 刷新 ** 重新掃描配置 ROM 地點。 ** 使用** 指定選中檢測到的 ROM 到配置。
 
 ### 視頻
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-video-en.png" alt="Amiga 視頻設置" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-video-en.png" alt="Amiga 視頻設置" width="72%"></p>
 
 配置視頻標準、 寬度比、 分辨率、 線條模式、 邊框裁剪、 渲染器、 色彩深度、 框架跳過、 伽馬和 Flicker 修正 。 在所選模式的支持下,可在頁面下進一步提供其他芯片設置。
 
@@ -541,7 +541,7 @@ ROM 文件不由 GW GUI。使用法律允許使用的ROM。
 
 ### 音頻
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-audio-en.png" alt="Amiga 音頻設置" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-audio-en.png" alt="Amiga 音頻設置" width="72%"></p>
 
 啓用或禁用音頻,選擇輸出裝置和間隔,然後配置插件, Amiga 濾波,濾波類型,立體分離,軟盤驅動聲音,以及CD-audio音量.
 
@@ -549,7 +549,7 @@ ROM 文件不由 GW GUI。使用法律允許使用的ROM。
 
 ### 儲存
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-storage-en.png" alt="Amiga 存儲設置" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-storage-en.png" alt="Amiga 存儲設置" width="72%"></p>
 
 存儲頁面列出了設備標識符,類型,模型,關聯介質,以及可用的動作. 在此添加、 配置或刪除設備 。 軟盤和CD可以從運行中的機器直接插入或替換.
 
@@ -557,7 +557,7 @@ ROM 文件不由 GW GUI。使用法律允許使用的ROM。
 
 ### 鍵盤
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-keyboard-en.png" alt="Amiga 鍵盤設置" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-keyboard-en.png" alt="Amiga 鍵盤設置" width="72%"></p>
 
 搜索 Amiga 鍵和主機任務,指派新鍵,刪除映射,恢復默認值,或清除衝突。 狀態欄報告每項任務是否有效。
 
@@ -565,7 +565,7 @@ ROM 文件不由 GW GUI。使用法律允許使用的ROM。
 
 ### 鼠標
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-mouse-en.png" alt="Amiga 鼠標設置" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-mouse-en.png" alt="Amiga 鼠標設置" width="72%"></p>
 
 設定物理鼠標速度,選擇哪個模擬棒控制鼠標,調整模擬死區和速度,並配置鼠標動作映射. 必要時恢復默認或清除映射衝突。
 
@@ -573,7 +573,7 @@ ROM 文件不由 GW GUI。使用法律允許使用的ROM。
 
 ### 主計長
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-controllers-en.png" alt="Amiga 控制器設置" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-controllers-en.png" alt="Amiga 控制器設置" width="72%"></p>
 
 檢測連接控制器,指定設備和控制器類型 Amiga 端口,並配置控制器映射和渦輪起火設置。 可用的選擇取決於檢測到的硬件和選定的機器.
 
@@ -585,15 +585,15 @@ ROM 文件不由 GW GUI。使用法律允許使用的ROM。
 
 ### 主計長信息
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-controller-information-en.png" alt="主計長信息" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-controller-information-en.png" alt="主計長信息" width="62%"></p>
 
 顯示選定控制器報告的信息。 擴展 **原始輸出** 當您需要完整的命令響應時。
 
-將此作爲第一個診斷指令. 成功的對策證實: GW GUI 可以啓動已配置的主機工具可執行文件,並與所選設備通信。 在進行更新前記錄固件和硬件信息。
+將此作爲第一個診斷指令. 成功的對策證實: Retro Media Lab 可以啓動已配置的主機工具可執行文件,並與所選設備通信。 在進行更新前記錄固件和硬件信息。
 
 ### USB 帶寬
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-usb-bandwidth-en.png" alt="USB 帶寬" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-usb-bandwidth-en.png" alt="USB 帶寬" width="62%"></p>
 
 現有措施 USB 通信帶寬。 用它來診斷不穩定的轉移或者不合適 USB 連接。
 
@@ -601,7 +601,7 @@ ROM 文件不由 GW GUI。使用法律允許使用的ROM。
 
 ### 驅動速度
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-drive-speed-en.png" alt="驅動速度" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-drive-speed-en.png" alt="驅動速度" width="62%"></p>
 
 測量驅動旋轉速度. 需要更具代表性的結果時增加測量次數。
 
@@ -609,7 +609,7 @@ ROM 文件不由 GW GUI。使用法律允許使用的ROM。
 
 ### 查找頭
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-seek-head-en.png" alt="查找頭" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-seek-head-en.png" alt="查找頭" width="62%"></p>
 
 將驅動器頭移至選定的圓柱。 **允許極端圓柱形** * 通常允許擔任限制職務, **保持運動狀態** 在操作中離開發動機運行。 僅在硬件程序明確要求時使用極端位置.
 
@@ -617,7 +617,7 @@ ROM 文件不由 GW GUI。使用法律允許使用的ROM。
 
 ### 驅動對齊診斷
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-drive-alignment-en.png" alt="驅動對齊診斷" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-drive-alignment-en.png" alt="驅動對齊診斷" width="62%"></p>
 
 運行重複讀取驅動器對齊分析 。 它支持音軌選擇,革命和讀取計數,解碼格式,原始通量,索引,速度, PLL,密度平點,硬度, TG43和反向數據選項。 調整工作需要適當的參考媒體和硬件知識。
 
@@ -625,7 +625,7 @@ ROM 文件不由 GW GUI。使用法律允許使用的ROM。
 
 ### 硬件針
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-hardware-pins-en.png" alt="硬件針" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-hardware-pins-en.png" alt="硬件針" width="62%"></p>
 
 讀取或更改所支持的控制針。 選擇指針, 啓用 **更改標點 ** 僅在寫入一個值時,並選擇 ** 高級別** (b) 由預定的硬件操作要求。
 
@@ -633,7 +633,7 @@ ROM 文件不由 GW GUI。使用法律允許使用的ROM。
 
 ### 重置控制器
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-reset-controller-en.png" alt="重置控制器" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-reset-controller-en.png" alt="重置控制器" width="62%"></p>
 
 重新設置 Greaseweazle 控制器。 控制器。 當檢測到控制器但不再正常響應時使用此功能 。
 
@@ -641,7 +641,7 @@ ROM 文件不由 GW GUI。使用法律允許使用的ROM。
 
 ### 延遲
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-delays-en.png" alt="主計長延遲" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-delays-en.png" alt="主計長延遲" width="62%"></p>
 
 讀取或更改控制器計時值,包括選擇,頭步,結算,運動,自動解選,寫入計時,以及索引掩碼延遲. 只啓用要修改的值。
 
@@ -649,7 +649,7 @@ ROM 文件不由 GW GUI。使用法律允許使用的ROM。
 
 ### 固件
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-firmware-en.png" alt="固件更新" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-firmware-en.png" alt="固件更新" width="62%"></p>
 
 更新控制器固件 。 **更新卸載器** 明確標註爲有風險的,除非正式的固件程序要求,否則應保持殘疾狀態。 更新時不要斷開控制器 。
 
@@ -659,7 +659,7 @@ ROM 文件不由 GW GUI。使用法律允許使用的ROM。
 
 打開操作歷史以通過操作檢查保存的日誌 。
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/operation-history-en.png" alt="行動歷史" width="68%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/operation-history-en.png" alt="行動歷史" width="68%"></p>
 
 選擇左側顯示其內容的日誌。 **導出** 保存用於診斷或支持的副本。 路徑和命令行可能包含個人文件夾名稱,因此在共享前審查導出日誌.
 
@@ -673,7 +673,7 @@ ROM 文件不由 GW GUI。使用法律允許使用的ROM。
 
 ## 應用數據和便攜式使用
 
-GW GUI 保持用戶數據與應用程序二進制分離。 根據所選軟件包和模式,設置、日誌、下載工具、仿真器組件、捕獲、狀態和機器配置都存儲在應用程序中 `Data` 目錄或配置的用戶數據位置。
+Retro Media Lab 保持用戶數據與應用程序二進制分離。 根據所選軟件包和模式,設置、日誌、下載工具、仿真器組件、捕獲、狀態和機器配置都存儲在應用程序中 `Data` 目錄或配置的用戶數據位置。
 
 在替換或移動便攜式設備之前,請將完整的應用程序文件夾放在一起並備份 `Data` 文件夾。 不移動單個文件 `lib`,因爲應用程序從這個結構解決了自己的和第三方的庫.
 
@@ -762,7 +762,7 @@ GW GUI 保持用戶數據與應用程序二進制分離。 根據所選軟件包
 4. 驗證控制器狀態和驅動器配置 。
 5. 運行 **主計長信息** 如果檢測成功但命令失敗。
 
-如果還沒出現,再試一次 USB 端口和電纜,然後重新掃描。 檢查 Windows 設備管理器是否爲新檢測到的串行設備 。 一個可見於Windows但缺失的控制器 GW GUI 通常指向繁忙的端口、 stale 配置或主機工具問題; Windows 中缺失的控制器指向 USB動力 驅動器 或硬件
+如果還沒出現,再試一次 USB 端口和電纜,然後重新掃描。 檢查 Windows 設備管理器是否爲新檢測到的串行設備 。 一個可見於Windows但缺失的控制器 Retro Media Lab 通常指向繁忙的端口、 stale 配置或主機工具問題; Windows 中缺失的控制器指向 USB動力 驅動器 或硬件
 
 ### `gw.exe` 無法找到
 
@@ -772,7 +772,7 @@ GW GUI 保持用戶數據與應用程序二進制分離。 根據所選軟件包
 
 ### 操作使用錯誤的引擎
 
-打開 **選項 > 發動機** 並檢查分配的引擎 精確操作。 GW GUI 不默不作聲地回到另一引擎。
+打開 **選項 > 發動機** 並檢查分配的引擎 精確操作。 Retro Media Lab 不默不作聲地回到另一引擎。
 
 引擎設置是分開的: 更改轉換引擎不會改變讀、寫或 Disk Explorer。保存選項後重新打開失敗的操作,並在控制檯中確認生成的命令。
 
@@ -815,7 +815,7 @@ GW GUI 保持用戶數據與應用程序二進制分離。 根據所選軟件包
 
 ## 詞彙表
 
-| 任期 | 含義 GW GUI |
+| 任期 | 含義 Retro Media Lab |
 |---|---|
 | 主計長 | 該 Greaseweazle 硬件接口已連接 USB |
 | 驅動 | 連接在控制器上的物理軟盤驅動器 |

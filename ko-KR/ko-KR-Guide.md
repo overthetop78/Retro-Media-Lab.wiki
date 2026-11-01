@@ -1,8 +1,8 @@
-[🌐 Languages / Langues](https://github.com/overthetop78/GW-GUI/wiki/Home)
+[🌐 Languages / Langues](https://github.com/overthetop78/Retro-Media-Lab/wiki/Home)
 
-# GW GUI 사용자 가이드
+# Retro Media Lab 사용자 가이드
 
-GW GUI 읽기, 쓰기, 변환, 검사 및 플로피 디스크 이미지에 대한 Windows 응용 프로그램입니다. 그것은 통제할 수 있습니다 Greaseweazle 하드웨어, 내부 엔진을 통해 디스크 이미지 파일 작업, 저장 된 에뮬레이션 기계 구성을 실행.
+Retro Media Lab 읽기, 쓰기, 변환, 검사 및 플로피 디스크 이미지에 대한 Windows 응용 프로그램입니다. 그것은 통제할 수 있습니다 Greaseweazle 하드웨어, 내부 엔진을 통해 디스크 이미지 파일 작업, 저장 된 에뮬레이션 기계 구성을 실행.
 
 이 가이드는 현재 버전의 응용 프로그램에 표시된 영어 인터페이스를 설명합니다. 인쇄 가능한 사용자 설명서의 소스로 작성됩니다. 스크린 샷은 제어를 설명합니다. 주변 텍스트가 선택하는 것을 설명하고, 왜 그것을 선택하는지, 그리고 결과를 확인하는 방법.
 
@@ -10,7 +10,7 @@ GW GUI 읽기, 쓰기, 변환, 검사 및 플로피 디스크 이미지에 대�
 
 ### 이 가이드를 사용하는 방법
 
-처음 사용하는 경우 GW GUI, 완료 [시작하기](#getting-started), 다음을 따르십시오 [읽기 디스크](#reading-a-disk). 응용 프로그램이 이미 구성되면 수행 할 작업의 장에 직접 이동합니다. 옵션 장은 절차가 드라이브, 엔진, 프로파일 또는 에뮬레이션 기계 설정을 변경하도록 요청할 때 참조 역할을합니다.
+처음 사용하는 경우 Retro Media Lab, 완료 [시작하기](#getting-started), 다음을 따르십시오 [읽기 디스크](#reading-a-disk). 응용 프로그램이 이미 구성되면 수행 할 작업의 장에 직접 이동합니다. 옵션 장은 절차가 드라이브, 엔진, 프로파일 또는 에뮬레이션 기계 설정을 변경하도록 요청할 때 참조 역할을합니다.
 
 인터페이스 이름은 표시됩니다 **팟캐스트**. 파일명, 경로, 명령, 리터 값은 다음과 같습니다. `code`. 주는 정상적인 행동을 설명합니다; 경고는 디스크, 관제사, 또는 저장된 윤곽을 변경할지도 모르다 가동을 확인합니다.
 
@@ -40,7 +40,7 @@ GW GUI 읽기, 쓰기, 변환, 검사 및 플로피 디스크 이미지에 대�
 
 ## 작업 흐름 이해
 
-GW GUI 이미지 파일 작업에서 물리적 디스크 작업 분리:
+Retro Media Lab 이미지 파일 작업에서 물리적 디스크 작업 분리:
 
 | 이름 * | 이름 * | 제품정보 | 자주 묻는 질문 |
 |---|---|---|---|
@@ -63,7 +63,7 @@ GW GUI 이미지 파일 작업에서 물리적 디스크 작업 분리:
 - 설정된 경로 `gw.exe` 사용시 Greaseweazle Host Tools 엔진.
 - 법적으로 얻은 ROM emulated 기계가 그(것)들을 필요로 할 때 파일.
 
-응용 프로그램은 시작시 필수 .NET 실행 시간을 확인합니다. 누락된 경우, 설치 프롬프트를 따르고, 재시작 GW GUI.
+응용 프로그램은 시작시 필수 .NET 실행 시간을 확인합니다. 누락된 경우, 설치 프롬프트를 따르고, 재시작 Retro Media Lab.
 
 ### 연결 기계설비의 앞에
 
@@ -75,11 +75,11 @@ GW GUI 이미지 파일 작업에서 물리적 디스크 작업 분리:
 4. 드라이브 크기와 밀도가 디스크에 일치한다는 것을 확인하십시오.
 5. 가능한 경우 소스 디스크를 작성합니다.
 
-GW GUI 잘못된 배선, 부적당한 힘, 또는 기계적인 unsafe 드라이브에 기인한 손상을 방지할 수 없습니다. 유효 디스크를 가진 unfamiliar 기계설비를 첫째로 시험하십시오.
+Retro Media Lab 잘못된 배선, 부적당한 힘, 또는 기계적인 unsafe 드라이브에 기인한 손상을 방지할 수 없습니다. 유효 디스크를 가진 unfamiliar 기계설비를 첫째로 시험하십시오.
 
 ### 첫 출시
 
-1. 기타 `gwgui.exe`.
+1. 기타 `retromedialab.exe`.
 2. 기타 **제품 설명**.
 3. 내 계정 **관제사와 드라이브**, 관제사를 위한 검사 및 드라이브를 구성하십시오.
 4. Verify 또는 경로 선택 `gw.exe`.
@@ -92,7 +92,7 @@ GW GUI 잘못된 배선, 부적당한 힘, 또는 기계적인 unsafe 드라이�
 
 ### 엔진 선택
 
-GW GUI 몇몇 가동을 위한 1개 이상 실시를 노출할 수 있습니다. 더 보기 **Greaseweazle Host Tools** 형성된 엔진 `gw.exe`; 내부 GW GUI 엔진은 응용 분야에서 지원되는 작업을 처리합니다. 엔진 선택은 읽기, 쓰기, 변환 및 독립적으로 Disk Explorer. 작업이 선택한 엔진에 의해 지원되지 않는 경우, GW GUI 변경 엔진 대신 해당 조건을 자동으로 보고합니다.
+Retro Media Lab 몇몇 가동을 위한 1개 이상 실시를 노출할 수 있습니다. 더 보기 **Greaseweazle Host Tools** 형성된 엔진 `gw.exe`; 내부 Retro Media Lab 엔진은 응용 분야에서 지원되는 작업을 처리합니다. 엔진 선택은 읽기, 쓰기, 변환 및 독립적으로 Disk Explorer. 작업이 선택한 엔진에 의해 지원되지 않는 경우, Retro Media Lab 변경 엔진 대신 해당 조건을 자동으로 보고합니다.
 
 ## 메인 창
 
@@ -129,7 +129,7 @@ GW GUI 몇몇 가동을 위한 1개 이상 실시를 노출할 수 있습니다.
 
 자주 묻는 질문 **지원하다** 텍스트로 물리적 플로피 디스크를 캡처하는 탭.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-read-en.png" alt="탭 읽기" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-read-en.png" alt="탭 읽기" width="78%"></p>
 
 ### 기본 절차
 
@@ -186,7 +186,7 @@ uncertain 할 때, 원시 이미지를 먼저 만듭니다. 디스크를 다시 
 
 자주 묻는 질문 **이름*** 물리적 플로피 디스크에 기존 이미지를 쓸 수 있는 탭.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-write-en.png" alt="글쓰기 탭" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-write-en.png" alt="글쓰기 탭" width="78%"></p>
 
 ### 기본 절차
 
@@ -225,7 +225,7 @@ Writing은 대상 디스크에 데이터를 대체합니다. 선택한 드라이
 
 더 보기 **관련 기사** 탭은 소스 이미지를 하나 또는 여러 목적지 형식으로 변환합니다.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-conversion-en.png" alt="변환 탭" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-conversion-en.png" alt="변환 탭" width="78%"></p>
 
 ### 기본 절차
 
@@ -263,7 +263,7 @@ Writing은 대상 디스크에 데이터를 대체합니다. 선택한 드라이
 
 더 보기 **제품정보** 탭은 이미지의 구조 및 데이터 배포를 표시합니다.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-visualization-en.png" alt="Visualization 탭" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-visualization-en.png" alt="Visualization 탭" width="78%"></p>
 
 1. 이름 * **디스크 이미지를 엽니다**.
 2. 제품 정보 **자동 검출** 활성화, 또는 수동으로 기계를 선택하고 형식을 선택합니다.
@@ -292,7 +292,7 @@ anomaly 색깔은 지방을 검사하는 이유입니다, 디스크가 무해하
 
 더 보기 **Disk Explorer** 탭은 파일 hierarchy로 지원되는 디스크 이미지를 검색합니다.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-disk-explorer-en.png" alt="Disk Explorer 이름 *" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-disk-explorer-en.png" alt="Disk Explorer 이름 *" width="78%"></p>
 
 1. 기존 이미지를 열고 디스크를 읽습니다.
 2. 제품 정보 **자동 검출** 기계 또는 형식을 강제하지 않는 한 활성화.
@@ -316,7 +316,7 @@ Disk Explorer 모든 원시 트랙이 완벽하게 분리되었는지 확실하�
 
 더 보기 **제품정보** 탭 그룹 Greaseweazle 정비 가동.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-tools-en.png" alt="도구 탭" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-tools-en.png" alt="도구 탭" width="78%"></p>
 
 왼쪽의 목록에서 명령을 선택하고 매개 변수를 검토 한 다음 클릭 **계정 관리**. 수정 또는 하드웨어 변경 명령은 선택한 컨트롤러와 드라이브를 확인한 후만 사용되어야 합니다.
 
@@ -330,7 +330,7 @@ Disk Explorer 모든 원시 트랙이 완벽하게 분리되었는지 확실하�
 
 더 보기 **관련 기사 ** 탭 목록 저장된 구성. 하나 선택 및 클릭 ** 기타**. 각 운영하는 기계는 그것의 자신의 탭에서 나타납니다.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-emulation-welcome-en.png" alt="Emulation 환영 스크린" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-emulation-welcome-en.png" alt="Emulation 환영 스크린" width="78%"></p>
 
 기계 제작 및 편집 **옵션 > 에뮬레이션 > 제품 설명 ** · ** 옵션 > 에뮬레이션 > Amiga**.
 
@@ -338,7 +338,7 @@ Disk Explorer 모든 원시 트랙이 완벽하게 분리되었는지 확실하�
 
 ### 런닝 머신 컨트롤
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-emulation-running-en.png" alt="공급 업체" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-emulation-running-en.png" alt="공급 업체" width="78%"></p>
 
 런닝 머신 툴바는 전원, 일시 정지, 재설정, 저장 상태, 로드 스테이트, 캡처 및 디스플레이 컨트롤을 제공합니다. 그것은 또한 보여줍니다:
 
@@ -379,7 +379,7 @@ Disk Explorer 모든 원시 트랙이 완벽하게 분리되었는지 확실하�
 
 ### 주요사업
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-general-en.png" alt="일반 옵션" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-general-en.png" alt="일반 옵션" width="72%"></p>
 
 더 보기 **주요사업** 탭 포함:
 
@@ -395,7 +395,7 @@ Disk Explorer 모든 원시 트랙이 완벽하게 분리되었는지 확실하�
 
 ### 제품정보
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-logs-en.png" alt="로그 옵션" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-logs-en.png" alt="로그 옵션" width="72%"></p>
 
 로깅은 각 작업을 독립적으로 구성 할 수 있습니다. 모든 카테고리의 경우 로그를 저장하고 최대 파일 크기를 설정하고 이전 로그가 유지해야하는지 결정하십시오. A 크기 `0` 무제한 의미. **열린 폴더** 현재 로그 디렉토리를 엽니다.
 
@@ -403,7 +403,7 @@ Disk Explorer 모든 원시 트랙이 완벽하게 분리되었는지 확실하�
 
 ### 관제사와 드라이브
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-controllers-and-drives-en.png" alt="관제사와 드라이브" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-controllers-and-drives-en.png" alt="관제사와 드라이브" width="72%"></p>
 
 이 탭을 사용하여:
 
@@ -433,15 +433,15 @@ Disk Explorer 모든 원시 트랙이 완벽하게 분리되었는지 확실하�
 
 ### 엔진 부품
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-engines-en.png" alt="엔진 선택" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-engines-en.png" alt="엔진 선택" width="72%"></p>
 
-읽기, 쓰기, 변환, 그리고 독립적으로 엔진을 선택 Disk Explorer. 선택된 엔진은 엄격히 이용됩니다: 그것이 요구한 가동을 실행할 수 없는 경우에, GW GUI 침묵적으로 전환 엔진 대신 제한을보고.
+읽기, 쓰기, 변환, 그리고 독립적으로 엔진을 선택 Disk Explorer. 선택된 엔진은 엄격히 이용됩니다: 그것이 요구한 가동을 실행할 수 없는 경우에, Retro Media Lab 침묵적으로 전환 엔진 대신 제한을보고.
 
 이 독립은 의도적이다. 예를 들어 물리적 읽기는 사용할 수 있습니다. Greaseweazle Host Tools 이미지 변환 및 탐험은 내부 엔진을 사용합니다. reproducibility 사정 때 단면도 또는 프로젝트 주에 있는 기록 엔진 선택.
 
 ### 회사연혁
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-profiles-en.png" alt="회사연혁" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-profiles-en.png" alt="회사연혁" width="72%"></p>
 
 읽기, 쓰기 및 변환 작업에 대한 프로파일 저장소 재사용 가능한 설정. 관련 카테고리를 선택하여 프로필을 관리합니다. 선택된 프로필은 메인 창 상태 표시줄과 작업 화면에서 표시됩니다.
 
@@ -453,7 +453,7 @@ Disk Explorer 모든 원시 트랙이 완벽하게 분리되었는지 확실하�
 
 ### 일반 emulation 폴더
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-general-en.png" alt="일반 유화 옵션" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-general-en.png" alt="일반 유화 옵션" width="72%"></p>
 
 공유된 에뮬레이션 저장 폴더와 캡처 및 저장된 상태로 기본 폴더를 설정합니다. **열린 폴더** File Explorer에서 공유된 위치를 엽니다.
 
@@ -461,7 +461,7 @@ Disk Explorer 모든 원시 트랙이 완벽하게 분리되었는지 확실하�
 
 ### 글로벌 단축키
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-shortcuts-en.png" alt="관련 링크" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-shortcuts-en.png" alt="관련 링크" width="72%"></p>
 
 행동 또는 키 할당에 대한 검색, 할당 또는 단축키 제거, 기본 복원, 및 명확한 충돌. 상태 열은 유효 및 충돌 할당을 식별합니다.
 
@@ -469,7 +469,7 @@ Disk Explorer 모든 원시 트랙이 완벽하게 분리되었는지 확실하�
 
 ### 저장된 구성
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-configurations-en.png" alt="Saved 에뮬레이션 구성" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-configurations-en.png" alt="Saved 에뮬레이션 구성" width="72%"></p>
 
 이 페이지는 저장된 기계를 목록으로 만듭니다. 편집할 구성을 선택합니다. **Amiga** 탭. 목록을 새로 고침하거나 선택한 구성을 삭제할 수 있습니다.
 
@@ -481,7 +481,7 @@ Disk Explorer 모든 원시 트랙이 완벽하게 분리되었는지 확실하�
 
 ### 주요사업
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-general-en.png" alt="Amiga 일반 설정" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-general-en.png" alt="Amiga 일반 설정" width="72%"></p>
 
 선택하기 Amiga 모델은 구성을 저장하고 설치하거나 에뮬레이터 버전을 교체하고 하드 디스크 및 기타 미디어에 대한 기본 폴더를 정의합니다. **검색 버전** 공식 에뮬레이터 버전 소스를 쿼리합니다.
 
@@ -489,7 +489,7 @@ Disk Explorer 모든 원시 트랙이 완벽하게 분리되었는지 확실하�
 
 ### CPU
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-cpu-en.png" alt="Amiga CPU (주)" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-cpu-en.png" alt="Amiga CPU (주)" width="72%"></p>
 
 더 보기 CPU 페이지는 기계 모형에 의해 선정된 가공업자를 보여주고 호환성 정밀도를 제공합니다, FPU, 및 속도 선택. 선택한 모델에 적용되지 않는 옵션은 비활성화되어 있습니다.
 
@@ -502,7 +502,7 @@ Disk Explorer 모든 원시 트랙이 완벽하게 분리되었는지 확실하�
 
 ### RAM
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-ram-en.png" alt="Amiga RAM (주)" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-ram-en.png" alt="Amiga RAM (주)" width="72%"></p>
 
 칩 구성 RAM, 느린 RAM, 빠른 RAM, 및 지원된 확장 기억. 호환성 메시지는 선택한 기계에 대한 제한을 설명하고, 전체 구성 메모리는 하단에 표시됩니다.
 
@@ -510,17 +510,17 @@ Disk Explorer 모든 원시 트랙이 완벽하게 분리되었는지 확실하�
 
 ### ROM
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-rom-en.png" alt="Amiga ROM (주)" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-rom-en.png" alt="Amiga ROM (주)" width="72%"></p>
 
 시스템 선택 Kickstart ROM, 선택적인 장시간 ROM· ROM 주요. 감지-ROM 목록 표시 이름, 개정 및 선택한 모델과 호환성. 검색 선택 ROM 자주 묻는 질문 **지원하다**, 또는 수동으로 파일을 검색.
 
-ROM 파일은 제공되지 않습니다. GW GUI. ROM을 사용하면 법적으로 사용할 수 있습니다.
+ROM 파일은 제공되지 않습니다. Retro Media Lab. ROM을 사용하면 법적으로 사용할 수 있습니다.
 
 검색된 목록은 파일명에서 추측할 수 있습니다: 그것은 보고 ROM 정체성과 개정 및 선택한 모델과의 호환성을 평가합니다. **지원되는 ** 정상적인 선택입니다; ** 부분적으로 호환 ** 그 의미 ROM 부팅 할 수 있지만 정확하게 기계 일치하지 않습니다. ** 지원하다 ** rescans 구성 ROM 위치. ** 지원하다** 선택된 검색 ROM 구성에.
 
 ### 이름 *
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-video-en.png" alt="Amiga 동영상 설정" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-video-en.png" alt="Amiga 동영상 설정" width="72%"></p>
 
 영상 표준, 종횡비, 해결책, 선 형태, 국경 자르기, 연출자, 색깔 깊이, 구조 건너뛰기, 감마 및 흔들림을 형성하십시오. 추가 칩셋 설정은 선택한 모델에 의해 지원 될 때 페이지를 더 아래로 사용할 수 있습니다.
 
@@ -541,7 +541,7 @@ ROM 파일은 제공되지 않습니다. GW GUI. ROM을 사용하면 법적으�
 
 ### 언어: 영어
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-audio-en.png" alt="Amiga 오디오 설정" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-audio-en.png" alt="Amiga 오디오 설정" width="72%"></p>
 
 오디오를 활성화하거나 비활성화하면 출력 장치와 대기시간을 선택하고, 인터폴레이션을 구성합니다. Amiga 필터링, 필터 타입, 스테레오 분리, 플로피 드라이브 사운드, CD-audio 볼륨.
 
@@ -549,7 +549,7 @@ ROM 파일은 제공되지 않습니다. GW GUI. ROM을 사용하면 법적으�
 
 ### 제품 정보
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-storage-en.png" alt="Amiga 저장 설정" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-storage-en.png" alt="Amiga 저장 설정" width="72%"></p>
 
 저장 페이지는 장치 식별자, 유형, 모델, 관련 미디어 및 사용 가능한 작업을 나열합니다. 추가, 구성, 또는 장치를 제거 여기에. Floppy 디스크와 CD는 삽입되거나 달리는 기계에서 직접 대체될 수 있습니다.
 
@@ -557,7 +557,7 @@ ROM 파일은 제공되지 않습니다. GW GUI. ROM을 사용하면 법적으�
 
 ### 한국어
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-keyboard-en.png" alt="Amiga 키보드 설정" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-keyboard-en.png" alt="Amiga 키보드 설정" width="72%"></p>
 
 제품정보 Amiga 키와 호스트 할당, 새로운 키를 할당, 매핑 제거, 기본 복원, 또는 명확한 충돌. 상태 열은 각 할당이 유효하다는 것을 보여줍니다.
 
@@ -565,7 +565,7 @@ ROM 파일은 제공되지 않습니다. GW GUI. ROM을 사용하면 법적으�
 
 ### 마우스
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-mouse-en.png" alt="Amiga 마우스 설정" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-mouse-en.png" alt="Amiga 마우스 설정" width="72%"></p>
 
 물리적 마우스 속도를 설정, 아날로그 스틱 제어 마우스를 선택, 아날로그 죽은 영역과 속도를 조정, 마우스 액션 매핑을 구성. 필요한 경우 기본 또는 명확한 매핑 충돌을 복원합니다.
 
@@ -573,7 +573,7 @@ ROM 파일은 제공되지 않습니다. GW GUI. ROM을 사용하면 법적으�
 
 ### 관련 기사
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-controllers-en.png" alt="Amiga 관제사 조정" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-controllers-en.png" alt="Amiga 관제사 조정" width="72%"></p>
 
 연결된 컨트롤러, 할당 장치 및 컨트롤러 유형 감지 Amiga 포트 및 구성 컨트롤러 매핑 및 터보 화재 설정. 유효한 선택은 검출한 기계설비 및 선정한 기계에 달려 있습니다.
 
@@ -585,15 +585,15 @@ ROM 파일은 제공되지 않습니다. GW GUI. ROM을 사용하면 법적으�
 
 ### 관제사 정보
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-controller-information-en.png" alt="관제사 정보" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-controller-information-en.png" alt="관제사 정보" width="62%"></p>
 
 선택한 컨트롤러에 의해 보고된 정보를 표시합니다. 지원하다 **원료 산출** 완전한 명령 응답이 필요할 때.
 
-첫번째 진단 명령으로 이것을 사용하십시오. 성공적인 응답은 그것을 확인합니다 GW GUI 설정된 호스트 도구 실행 및 선택한 장치와 통신을 시작할 수 있습니다. 업데이트 수행하기 전에 펌웨어 및 하드웨어 정보를 기록합니다.
+첫번째 진단 명령으로 이것을 사용하십시오. 성공적인 응답은 그것을 확인합니다 Retro Media Lab 설정된 호스트 도구 실행 및 선택한 장치와 통신을 시작할 수 있습니다. 업데이트 수행하기 전에 펌웨어 및 하드웨어 정보를 기록합니다.
 
 ### USB 대역폭
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-usb-bandwidth-en.png" alt="USB 대역폭" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-usb-bandwidth-en.png" alt="USB 대역폭" width="62%"></p>
 
 자주 묻는 질문 USB 통신 대역폭. unstable 이동 또는 unsuitable 진단하기 위하여 그것을 사용하십시오 USB 연결.
 
@@ -601,7 +601,7 @@ ROM 파일은 제공되지 않습니다. GW GUI. ROM을 사용하면 법적으�
 
 ### 구동 속도
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-drive-speed-en.png" alt="구동 속도" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-drive-speed-en.png" alt="구동 속도" width="62%"></p>
 
 드라이브 회전 속도를 측정합니다. 더 많은 대표자 결과를 필요로 할 때 측정의 수를 증가시킵니다.
 
@@ -609,7 +609,7 @@ ROM 파일은 제공되지 않습니다. GW GUI. ROM을 사용하면 법적으�
 
 ### Seek 머리
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-seek-head-en.png" alt="Seek 머리" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-seek-head-en.png" alt="Seek 머리" width="62%"></p>
 
 선택된 실린더에 드라이브 헤드를 이동합니다. **극단적인 실린더를 허용하십시오 ** 일반적으로 제한된 위치를 허용하고, ** 모터 활성화** 가동 도중 모터를 달리십시오. 하드웨어 절차가 명시적으로 필요할 때만 극단적 인 위치를 사용하십시오.
 
@@ -617,7 +617,7 @@ ROM 파일은 제공되지 않습니다. GW GUI. ROM을 사용하면 법적으�
 
 ### 드라이브 정렬 진단
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-drive-alignment-en.png" alt="드라이브 정렬 진단" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-drive-alignment-en.png" alt="드라이브 정렬 진단" width="62%"></p>
 
 드라이브 정렬 분석을 위한 반복된 읽기를 실행합니다. 그것은 궤도 선택, 혁명을 지원하고 조사, 해독 체재, 익지않는 유출, 색인, 속도를 읽습니다, PLL, 조밀도 핀, hardsector, TG43, 그리고 역 자료 선택권. 정렬 작업은 적절한 참조 미디어 및 하드웨어 지식이 필요합니다.
 
@@ -625,7 +625,7 @@ ROM 파일은 제공되지 않습니다. GW GUI. ROM을 사용하면 법적으�
 
 ### 하드웨어 핀
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-hardware-pins-en.png" alt="하드웨어 핀" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-hardware-pins-en.png" alt="하드웨어 핀" width="62%"></p>
 
 지원되는 관제사 핀을 읽거나 바꾸십시오. 핀을 선택, 활성화 **변화 핀 ** 값을 쓸 때만, 선택 ** 높은 수준** 예정된 하드웨어 작업에 의해 필요한 경우.
 
@@ -633,7 +633,7 @@ ROM 파일은 제공되지 않습니다. GW GUI. ROM을 사용하면 법적으�
 
 ### 재설정 컨트롤러
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-reset-controller-en.png" alt="재설정 컨트롤러" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-reset-controller-en.png" alt="재설정 컨트롤러" width="62%"></p>
 
 재설정 Greaseweazle 관제사. 관제사가 검출될 때 이것을 사용하지만 더 이상 일반적으로 응답하지 않습니다.
 
@@ -641,7 +641,7 @@ ROM 파일은 제공되지 않습니다. GW GUI. ROM을 사용하면 법적으�
 
 ### 딜레이
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-delays-en.png" alt="관제사 지연" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-delays-en.png" alt="관제사 지연" width="62%"></p>
 
 선택, 머리 단계, 정착, 모터, 자동 deselection, 쓰기 타이밍 및 색인 마스크 지연을 포함하여 타이밍 값을 읽고 또는 변경하십시오. 수정하려는 값만 사용할 수 있습니다.
 
@@ -649,7 +649,7 @@ unchecked 필드는 해당 컨트롤러 값이 변경되지 않습니다. 편집
 
 ### 회사 소개
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-firmware-en.png" alt="Firmware 업데이트" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-firmware-en.png" alt="Firmware 업데이트" width="62%"></p>
 
 업데이트 컨트롤러 펌웨어. **업데이트 bootloader** 위험으로 표시되어 있으며 공식 펌웨어 절차가 필요하지 않는 한 중단해야합니다. 업데이트 중에 컨트롤러를 차단하지 마십시오.
 
@@ -659,7 +659,7 @@ updating의 앞에, 연결한 관제사를 가진 확인합니다 **관제사 �
 
 작업에 의해 저장된 로그를 검사하는 작업 기록을 엽니 다.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/operation-history-en.png" alt="작업 역사" width="68%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/operation-history-en.png" alt="작업 역사" width="68%"></p>
 
 왼쪽에 로그를 선택하여 내용을 표시하십시오. **수출입** 진단 또는 지원을 위한 사본을 저장하십시오. 경로 및 명령 줄은 개인 폴더 이름을 포함 할 수 있으므로, 공유하기 전에 수출 된 로그를 검토하십시오.
 
@@ -673,7 +673,7 @@ updating의 앞에, 연결한 관제사를 가진 확인합니다 **관제사 �
 
 ## 신청 자료 및 휴대용 사용
 
-GW GUI Application binaries에서 별도의 사용자 데이터를 유지합니다. 선택된 패키지 및 모드, 설정, 로그, 다운로드 도구, 에뮬레이터 구성 요소, 캡처, 주 및 기계 구성에 따라 응용 프로그램에 저장됩니다 `Data` 디렉토리 또는 구성된 user-data 위치.
+Retro Media Lab Application binaries에서 별도의 사용자 데이터를 유지합니다. 선택된 패키지 및 모드, 설정, 로그, 다운로드 도구, 에뮬레이터 구성 요소, 캡처, 주 및 기계 구성에 따라 응용 프로그램에 저장됩니다 `Data` 디렉토리 또는 구성된 user-data 위치.
 
 휴대용 설치를 교체하거나 이동하기 전에, 완전한 응용 프로그램 폴더를 함께 유지하고 백업 `Data` 폴더. 개인 파일을 이동하지 마십시오 `lib`, 응용 프로그램이 그 구조에서 자체 및 타사 라이브러리를 해결하기 때문에.
 
@@ -762,7 +762,7 @@ Disk 이미지는 설정보다 훨씬 더 커질 수 있습니다. 보관 아카
 4. 컨트롤러 상태와 드라이브 구성을 검증합니다.
 5. 지원하다 **관제사 정보** 감지가 성공하면 명령이 실패합니다.
 
-아직 나타나지 않는 경우, 다른 직접 시도 USB 항구와 케이블, 그 후에 rescan. 새로 발견 된 직렬 장치에 대한 Windows Device Manager를 확인하십시오. Windows에서 볼 수있는 컨트롤러이지만 absent GW GUI 보통 바쁜 항구에 점, stale 윤곽, 또는 주인 공구 문제; Windows 점에서 관제사 absent USB, 힘, 운전사, 또는 기계설비.
+아직 나타나지 않는 경우, 다른 직접 시도 USB 항구와 케이블, 그 후에 rescan. 새로 발견 된 직렬 장치에 대한 Windows Device Manager를 확인하십시오. Windows에서 볼 수있는 컨트롤러이지만 absent Retro Media Lab 보통 바쁜 항구에 점, stale 윤곽, 또는 주인 공구 문제; Windows 점에서 관제사 absent USB, 힘, 운전사, 또는 기계설비.
 
 ### `gw.exe` 찾을 수 없음
 
@@ -772,7 +772,7 @@ Disk 이미지는 설정보다 훨씬 더 커질 수 있습니다. 보관 아카
 
 ### 작업은 잘못된 엔진을 사용합니다.
 
-기타 **옵션 > 엔진 부품** 그리고 그 정확한 가동에 할당된 엔진을 검사하십시오. GW GUI 다른 엔진에 떨어지지 않습니다.
+기타 **옵션 > 엔진 부품** 그리고 그 정확한 가동에 할당된 엔진을 검사하십시오. Retro Media Lab 다른 엔진에 떨어지지 않습니다.
 
 엔진 설정은 별도입니다. 변환 엔진을 변경하지 않고, 쓰기, 또는 Disk Explorer. 옵션을 저장하고 콘솔에서 생성 된 명령을 확인한 후 실패 작업을 다시 엽니다.
 
@@ -815,7 +815,7 @@ Temporarily 반환 CPU, RAM, 영상 및 간단한 모형 호환되는 지하실�
 
 ## 회사 소개
 
-| - 연혁 | 자주 묻는 질문 GW GUI |
+| - 연혁 | 자주 묻는 질문 Retro Media Lab |
 |---|---|
 | 제품정보 | 더 보기 Greaseweazle 위에 연결되는 기계설비 공용영역 USB |
 | 지원하다 | 컨트롤러에 부착된 물리적 플로피 드라이브 |

@@ -1,8 +1,8 @@
-[🌐 Languages / Langues](https://github.com/overthetop78/GW-GUI/wiki/Home)
+[🌐 Languages / Langues](https://github.com/overthetop78/Retro-Media-Lab/wiki/Home)
 
-# GW GUI Керівництво користувача
+# Retro Media Lab Керівництво користувача
 
-GW GUI є Windows додаток для читання, написання, перетворення, інспектування та емульсії floppy-disk зображень. Він може контролювати Greaseweazle фурнітура, робота з файлами дисків через свій внутрішній двигун, і запустити збережені емульговані машини конфігурації.
+Retro Media Lab є Windows додаток для читання, написання, перетворення, інспектування та емульсії floppy-disk зображень. Він може контролювати Greaseweazle фурнітура, робота з файлами дисків через свій внутрішній двигун, і запустити збережені емульговані машини конфігурації.
 
 Цей посібник описує англійський інтерфейс, який відображається в поточній версії програми. Він пишеться як джерело друкованого користувача керівництво: скріншоти ілюструють елементи управління, а навколишній текст пояснює, що вибрати, чому вибрати його, і як перевірити результат.
 
@@ -10,7 +10,7 @@ GW GUI є Windows додаток для читання, написання, пе
 
 ### Як використовувати цей посібник
 
-Якщо це ваш перший раз GW GUI, повний [Початок](#getting-started), потім слідувати [Читання диска](#reading-a-disk). Якщо додаток вже налаштовано, перейдіть безпосередньо до розділу для операції, яку потрібно виконати. Розділи опцій служать посиланням, коли процедура попросить вас змінити диск, двигун, профіль або емульсійну установку машини.
+Якщо це ваш перший раз Retro Media Lab, повний [Початок](#getting-started), потім слідувати [Читання диска](#reading-a-disk). Якщо додаток вже налаштовано, перейдіть безпосередньо до розділу для операції, яку потрібно виконати. Розділи опцій служать посиланням, коли процедура попросить вас змінити диск, двигун, профіль або емульсійну установку машини.
 
 Назви інтерфейсу відображаються в **зрілі**. Filenames, доріжки, команди та значення літрів показані як `code`. Нотатки пояснюють нормальну поведінку; попередження виявляють операції, які можуть змінювати диск, контролер або зберігати конфігурацію.
 
@@ -40,7 +40,7 @@ GW GUI є Windows додаток для читання, написання, пе
 
 ## Розуміння робочого процесу
 
-GW GUI відокремлює фізичні операції з операцій із зображенням:
+Retro Media Lab відокремлює фізичні операції з операцій із зображенням:
 
 | Проживання | Вхід | Вихідний | Рекомендована сторінка |
 |---|---|---|---|
@@ -63,7 +63,7 @@ GW GUI відокремлює фізичні операції з операці�
 - Налаштований шлях до `gw.exe` при використанні Greaseweazle Host Tools двигун.
 - Правова інформація ROM Файли при емульованій машині вимагають їх.
 
-Програма перевірить свій необхідний .NET runtime при запуску. Якщо він відсутній, слідуйте за встановленою підказкою, потім перезапустіть GW GUI.
+Програма перевірить свій необхідний .NET runtime при запуску. Якщо він відсутній, слідуйте за встановленою підказкою, потім перезапустіть Retro Media Lab.
 
 ### Перед підключенням обладнання
 
@@ -75,11 +75,11 @@ GW GUI відокремлює фізичні операції з операці�
 4. Підтвердіть, що розмір диска і щільність відповідають диску.
 5. Захистіть вихідний диск.
 
-GW GUI не допустити пошкодження, викликаних неправильним каблінгом, непристойною потужністю, або механічно небезпечним приводом. Випробуйте нефімілярне обладнання з регульованим диском першим.
+Retro Media Lab не допустити пошкодження, викликаних неправильним каблінгом, непристойною потужністю, або механічно небезпечним приводом. Випробуйте нефімілярне обладнання з регульованим диском першим.
 
 ### Перший запуск
 
-1. Відкрито `gwgui.exe`.
+1. Відкрито `retromedialab.exe`.
 2. Відкрито **Варіанти**.
 3. У **Контролери та диски**, сканування контролера та налаштування диска.
 4. Перевірити або вибрати шлях до `gw.exe`.
@@ -92,7 +92,7 @@ GW GUI не допустити пошкодження, викликаних не
 
 ### Вибір двигуна
 
-GW GUI може виводити більше одного виконання для деяких операцій. Про нас **Greaseweazle Host Tools** двигун викликає налаштування `gw.exe`; внутрішній GW GUI ручка двигуна підтримувані операції всередині програми. Вибір двигуна є явною та незалежною для читання, написання, перетворення та Disk Explorer. Якщо операція не підтримується вибраним двигуном, GW GUI звітує, що стан замість змінних двигунів автоматично.
+Retro Media Lab може виводити більше одного виконання для деяких операцій. Про нас **Greaseweazle Host Tools** двигун викликає налаштування `gw.exe`; внутрішній Retro Media Lab ручка двигуна підтримувані операції всередині програми. Вибір двигуна є явною та незалежною для читання, написання, перетворення та Disk Explorer. Якщо операція не підтримується вибраним двигуном, Retro Media Lab звітує, що стан замість змінних двигунів автоматично.
 
 ## Головна
 
@@ -129,7 +129,7 @@ GW GUI може виводити більше одного виконання д
 
 Відкрийте **Читати далі** вкладка для захоплення фізичного диска як зображення.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-read-en.png" alt="Читати вкладку" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-read-en.png" alt="Читати вкладку" width="78%"></p>
 
 ### Базова процедура
 
@@ -186,7 +186,7 @@ GW GUI може виводити більше одного виконання д
 
 Відкрийте **Написати** вкладка для запису існуючого зображення на фізичний диск.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-write-en.png" alt="Написати вкладку" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-write-en.png" alt="Написати вкладку" width="78%"></p>
 
 ### Базова процедура
 
@@ -225,7 +225,7 @@ GW GUI може виводити більше одного виконання д
 
 Про нас **Переклад** Вкладка перетворює вихідне зображення в один або кілька форматів призначення.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-conversion-en.png" alt="Перетворення вкладок" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-conversion-en.png" alt="Перетворення вкладок" width="78%"></p>
 
 ### Базова процедура
 
@@ -263,7 +263,7 @@ GW GUI може виводити більше одного виконання д
 
 Про нас **Візуалізація** Вкладка відображає структуру та розподіл даних зображення.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-visualization-en.png" alt="Вкладка візуалізації" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-visualization-en.png" alt="Вкладка візуалізації" width="78%"></p>
 
 1. Зареєструватися **Відкрийте образ диска**.
 2. Зареєструватися **Автоматичне виявлення** ввімкнути або вибрати машину і формат вручну.
@@ -292,7 +292,7 @@ GW GUI може виводити більше одного виконання д
 
 Про нас **Disk Explorer** Підтримувані образи дисків як ієрархія файлу.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-disk-explorer-en.png" alt="Disk Explorer Увійти" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-disk-explorer-en.png" alt="Disk Explorer Увійти" width="78%"></p>
 
 1. Відкрийте наявний образ або прочитайте диск.
 2. Зареєструватися **Автоматичне виявлення** увімкнено, якщо ви повинні змусити машину або формат.
@@ -316,7 +316,7 @@ Disk Explorer не означає, що кожен сирий трек був д
 
 Про нас **Інструменти** групи вкладок Greaseweazle обслуговування операцій.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-tools-en.png" alt="Вкладка інструментів" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-tools-en.png" alt="Вкладка інструментів" width="78%"></p>
 
 Виберіть команду з списку зліва, перегляньте його параметри, потім натисніть **Виконувати**. Побудовані або апаратно-змінні команди повинні використовуватися тільки після перевірки вибраного контролера і диска.
 
@@ -330,7 +330,7 @@ Disk Explorer не означає, що кожен сирий трек був д
 
 Про нас **Емуляція ** Списки вкладок зберігаються конфігурації. Виберіть один і натисніть ** Відкрито**. Кожна ходова машина з'являється у власному вкладці.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-emulation-welcome-en.png" alt="Emulation вітальний екран" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-emulation-welcome-en.png" alt="Emulation вітальний екран" width="78%"></p>
 
 Створення та редагування машин в **Варіанти > Емульація > Налаштування ** і ** Варіанти > Емульація > Amiga**.
 
@@ -338,7 +338,7 @@ Disk Explorer не означає, що кожен сирий трек був д
 
 ### Контроль пускових машин
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-emulation-running-en.png" alt="Запуск емульованої машини" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-emulation-running-en.png" alt="Запуск емульованої машини" width="78%"></p>
 
 Запускний апаратний панель інструментів забезпечує потужність, пауза, скидання, економія, навантаження, захоплення та контроль відображення. Це також показує:
 
@@ -379,7 +379,7 @@ Disk Explorer не означає, що кожен сирий трек був д
 
 ### Головна
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-general-en.png" alt="Загальні варіанти" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-general-en.png" alt="Загальні варіанти" width="72%"></p>
 
 Про нас **Головна** Вкладка містить:
 
@@ -395,7 +395,7 @@ Disk Explorer не означає, що кожен сирий трек був д
 
 ### Логін
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-logs-en.png" alt="Параметри журналу" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-logs-en.png" alt="Параметри журналу" width="72%"></p>
 
 Настроювання можна налаштувати самостійно для кожної операції. Для кожної категорії виберіть, чи зберігати журнали, встановити максимальний розмір файлу, і вирішіть, чи повинні зберігатися попередні журнали. Розмір `0` без обмежень. **Відкрити папку** відкриває поточний каталог журналу.
 
@@ -403,7 +403,7 @@ Disk Explorer не означає, що кожен сирий трек був д
 
 ### Контролери та диски
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-controllers-and-drives-en.png" alt="Контролери та диски" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-controllers-and-drives-en.png" alt="Контролери та диски" width="72%"></p>
 
 Використовуйте цю вкладку:
 
@@ -433,15 +433,15 @@ Disk Explorer не означає, що кожен сирий трек був д
 
 ### Двигуни
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-engines-en.png" alt="Вибір двигуна" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-engines-en.png" alt="Вибір двигуна" width="72%"></p>
 
-Виберіть двигун самостійно для читання, написання, перетворення і Disk Explorer. Вибраний двигун використовується строго: якщо він не може виконувати запитану операцію, GW GUI повідомляє про обмеження замість безшумних комутаторів.
+Виберіть двигун самостійно для читання, написання, перетворення і Disk Explorer. Вибраний двигун використовується строго: якщо він не може виконувати запитану операцію, Retro Media Lab повідомляє про обмеження замість безшумних комутаторів.
 
 Ця незалежність є навмисною. Наприклад, фізичні читання можуть використовуватися Greaseweazle Host Tools при перетворенні зображень і розвідці використовують внутрішній двигун. Вибір двигуна в профілі або проектної замітки при репродуктивності
 
 ### Профілі
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-profiles-en.png" alt="Профілі" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-profiles-en.png" alt="Профілі" width="72%"></p>
 
 Профіль зберігає багаторазові налаштування для читання, запису та перетворення. Виберіть відповідну категорію для управління його профілів. Вибраний профіль відображається в головному рядку статусу і в екранах роботи.
 
@@ -453,7 +453,7 @@ Disk Explorer не означає, що кожен сирий трек був д
 
 ### Загальні папки емульсії
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-general-en.png" alt="Загальні параметри емульсії" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-general-en.png" alt="Загальні параметри емульсії" width="72%"></p>
 
 Встановіть папку спільного емуляційного сховища та папки за замовчуванням для захоплення та збережених станів. **Відкрити папку** відкриває спільне розташування в File Explorer.
 
@@ -461,7 +461,7 @@ Disk Explorer не означає, що кожен сирий трек був д
 
 ### Глобальні шорти
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-shortcuts-en.png" alt="Емуляційні ярлики" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-shortcuts-en.png" alt="Емуляційні ярлики" width="72%"></p>
 
 Пошук дії або завдання ключа, призначити або видалити ярлики, відновити за замовчуванням та прозорі конфлікти. стовпець стану визначає дійсні та конфліктні завдання.
 
@@ -469,7 +469,7 @@ Disk Explorer не означає, що кожен сирий трек був д
 
 ### Збережені конфігурації
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-configurations-en.png" alt="Збережені конфігурації емульсії" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-configurations-en.png" alt="Збережені конфігурації емульсії" width="72%"></p>
 
 Список сторінок збережених машин. Виберіть конфігурацію для редагування його в **Amiga** Увійти Ви можете оновити список або видалити вибрану конфігурацію.
 
@@ -481,7 +481,7 @@ Disk Explorer не означає, що кожен сирий трек був д
 
 ### Головна
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-general-en.png" alt="Amiga Загальні налаштування" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-general-en.png" alt="Amiga Загальні налаштування" width="72%"></p>
 
 Виберіть Amiga модель, зберегти конфігурацію, встановити або замінити емуляторну версію, і визначити папки за замовчуванням для жорстких дисків та інших носіїв. **Пошук версій** запитує офіційне джерело емулятора.
 
@@ -489,7 +489,7 @@ Disk Explorer не означає, що кожен сирий трек був д
 
 ### CPU
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-cpu-en.png" alt="Amiga CPU Налаштування" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-cpu-en.png" alt="Amiga CPU Налаштування" width="72%"></p>
 
 Про нас CPU сторінка показує процесор, обраний машинною моделлю і забезпечує сумісну точність, FPUі вибір швидкості. Варіанти, які не застосовуються до обраної моделі, залишаються вимкненими.
 
@@ -502,7 +502,7 @@ Disk Explorer не означає, що кожен сирий трек був д
 
 ### RAM
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-ram-en.png" alt="Amiga RAM Налаштування" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-ram-en.png" alt="Amiga RAM Налаштування" width="72%"></p>
 
 Налаштування чіпа RAM, Слив RAM, Швидкий RAMі підтримка розширення пам'яті. Повідомляємо про обмеження обраної машини, а загальна настрочена пам'ять відображається внизу.
 
@@ -510,17 +510,17 @@ Disk Explorer не означає, що кожен сирий трек був д
 
 ### ROM
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-rom-en.png" alt="Amiga ROM Налаштування" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-rom-en.png" alt="Amiga ROM Налаштування" width="72%"></p>
 
 Виберіть систему Kickstart ROM, додаткові розширені ROMй ROM ключ. Виявлено-ROM Список відображає назви, версії та сумісність з вибраною моделлю. Виберіть виявлений ROM і натисніть **Зареєструватися**, або переглядати файл вручну.
 
-ROM Файли не поставляються GW GUI. Використовуйте ROMs, які ви маєте право на використання.
+ROM Файли не поставляються Retro Media Lab. Використовуйте ROMs, які ви маєте право на використання.
 
 Виявлений список бажаний, щоб здогадатися про ім'я файлу: він повідомляє про те, що ROM ідентифікація та оцінка сумісності з обраною моделлю. **Компания ** є нормальним вибором; ** Частково сумісний ** вказуємо, що ROM може завантажити, але не точно відповідає машині. ** Реверс ** rescans налаштований ROM розташування. ** Зареєструватися** призначає обраний виявлений ROM до конфігурації.
 
 ### Відео
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-video-en.png" alt="Amiga налаштування відео" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-video-en.png" alt="Amiga налаштування відео" width="72%"></p>
 
 Налаштуйте відео стандарт, співвідношення сторін, роздільну здатність, режим лінії, обрізка кордону, рендеринг, глибину кольору, пропуск кадрів, гамма, і зафіксування флікерів. Додаткові параметри чіпсета доступні додатково внизу сторінки, коли підтримується вибраною моделлю.
 
@@ -541,7 +541,7 @@ ROM Файли не поставляються GW GUI. Використовуй�
 
 ### Аудіо
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-audio-en.png" alt="Amiga налаштування аудіо" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-audio-en.png" alt="Amiga налаштування аудіо" width="72%"></p>
 
 Увімкнути або вимкнути аудіо, вибрати вихідний пристрій і затримки, після чого налаштовувати інтерполяції, Amiga фільтрування, тип фільтра, стереовідсічення, звук на диску та об'єм CD-audio.
 
@@ -549,7 +549,7 @@ ROM Файли не поставляються GW GUI. Використовуй�
 
 ### Склад
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-storage-en.png" alt="Amiga налаштування зберігання" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-storage-en.png" alt="Amiga налаштування зберігання" width="72%"></p>
 
 Списки сторінок зберігання пристроїв, типи, моделі, пов'язані медіа та доступні дії. Додавання, налаштування або видалення пристроїв тут. Недбалі диски і CD-диски можуть бути вставлені або замінені безпосередньо з ходової машини.
 
@@ -557,7 +557,7 @@ ROM Файли не поставляються GW GUI. Використовуй�
 
 ### клавіатури
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-keyboard-en.png" alt="Amiga Налаштування клавіатури" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-keyboard-en.png" alt="Amiga Налаштування клавіатури" width="72%"></p>
 
 Пошук Amiga Ключові слова та завдання, призначають нові ключі, знімають картографування, відновлюють за замовчуванням або прозорі конфлікти. Повідомляємо про те, що кожне завдання діє.
 
@@ -565,7 +565,7 @@ ROM Файли не поставляються GW GUI. Використовуй�
 
 ### Моуси
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-mouse-en.png" alt="Amiga Параметри миша" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-mouse-en.png" alt="Amiga Параметри миша" width="72%"></p>
 
 Налаштуйте фізичну швидкість мишки, оберіть яку аналогову палицю контролює мишу, відрегулюйте аналогову відмерлу зону і швидкість, а також налаштуйте миш-action mapping. Відновити типові або чіткі конфлікти з картуванням при необхідності.
 
@@ -573,7 +573,7 @@ ROM Файли не поставляються GW GUI. Використовуй�
 
 ### контролери
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-controllers-en.png" alt="Amiga налаштування контролера" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-controllers-en.png" alt="Amiga налаштування контролера" width="72%"></p>
 
 Виявлення підключених контролерів, призначених пристроїв та типів контролерів Amiga порти та налаштування параметрів контролера та турбо-вогонь. Доступні варіанти залежать від виявлених апаратних засобів і вибраної машини.
 
@@ -585,15 +585,15 @@ ROM Файли не поставляються GW GUI. Використовуй�
 
 ### Інформація про контролер
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-controller-information-en.png" alt="Інформація про контролер" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-controller-information-en.png" alt="Інформація про контролер" width="62%"></p>
 
 Відображення інформації, що повідомляється вибраним контролером. Розгорнути **Сирий вихід** коли вам потрібна повна відповідь команди.
 
-Використовуйте це як перша діагностична команда. Успішне реагування підтверджує, що GW GUI може почати налаштовані інструменти хосту, що виконуються і спілкуватися з вибраним пристроєм. Записувати прошивку та апаратну інформацію перед виконанням оновлення.
+Використовуйте це як перша діагностична команда. Успішне реагування підтверджує, що Retro Media Lab може почати налаштовані інструменти хосту, що виконуються і спілкуватися з вибраним пристроєм. Записувати прошивку та апаратну інформацію перед виконанням оновлення.
 
 ### USB пропускна здатність
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-usb-bandwidth-en.png" alt="USB пропускна здатність" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-usb-bandwidth-en.png" alt="USB пропускна здатність" width="62%"></p>
 
 Заходи доступні USB пропускна здатність зв'язку. Використовуйте його, щоб діагностувати нестійкі передачі або невідповідність USB підключення.
 
@@ -601,7 +601,7 @@ ROM Файли не поставляються GW GUI. Використовуй�
 
 ### Швидкість приводу
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-drive-speed-en.png" alt="Швидкість приводу" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-drive-speed-en.png" alt="Швидкість приводу" width="62%"></p>
 
 Заміряє швидкість обертання приводу. Підвищити кількість вимірювань при необхідності більш представницького результату.
 
@@ -609,7 +609,7 @@ ROM Файли не поставляються GW GUI. Використовуй�
 
 ### Дива голова
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-seek-head-en.png" alt="Дива голова" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-seek-head-en.png" alt="Дива голова" width="62%"></p>
 
 Перемістіть головку приводу до вибраного циліндра. **Дозволити екстремальні циліндри ** дозволяє нормально обмежувати позиції, і ** Зберігати активи двигуна** залишає рух, що працює при експлуатації. Використовуйте екстремальні позиції тільки тоді, коли апаратна процедура явно вимагає їх.
 
@@ -617,7 +617,7 @@ ROM Файли не поставляються GW GUI. Використовуй�
 
 ### Діагностичне вирівнювання диска
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-drive-alignment-en.png" alt="Діагностичне вирівнювання диска" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-drive-alignment-en.png" alt="Діагностичне вирівнювання диска" width="62%"></p>
 
 Запускає повторне читання для аналізу дисків. Він підтримує вибір треків, революцію та кількість переглядів, формат декодування, сирий потік, індекс, швидкість, PLL, щільність-pin, жорсткий-сеектор, TG43Параметри зворотних даних. Підготовчі роботи вимагають відповідних довідкових засобів та технічних знань.
 
@@ -625,7 +625,7 @@ ROM Файли не поставляються GW GUI. Використовуй�
 
 ### Апаратні шпильки
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-hardware-pins-en.png" alt="Апаратні шпильки" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-hardware-pins-en.png" alt="Апаратні шпильки" width="62%"></p>
 
 Читання або зміни підтримуваного контролера шпильки. Виберіть шпильку, включити **Зміна шпильки ** тільки при написанні значення, і виберіть ** Високий рівень** при необхідності за призначенням апаратної операції.
 
@@ -633,7 +633,7 @@ ROM Файли не поставляються GW GUI. Використовуй�
 
 ### Ресетний контролер
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-reset-controller-en.png" alt="Ресетний контролер" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-reset-controller-en.png" alt="Ресетний контролер" width="62%"></p>
 
 Смоктати Greaseweazle контролер. Використовуйте це, коли контролер виявлений, але більше не відповідає нормально.
 
@@ -641,7 +641,7 @@ ROM Файли не поставляються GW GUI. Використовуй�
 
 ### Делей
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-delays-en.png" alt="Затримки контролера" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-delays-en.png" alt="Затримки контролера" width="62%"></p>
 
 Читає або змінює значення контролера, в тому числі вибір, крок голови, посадка, двигун, автоматична деселекція, записання часу і індекс затримки маски. Увімкніть тільки значення, які ви хочете змінити.
 
@@ -649,7 +649,7 @@ ROM Файли не поставляються GW GUI. Використовуй�
 
 ### Прошивка
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-firmware-en.png" alt="Оновлення прошивки" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-firmware-en.png" alt="Оновлення прошивки" width="62%"></p>
 
 Оновлення прошивки контролера. **Оновлення завантажувача** Якщо на офіційному етапі прошивки не потрібно залишатися на зв'язку. Не відключіть контролер під час оновлення.
 
@@ -659,7 +659,7 @@ ROM Файли не поставляються GW GUI. Використовуй�
 
 Відкрийте історію роботи для перевірки збережених колод за допомогою операції.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/operation-history-en.png" alt="Історія діяльності" width="68%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/operation-history-en.png" alt="Історія діяльності" width="68%"></p>
 
 Виберіть журнал зліва для відображення його вмісту. **Експорт** зберігає копію для діагностики або підтримки. Шляхи і командні рядки можуть містити імена папок, тому огляд експортованих колод до їх спільного доступу.
 
@@ -673,7 +673,7 @@ ROM Файли не поставляються GW GUI. Використовуй�
 
 ## Дані та переносне використання
 
-GW GUI зберігає дані користувачів, відокремлені від додатків. Залежно від вибраного пакету та режиму, налаштувань, журналів, завантажених інструментів, компонентів емулятора, захоплення, станів та конфігурації машин зберігаються в додатку `Data` каталог або в налаштуваннях розташування даних користувачів.
+Retro Media Lab зберігає дані користувачів, відокремлені від додатків. Залежно від вибраного пакету та режиму, налаштувань, журналів, завантажених інструментів, компонентів емулятора, захоплення, станів та конфігурації машин зберігаються в додатку `Data` каталог або в налаштуваннях розташування даних користувачів.
 
 Перед заміною або переміщенням портативної установки, зберігайте повну папку додатків разом і назад вгору `Data` папка. Не перемістіть окремі файли з `lib`, оскільки програма вирішує власні та сторонні бібліотеки з цієї структури.
 
@@ -762,7 +762,7 @@ GW GUI зберігає дані користувачів, відокремле�
 4. Перевірити статус контролера та налаштування диска.
 5. Пробіг **Інформація про контролер** якщо виявлення досягається, але команди не можуть.
 
-Якщо це ще не з'являється, спробуйте інший прямий USB порт і кабель, потім rescan. Перевірте диспетчер пристроїв Windows для нещодавно виявлених серійних пристроїв. Контролер видимий для Windows, але відсутній GW GUI зазвичай вказує на зайнятий порт, конфігурацію застібки, або проблему інструментів Host Tools; контролер відсутній від точок Windows до USB, потужність, драйвер або обладнання.
+Якщо це ще не з'являється, спробуйте інший прямий USB порт і кабель, потім rescan. Перевірте диспетчер пристроїв Windows для нещодавно виявлених серійних пристроїв. Контролер видимий для Windows, але відсутній Retro Media Lab зазвичай вказує на зайнятий порт, конфігурацію застібки, або проблему інструментів Host Tools; контролер відсутній від точок Windows до USB, потужність, драйвер або обладнання.
 
 ### `gw.exe` не знайдено
 
@@ -772,7 +772,7 @@ GW GUI зберігає дані користувачів, відокремле�
 
 ### Операція використовує неправильний двигун
 
-Відкрито **Варіанти > Двигуни** і перевірте двигун, призначений для точної роботи. GW GUI не мовчазно впаде до іншого двигуна.
+Відкрито **Варіанти > Двигуни** і перевірте двигун, призначений для точної роботи. Retro Media Lab не мовчазно впаде до іншого двигуна.
 
 Налаштування двигуна роздільні: зміна двигуна перетворення не змінює читання, написання або Disk Explorer. Відновити роботу після збереження опції і підтвердити створену команду в консолі.
 
@@ -815,7 +815,7 @@ GW GUI зберігає дані користувачів, відокремле�
 
 ## Глосарій
 
-| Терміни | Значення в GW GUI |
+| Терміни | Значення в Retro Media Lab |
 |---|---|
 | Контролер | Про нас Greaseweazle Інтерфейс обладнання підключений USB |
 | Приват | Фізичний привід, прикріплений до контролера |

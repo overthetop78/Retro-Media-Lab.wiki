@@ -1,8 +1,8 @@
-[🌐 Languages / Langues](https://github.com/overthetop78/GW-GUI/wiki/Home)
+[🌐 Languages / Langues](https://github.com/overthetop78/Retro-Media-Lab/wiki/Home)
 
-# GW GUI Käyttäjän opas
+# Retro Media Lab Käyttäjän opas
 
-GW GUI on Windows-sovellus lukemiseen, kirjoittamiseen, muuntamiseen, tarkastukseen ja emulointiin levykuvat. Se voi hallita Greaseweazle laitteisto, työskennellä levykuvatiedostoja kautta sen sisäinen moottori, ja ajaa tallennettu emuloitu-kone kokoonpanot.
+Retro Media Lab on Windows-sovellus lukemiseen, kirjoittamiseen, muuntamiseen, tarkastukseen ja emulointiin levykuvat. Se voi hallita Greaseweazle laitteisto, työskennellä levykuvatiedostoja kautta sen sisäinen moottori, ja ajaa tallennettu emuloitu-kone kokoonpanot.
 
 Tässä oppaassa kuvataan sovelluksen nykyisessä versiossa esitetty englanninkielinen käyttöliittymä. Se on kirjoitettu lähde tulostettavan käyttöohjeen: kuvakaappaukset kuvaavat ohjaimia, kun taas ympäröivä teksti selittää, mitä valita, miksi valita se, ja miten tarkistaa tulos.
 
@@ -10,7 +10,7 @@ Tässä oppaassa kuvataan sovelluksen nykyisessä versiossa esitetty englanninki
 
 ### Miten tätä opasta käytetään
 
-Jos käytät tätä ensimmäistä kertaa GW GUI, täydellinen [Aloitus](#getting-started), sitten seuraa [Luetaan levy](#reading-a-disk). Jos sovellus on jo konfiguroitu, mene suoraan leikkaukseen, jonka haluat suorittaa. Vaihtoehdot luvut toimivat viitteenä, kun menettely pyytää sinua muuttamaan aseman, moottorin, profiilin tai emuloitu koneen asetuksia.
+Jos käytät tätä ensimmäistä kertaa Retro Media Lab, täydellinen [Aloitus](#getting-started), sitten seuraa [Luetaan levy](#reading-a-disk). Jos sovellus on jo konfiguroitu, mene suoraan leikkaukseen, jonka haluat suorittaa. Vaihtoehdot luvut toimivat viitteenä, kun menettely pyytää sinua muuttamaan aseman, moottorin, profiilin tai emuloitu koneen asetuksia.
 
 Liitännän nimet näytetään **rohkea**. Tiedostonimet, polut, komennot ja kirjaimelliset arvot näytetään `code`. Huomautukset selittävät normaalin käyttäytymisen; varoitukset tunnistavat toiminnot, jotka voivat muuttaa levyä, ohjainta tai tallennettua kokoonpanoa.
 
@@ -40,7 +40,7 @@ Liitännän nimet näytetään **rohkea**. Tiedostonimet, polut, komennot ja kir
 
 ## Työnkulun ymmärtäminen
 
-GW GUI erottaa fyysisen levyn toiminnot kuvatiedoston toiminnoista:
+Retro Media Lab erottaa fyysisen levyn toiminnot kuvatiedoston toiminnoista:
 
 | Tavoite | Syöte | Tulos | Suositeltava sivu |
 |---|---|---|---|
@@ -63,7 +63,7 @@ Suojellakseen, ensin tehdä raaka kiinniotto ja pitää se ennallaan isäntä. L
 - Asetettu polku `gw.exe` käytettäessä Greaseweazle Host Tools Moottori.
 - Laillisesti saadut ROM tiedostoja, kun emuloitu kone tarvitsee niitä.
 
-Sovellus tarkistaa tarvittavan .NET-käyttöajan käynnistettäessä. Jos se puuttuu, seuraa asennuskehotusta ja käynnistä se uudelleen GW GUI.
+Sovellus tarkistaa tarvittavan .NET-käyttöajan käynnistettäessä. Jos se puuttuu, seuraa asennuskehotusta ja käynnistä se uudelleen Retro Media Lab.
 
 ### Ennen laitteiston liittämistä
 
@@ -75,11 +75,11 @@ Tarkista seuraavat tiedot ennen kuin suoritat fyysisen levyn toimintaa:
 4. Varmista, että aseman koko ja tiheys vastaavat levyä.
 5. Write-protect lähdelevyn mahdollisuuksien mukaan.
 
-GW GUI ei voi estää virheellistä kaapelointia, sopimatonta tehoa tai mekaanisesti vaarallista ajoa. Testaa tuntematon laitteisto, jossa on käytetty levy ensin.
+Retro Media Lab ei voi estää virheellistä kaapelointia, sopimatonta tehoa tai mekaanisesti vaarallista ajoa. Testaa tuntematon laitteisto, jossa on käytetty levy ensin.
 
 ### Ensimmäinen laukaisu
 
-1. Avaa `gwgui.exe`.
+1. Avaa `retromedialab.exe`.
 2. Avaa **Valinnat**.
 3. Sisään **Ohjaimet ja asemat**, skannaa säätimen ja määrittää aseman.
 4. Tarkista tai valitse valittu polku `gw.exe`.
@@ -92,7 +92,7 @@ Työasetukset näyttävät ohjaimen ja aseman tilapalkissa, esimerkiksi aseman n
 
 ### Moottorin valinta
 
-GW GUI voi paljastaa useamman kuin yhden toteutuksen joissakin toimissa. • **Greaseweazle Host Tools** moottori vetoaa määritetty `gw.exe`; sisäinen GW GUI moottorin kahvat tuettu toiminta sovelluksen sisällä. Moottorin valinta on selkeä ja riippumaton lukemiseen, kirjoittamiseen, muuntamiseen ja Disk ExplorerJos valittu moottori ei tue toimenpidettä, GW GUI ilmoittaa, että ehto sijasta moottoreiden automaattisesti.
+Retro Media Lab voi paljastaa useamman kuin yhden toteutuksen joissakin toimissa. • **Greaseweazle Host Tools** moottori vetoaa määritetty `gw.exe`; sisäinen Retro Media Lab moottorin kahvat tuettu toiminta sovelluksen sisällä. Moottorin valinta on selkeä ja riippumaton lukemiseen, kirjoittamiseen, muuntamiseen ja Disk ExplorerJos valittu moottori ei tue toimenpidettä, Retro Media Lab ilmoittaa, että ehto sijasta moottoreiden automaattisesti.
 
 ## Pääikkuna
 
@@ -129,7 +129,7 @@ Tilarivin vasen puoli tunnistaa aktiivisen fyysisen aseman. Keskus näyttää ak
 
 Avaa **Lue** välilehti tallentaa fyysinen levyke kuvana.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-read-en.png" alt="Lue välilehti" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-read-en.png" alt="Lue välilehti" width="78%"></p>
 
 ### Perusmenettely
 
@@ -186,7 +186,7 @@ Jos toistuvat lukemat eroavat toisistaan, säilytä jokainen raaka pyydystys eik
 
 Avaa **Kirjoita** välilehti kirjoittaa olemassa olevan kuvan fyysiselle levykkeelle.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-write-en.png" alt="Kirjoita välilehti" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-write-en.png" alt="Kirjoita välilehti" width="78%"></p>
 
 ### Perusmenettely
 
@@ -225,7 +225,7 @@ Jos kirjoitus epäonnistuu yhdenmukaisissa kappaleissa, tarkista levyn kunto, ti
 
 • **Muuntaminen** välilehti muuntaa lähdekuvan yhdeksi tai useaksi kohdeformaatiksi.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-conversion-en.png" alt="Muunnosvälilehti" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-conversion-en.png" alt="Muunnosvälilehti" width="78%"></p>
 
 ### Perusmenettely
 
@@ -263,7 +263,7 @@ Muuntaminen voi olla täydellinen samalla kun ilmoitetaan määrämuotoon kuuluv
 
 • **Visualisointi** välilehti näyttää kuvan rakenteen ja tiedonjaon.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-visualization-en.png" alt="Visualisointivälilehti" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-visualization-en.png" alt="Visualisointivälilehti" width="78%"></p>
 
 1. Klikkaa **Avaa levykuva**.
 2. Säilytä **Automaattinen tunnistus** käytössä tai valitse kone ja muoto käsin.
@@ -292,7 +292,7 @@ Aloita linkitetyllä zoomilla, jonka avulla molempia puolia voidaan verrata sama
 
 • **Disk Explorer** välilehti selaa tuettuja levykuvia tiedostohierarkiana.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-disk-explorer-en.png" alt="Disk Explorer välilehti" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-disk-explorer-en.png" alt="Disk Explorer välilehti" width="78%"></p>
 
 1. Avaa olemassa oleva kuva tai lue levy.
 2. Säilytä **Automaattinen tunnistus** käytössä, ellei sinun tarvitse pakottaa konetta tai muotoa.
@@ -316,7 +316,7 @@ Vahvista ensin, että kuvapolku on oikea. Tarkista sitten havaittu kone ja muoto
 
 • **Työkalut** välilehtiryhmät Greaseweazle huoltotoimet.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-tools-en.png" alt="Työkalut- välilehti" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-tools-en.png" alt="Työkalut- välilehti" width="78%"></p>
 
 Valitse komento vasemmalla olevasta luettelosta, tarkista sen parametrit ja napsauta sitten **Suorita**. Tuhoavia tai laitteistoa vaihtavia komentoja tulisi käyttää vain valitun ohjaimen ja aseman tarkistamisen jälkeen.
 
@@ -330,7 +330,7 @@ Yksittäiset diagnostiset ikkunat on kuvattu [Hardware diagnostiikka ja huolto](
 
 • **Emulsio ** välilehtiluettelot tallennettuja asetuksia. Valitse yksi ja napsauta ** Avaa**. Jokainen käynnissä kone näkyy omassa välilehdessä.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-emulation-welcome-en.png" alt="Emulsio tervetuliaisnäyttö" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-emulation-welcome-en.png" alt="Emulsio tervetuliaisnäyttö" width="78%"></p>
 
 Luo ja muokkaa koneita **Vaihtoehdot > Emulsio > Asetukset ** sekä ** Vaihtoehdot > Emulsio > Amiga**.
 
@@ -338,7 +338,7 @@ Jos asetuksia ei näy, luo yksi asetuksiin ensin. Tallennetussa konfiguraatiossa
 
 ### Moottorin ohjauslaitteet
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-emulation-running-en.png" alt="Ajoemuloitu kone" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-emulation-running-en.png" alt="Ajoemuloitu kone" width="78%"></p>
 
 Käyttökoneen työkalupalkki tarjoaa tehoa, taukoa, nollausta, tallennustilaa, kuormitustilaa, kaappausta ja näyttöohjaimia. Se osoittaa myös:
 
@@ -379,7 +379,7 @@ Avaa **Valinnat** pääikkunasta määrittääksesi sovelluksen.
 
 ### Yleistä
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-general-en.png" alt="Yleiset vaihtoehdot" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-general-en.png" alt="Yleiset vaihtoehdot" width="72%"></p>
 
 • **Yleistä** välilehti sisältää:
 
@@ -395,7 +395,7 @@ Tiedostonimen esikatselupäivitykset ennen tiedostojen luomista. Sen avulla void
 
 ### lokit
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-logs-en.png" alt="Lokivalinnat" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-logs-en.png" alt="Lokivalinnat" width="72%"></p>
 
 Kirjautuminen voidaan määrittää itsenäisesti kullekin operaatiolle. Valitse jokaisen luokan osalta, tallennetaanko lokit, asetetaan maksimitiedostokoko ja päätetään, onko aiemmat lokit säilytettävä. Koko `0` tarkoittaa rajattomasti. **Avaa kansio** avaa nykyisen lokihakemiston.
 
@@ -403,7 +403,7 @@ Käytä **Säilytä aiemmat lokit** Säilyttäminen ja diagnostinen työ, jos hi
 
 ### Ohjaimet ja asemat
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-controllers-and-drives-en.png" alt="Ohjaimet ja asemat" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-controllers-and-drives-en.png" alt="Ohjaimet ja asemat" width="72%"></p>
 
 Käytä tätä välilehteä:
 
@@ -433,15 +433,15 @@ Käytä roskakorin ohjausta vain tallennetun konfiguraation poistamiseen; se ei 
 
 ### Moottorit
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-engines-en.png" alt="Moottorin valinta" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-engines-en.png" alt="Moottorin valinta" width="72%"></p>
 
-Valitse moottori itsenäisesti lukemiseen, kirjoittamiseen, muuntamiseen, ja Disk Explorer. Valittua moottoria käytetään tiukasti: jos se ei pysty suorittamaan pyydettyä toimintaa, GW GUI ilmoittaa rajoituksesta moottorien hiljaisen kytkemisen sijaan.
+Valitse moottori itsenäisesti lukemiseen, kirjoittamiseen, muuntamiseen, ja Disk Explorer. Valittua moottoria käytetään tiukasti: jos se ei pysty suorittamaan pyydettyä toimintaa, Retro Media Lab ilmoittaa rajoituksesta moottorien hiljaisen kytkemisen sijaan.
 
 Tämä riippumattomuus on tahallista. Esimerkiksi fyysiset lukemat voivat käyttää Greaseweazle Host Tools kun kuvan muuntaminen ja etsintä käyttää sisäistä moottoria. Tallenna moottorivalinnat profiiliin tai projektin muistiin, kun uusittavuus on tärkeää.
 
 ### Profiilit
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-profiles-en.png" alt="Profiilit" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-profiles-en.png" alt="Profiilit" width="72%"></p>
 
 Profiilit tallentavat uudelleenkäytettäviä asetuksia lukemiseen, kirjoittamiseen ja muuntamiseen. Valitse profiilien hallintaan sopiva luokka. Valittu profiili näkyy pääikkunan tilapalkissa ja käyttönäytöissä.
 
@@ -453,7 +453,7 @@ Käytä profiileja toistuviin työnkulkuihin eikä selittämättöminä kokoelmi
 
 ### Yleiset emulointikansiot
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-general-en.png" alt="Yleiset emulointivaihtoehdot" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-general-en.png" alt="Yleiset emulointivaihtoehdot" width="72%"></p>
 
 Aseta jaettu emulointi tallennuskansio ja oletuskansiot kaappauksille ja tallennetuille olosuhteille. **Avaa kansio** avaa jaetun sijainnin File Explorerissa.
 
@@ -461,7 +461,7 @@ Pidä kaappaukset ja tallennetut tilat erillisissä kansioissa. Tallennus on tav
 
 ### Pikanäppäimet
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-shortcuts-en.png" alt="Emulsio pikanäppäimet" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-shortcuts-en.png" alt="Emulsio pikanäppäimet" width="72%"></p>
 
 Etsi toimintoa tai avainta, anna tai poista pikanäppäimet, palauta oletukset ja selvät ristiriidat. Tilasarakkeessa yksilöidään pätevät ja ristiriitaiset tehtävät.
 
@@ -469,7 +469,7 @@ Jos haluat muuttaa pikanäppäintä, etsi toiminto, napsauta **Määrittele **, 
 
 ### Tallennetut kokoonpanot
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-configurations-en.png" alt="Tallennetut emulointikokoonpanot" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-configurations-en.png" alt="Tallennetut emulointikokoonpanot" width="72%"></p>
 
 Tämä sivu listaa tallennetut koneet. Valitse muokattava asetus **Amiga** Lasku. Voit päivittää luetteloa tai poistaa valitun asetukset.
 
@@ -481,7 +481,7 @@ Nykyinen käyttöliittymä tarjoaa yksityiskohtaiset tiedot Amiga asetussivut. S
 
 ### Yleistä
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-general-en.png" alt="Amiga yleiset asetukset" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-general-en.png" alt="Amiga yleiset asetukset" width="72%"></p>
 
 Valitse Amiga malli, tallenna konfiguraatio, asenna tai korvaa emulaattoriversio, ja määritellä oletuskansioita kiintolevyille ja muille medialle. **Hakuversiot** Kysy virallisen emulaattoriversion lähteestä.
 
@@ -489,7 +489,7 @@ Aloita mallista, koska se rajoittaa myöhempiä sivuja. Muuttaminen voi muuttaa 
 
 ### CPU
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-cpu-en.png" alt="Amiga CPU asetukset" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-cpu-en.png" alt="Amiga CPU asetukset" width="72%"></p>
 
 • CPU sivu näyttää konemallin valitseman prosessorin ja tarjoaa yhteensopivan tarkkuuden, FPU, ja nopeusvalinnat. Valittuun malliin kuulumattomat vaihtoehdot eivät ole käytössä.
 
@@ -502,7 +502,7 @@ Perustason konfiguraatiota varten pidetään mallista johdettu CPU ja alkuperäi
 
 ### RAM
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-ram-en.png" alt="Amiga RAM asetukset" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-ram-en.png" alt="Amiga RAM asetukset" width="72%"></p>
 
 Aseta siru RAM, Hitaasti RAM, Nopea RAM, ja tuettu laajennusmuisti. Yhteensopivuusviestit selittävät valitun koneen rajoitukset, ja konfiguroitu kokonaismuisti näkyy alareunassa.
 
@@ -510,17 +510,17 @@ Aseta siru RAM, Hitaasti RAM, Nopea RAM, ja tuettu laajennusmuisti. Yhteensopivu
 
 ### ROM
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-rom-en.png" alt="Amiga ROM asetukset" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-rom-en.png" alt="Amiga ROM asetukset" width="72%"></p>
 
 Valitse järjestelmä Kickstart ROM, valinnainen laajennettu ROMja ROM Avain. Havaittu...ROM luettelo näyttää nimet, korjaukset ja yhteensopivuus valitun mallin kanssa. Valitse havaittu ROM ja napsauta **Käyttö**, tai selaa tiedostoa manuaalisesti.
 
-ROM tiedostoja ei toimiteta GW GUI. Käytä ROMs sinulla on laillinen oikeus käyttää.
+ROM tiedostoja ei toimiteta Retro Media Lab. Käytä ROMs sinulla on laillinen oikeus käyttää.
 
 Havaittu luettelo on parempi kuin arvata tiedostonimestä: se raportoi ROM henkilöllisyys ja tarkistus sekä arviointi yhteensopivuudesta valitun mallin kanssa. **Yhteensopiva ** on tavanomainen valinta; ** Osittain yhteensopiva ** osoittaa, että ROM voi käynnistyä, mutta ei täsmää koneeseen. ** Päivitä ** skannaa uudelleen määritetty ROM sijainti. ** Käyttö** määrittää valitun havaitun ROM kokoonpanoon.
 
 ### Video
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-video-en.png" alt="Amiga videoasetukset" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-video-en.png" alt="Amiga videoasetukset" width="72%"></p>
 
 Muokkaa videostandardia, kuvasuhdetta, resoluutiota, linjatilaa, rajaviivan rajaamista, renderointia, värisyvyyttä, rungon hyppyä, gamma- ja välkkymistä. Lisäpiirisarjaasetukset ovat saatavilla sivua alaspäin, kun valittu malli tukee niitä.
 
@@ -541,7 +541,7 @@ Vaihda yksi näyttöasetus kerrallaan. Jos emulointiikkuna muuttuu tyhjäksi tai
 
 ### Ääni
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-audio-en.png" alt="Amiga ääniasetukset" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-audio-en.png" alt="Amiga ääniasetukset" width="72%"></p>
 
 Ota audio käyttöön tai poista käytöstä, valitse ulostulolaite ja latenssi, määritä sitten interpolointi, Amiga Suodatus, suodatintyyppi, stereoiden erottelu, levyke-ajoääni ja CD-audio-tilavuus.
 
@@ -549,7 +549,7 @@ Pienempi latenssi vähentää viivettä, mutta voi aiheuttaa keskeytyksiä kiire
 
 ### Varastointi
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-storage-en.png" alt="Amiga säilytysasetukset" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-storage-en.png" alt="Amiga säilytysasetukset" width="72%"></p>
 
 Tallennussivulla luetellaan laitetunnisteet, -tyypit, -mallit, siihen liittyvät välineet ja käytettävissä olevat toiminnot. Lisää, määritä tai poista laitteita tästä. Levykkeet ja CD-levyt voidaan lisätä tai vaihtaa suoraan käynnissä olevasta koneesta.
 
@@ -557,7 +557,7 @@ Tallennussivulla luetellaan laitetunnisteet, -tyypit, -mallit, siihen liittyvät
 
 ### Näppäimistö
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-keyboard-en.png" alt="Amiga näppäimistön asetukset" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-keyboard-en.png" alt="Amiga näppäimistön asetukset" width="72%"></p>
 
 Etsi Amiga avaimet ja isäntätehtävät, uusien avaimien antaminen, kartoitusten poistaminen, oletusarvojen palauttaminen tai selvät ristiriidat. Tilasarake ilmoittaa, onko jokainen toimeksianto pätevä.
 
@@ -565,7 +565,7 @@ Vasen sarake nimeää emulgoidun Amiga avain; **Assosiaatio** näyttää isänt�
 
 ### Hiiri
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-mouse-en.png" alt="Amiga hiiren asetukset" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-mouse-en.png" alt="Amiga hiiren asetukset" width="72%"></p>
 
 Aseta fyysinen hiiren nopeus, valitse mikä analoginen tikku ohjaa hiirtä, säädä analoginen kuollut vyöhyke ja nopeus ja määritä hiiren toimintakartoitukset. Palauta oletusarvot tai selkeät kartoitusristiriidat tarvittaessa.
 
@@ -573,7 +573,7 @@ Lisää kuollutta vyöhykettä, jos ohjain aiheuttaa vinkkerin ajelehtimisen. S�
 
 ### Valvojat
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-controllers-en.png" alt="Amiga ohjaimen asetukset" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-controllers-en.png" alt="Amiga ohjaimen asetukset" width="72%"></p>
 
 Havaitse kytketyt ohjaimet, aseta laitteet ja ohjaintyypit Amiga portit, ja määrittää ohjaimen kartoitusten ja turbo-palo asetukset. Käytettävissä olevat valinnat riippuvat havaitusta laitteistosta ja valitusta koneesta.
 
@@ -585,15 +585,15 @@ Nämä ikkunat avataan **Työkalut ** Lasku. Jokainen ikkuna esikatselee luotuja
 
 ### Rekisterinpitäjän tiedot
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-controller-information-en.png" alt="Rekisterinpitäjän tiedot" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-controller-information-en.png" alt="Rekisterinpitäjän tiedot" width="62%"></p>
 
 Näyttää valitun ohjaimen ilmoittamat tiedot. Laajenna **Raakatuotanto** kun tarvitset täydellisen komennon.
 
-Käytä tätä ensimmäisenä diagnostisena komentona. Onnistunut vastaus vahvistaa, että GW GUI voi käynnistää asetellut isäntätyökalut suoritettavaksi ja kommunikoida valitun laitteen kanssa. Tallenna laitteisto- ja laitteistotiedot ennen päivitystä.
+Käytä tätä ensimmäisenä diagnostisena komentona. Onnistunut vastaus vahvistaa, että Retro Media Lab voi käynnistää asetellut isäntätyökalut suoritettavaksi ja kommunikoida valitun laitteen kanssa. Tallenna laitteisto- ja laitteistotiedot ennen päivitystä.
 
 ### USB kaistanleveys
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-usb-bandwidth-en.png" alt="USB kaistanleveys" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-usb-bandwidth-en.png" alt="USB kaistanleveys" width="62%"></p>
 
 Toimenpiteet käytettävissä USB viestintäkaistanleveys. Käyttää sitä diagnosoida epävakaita siirtoja tai sopimaton USB yhteys.
 
@@ -601,7 +601,7 @@ Sulje muut ohjelmistot ohjaimella ennen testausta. Toista mittaus vaihtamisen j�
 
 ### Käyttönopeus
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-drive-speed-en.png" alt="Käyttönopeus" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-drive-speed-en.png" alt="Käyttönopeus" width="62%"></p>
 
 Mittaa ajon pyörimisnopeuden. Lisää mittausten määrää, kun tarvitset edustavamman tuloksen.
 
@@ -609,7 +609,7 @@ Yksi mittaus on nopea tarkistus; useat mittaukset osoittavat, onko nopeus vakaa.
 
 ### Etsi pää
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-seek-head-en.png" alt="Etsi pää" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-seek-head-en.png" alt="Etsi pää" width="62%"></p>
 
 Siirtää aseman pään valittuun sylinteriin. **Salli äärimmäiset sylinterit ** luvat, jotka ovat tavallisesti rajoitettuja, ja ** Pidä moottori käynnissä** jättää moottorin käynnissä operaation aikana. Käytä äärimmäisiä asentoja vain silloin, kun laitteistomenettely nimenomaisesti vaatii niitä.
 
@@ -617,7 +617,7 @@ Normaali etsiminen on hyödyllistä vahvistaa pään liikkeen tai sijainnin enne
 
 ### Aja linjausdiagnostiikkaa
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-drive-alignment-en.png" alt="Aja linjausdiagnostiikkaa" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-drive-alignment-en.png" alt="Aja linjausdiagnostiikkaa" width="62%"></p>
 
 Se lukee usein ajolinja-analyysiä varten. Se tukee kappaleiden valintaa, vallankumousta ja lukumääriä, dekoodausmuotoa, raakavuota, indeksiä, nopeutta, PLL, tiheys-pin, kova-ala, TG43, ja käänteisdata vaihtoehtoja. Tasaustyö edellyttää asianmukaista viitemediaa ja laitteistotietoa.
 
@@ -625,7 +625,7 @@ Aloita tunnetulla referenssilevyllä ja pienimmillä ohitussarjoilla. **Vaihdeta
 
 ### Laitteiston nastat
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-hardware-pins-en.png" alt="Laitteiston nastat" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-hardware-pins-en.png" alt="Laitteiston nastat" width="62%"></p>
 
 Luee tai muuttaa tuettua ohjaimen piniä. Valitse tappi, ota käyttöön **Vaihda piniä ** vain kirjoittaessaan arvoa ja valitse ** Korkea taso** jos suunniteltu laitteiston käyttö sitä edellyttää.
 
@@ -633,7 +633,7 @@ Kun **Vaihda piniä** Ei käytössä, komento kuulustelee sokkaa. Tämä on turv
 
 ### Nollaa ohjain
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-reset-controller-en.png" alt="Nollaa ohjain" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-reset-controller-en.png" alt="Nollaa ohjain" width="62%"></p>
 
 Palauttaa Greaseweazle ohjain. Käytä tätä, kun ohjain havaitaan, mutta ei enää vastaa normaalisti.
 
@@ -641,7 +641,7 @@ Odota minkä tahansa aktiivisen levyn toiminnan päättymistä ennen uudelleenas
 
 ### Viivästykset
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-delays-en.png" alt="Valvojan viivästykset" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-delays-en.png" alt="Valvojan viivästykset" width="62%"></p>
 
 Lukee tai muuttaa ohjaimen ajoitusarvoja, kuten valinta, pään askel, asettua, moottori, automaattinen valinta, kirjoittaa ajoitus, ja indeksi maski viiveitä. Ota käyttöön vain arvot, joita aiot muuttaa.
 
@@ -649,7 +649,7 @@ Tarkastamattomat kentät jättävät vastaavan säätimen arvon ennalleen. Ennen
 
 ### Firmware
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-firmware-en.png" alt="Firmware-päivitys" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-firmware-en.png" alt="Firmware-päivitys" width="62%"></p>
 
 Päivittää ohjainohjelmistoa. **Päivitä bootloader** on nimenomaisesti merkitty riskialttiiksi, ja sen olisi pysyttävä toimintakyvyttömänä, ellei virallinen ohjelmistomenettely sitä edellytä. Älä irrota ohjainta päivityksen aikana.
 
@@ -659,7 +659,7 @@ Ennen päivitystä vahvista, että **Rekisterinpitäjän tiedot**, käytä vakaa
 
 Avaa toimintahistoria tarkistaa tallennetut lokit operoinnin.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/operation-history-en.png" alt="Toimintahistoria" width="68%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/operation-history-en.png" alt="Toimintahistoria" width="68%"></p>
 
 Valitse vasemmalta loki näyttääksesi sen sisällön. **Vie** tallentaa kopion diagnostiikkaa tai tukea varten. Polut ja komentorivit voivat sisältää henkilökohtaisia kansioiden nimiä, joten tarkista viedyt lokit ennen niiden jakamista.
 
@@ -673,7 +673,7 @@ Kun vertaat kahta yritystä, tarkista, että ohjain, ajaa, moottori, profiili, l
 
 ## Sovellustiedot ja kannettava käyttö
 
-GW GUI pitää käyttäjän tiedot erillään sovellus binäärit. Valitusta paketista ja tilasta riippuen asetukset, lokit, ladatut työkalut, emulaattorin komponentit, sieppaukset, tilat ja konekokoonpanot tallennetaan joko sovellukseen `Data` kansiossa tai konfiguroiduissa käyttäjätietopaikoissa.
+Retro Media Lab pitää käyttäjän tiedot erillään sovellus binäärit. Valitusta paketista ja tilasta riippuen asetukset, lokit, ladatut työkalut, emulaattorin komponentit, sieppaukset, tilat ja konekokoonpanot tallennetaan joko sovellukseen `Data` kansiossa tai konfiguroiduissa käyttäjätietopaikoissa.
 
 Ennen kuin korvaat kannettavan asennuksen tai liikutat sitä, pidä koko hakemuskansio koossa ja varmuuskopioi `Data` kansio. Älä siirrä yksittäisiä tiedostoja `lib`, koska sovellus ratkaisee omat ja kolmannen osapuolen kirjastot tästä rakenteesta.
 
@@ -762,7 +762,7 @@ Ennen laitteistonvaihtotyökalua:
 4. Tarkista ohjaimen tila ja aseman asetukset.
 5. Juokse **Rekisterinpitäjän tiedot** jos havaitseminen onnistuu, mutta käskyt epäonnistuvat.
 
-Jos se ei vieläkään näy, kokeile toista suoraa USB Portti ja kaapeli, sitten uudelleenskannaus. Tarkista Windows-laitteen hallinta uudesta sarjalaitteesta. Ohjain näkyy Windows mutta puuttuu GW GUI yleensä osoittaa kiireinen portti, vaikea kokoonpano, tai Host Tools ongelma; ohjain puuttuu Windows osoittaa USB, teho, kuljettaja, tai laitteisto.
+Jos se ei vieläkään näy, kokeile toista suoraa USB Portti ja kaapeli, sitten uudelleenskannaus. Tarkista Windows-laitteen hallinta uudesta sarjalaitteesta. Ohjain näkyy Windows mutta puuttuu Retro Media Lab yleensä osoittaa kiireinen portti, vaikea kokoonpano, tai Host Tools ongelma; ohjain puuttuu Windows osoittaa USB, teho, kuljettaja, tai laitteisto.
 
 ### `gw.exe` ei löytynyt
 
@@ -772,7 +772,7 @@ Valittuasi sen, suorita **Rekisterinpitäjän tiedot**. Jos tämä ei onnistu en
 
 ### Toiminta käyttää väärää moottoria
 
-Avaa **Vaihtoehdot > Moottorit** ja tarkistaa koneen tähän tarkoitukseen. GW GUI ei hiljaa putoa takaisin toiseen moottoriin.
+Avaa **Vaihtoehdot > Moottorit** ja tarkistaa koneen tähän tarkoitukseen. Retro Media Lab ei hiljaa putoa takaisin toiseen moottoriin.
 
 Moottorin asetukset ovat erillisiä: muuntomoottorin vaihtaminen ei muuta lukemista, kirjoittamista tai Disk Explorer. Avaa epäonnistuva toiminto uudelleen tallennuksen jälkeen ja vahvista luotu komento konsolissa.
 
@@ -815,7 +815,7 @@ Toista lukeminen uudelle tiedostonimelle, lisää tarvittaessa vallankumouksia j
 
 ## Sanasto
 
-| Termi | Merkitys GW GUI |
+| Termi | Merkitys Retro Media Lab |
 |---|---|
 | Kontrolleri | • Greaseweazle laitteistoliitäntä kytketty yli USB |
 | Asema | Ohjaimeen kiinnitetty fyysinen levykeasema |

@@ -1,8 +1,8 @@
-[🌐 Languages / Langues](https://github.com/overthetop78/GW-GUI/wiki/Home)
+[🌐 Languages / Langues](https://github.com/overthetop78/Retro-Media-Lab/wiki/Home)
 
-# GW GUI คู่มือผู้ใช้
+# Retro Media Lab คู่มือผู้ใช้
 
-GW GUI เป็นโปรแกรมวินโดวส์สําหรับอ่าน, เขียน, แปลงภาพ, และจําลองภาพ มันควบคุมได้ Greaseweazle ฮาร์ดแวร์, ทํางานกับแฟ้มอิมเมจของดิสก์ผ่านกลไกภายในของมัน, และประมวลผลการปรับแต่งเครื่องจําลองการทํางาน
+Retro Media Lab เป็นโปรแกรมวินโดวส์สําหรับอ่าน, เขียน, แปลงภาพ, และจําลองภาพ มันควบคุมได้ Greaseweazle ฮาร์ดแวร์, ทํางานกับแฟ้มอิมเมจของดิสก์ผ่านกลไกภายในของมัน, และประมวลผลการปรับแต่งเครื่องจําลองการทํางาน
 
 ส่วนเสริมนี้ ใช้อธิบายส่วนติดต่อผู้ใช้แบบภาษาอังกฤษที่แสดงอยู่ในรุ่นปัจจุบันของโปรแกรม มี การ เขียน เป็น แหล่ง ข้อมูล ของ คู่มือ ผู้ ใช้ ที่ พิมพ์ ได้: ภาพ หน้าจอ แสดง ถึง การ ควบคุม ส่วน ข้อ ความ ที่ อยู่ รอบ ๆ นั้น อธิบาย ว่า จะ เลือก อะไร, ทําไม จึง เลือก มัน, และ จะ พิสูจน์ ผล อย่าง ไร.
 
@@ -10,7 +10,7 @@ GW GUI เป็นโปรแกรมวินโดวส์สําหร�
 
 ### วิธี ใช้ เครื่อง ชี้ นํา นี้
 
-ถ้านี่เป็นครั้งแรกของคุณ GW GUIเสร็จสมบูรณ์ [เริ่ม](#getting-started)ต่อไปนี้ [กําลังอ่านดิสก์](#reading-a-disk)หากโปรแกรมถูกปรับแต่งไว้แล้ว ให้ไปยังบทสําหรับปฏิบัติการที่คุณต้องการทําโดยตรง ตัวเลือกต่าง ๆ นี้ ใช้เป็นตัวอ้างอิง เมื่อกระบวนการนี้สั่งเปลี่ยนไดรฟ์, เครื่องยนต์, โพรไฟล์, หรือเครื่องจําลองภาพ
+ถ้านี่เป็นครั้งแรกของคุณ Retro Media Labเสร็จสมบูรณ์ [เริ่ม](#getting-started)ต่อไปนี้ [กําลังอ่านดิสก์](#reading-a-disk)หากโปรแกรมถูกปรับแต่งไว้แล้ว ให้ไปยังบทสําหรับปฏิบัติการที่คุณต้องการทําโดยตรง ตัวเลือกต่าง ๆ นี้ ใช้เป็นตัวอ้างอิง เมื่อกระบวนการนี้สั่งเปลี่ยนไดรฟ์, เครื่องยนต์, โพรไฟล์, หรือเครื่องจําลองภาพ
 
 ชื่ออินเทอร์เฟสจะถูกแสดงใน **ตัวหนา** ชื่อแฟ้ม, พาธ, คําสั่ง, และค่าตามตัวอักษรจะถูกแสดงเป็น `code`ข้อสังเกตอธิบายพฤติกรรมปกติ; เตือนให้ระบุการปฏิบัติการที่อาจจะเปลี่ยนแผ่นดิสก์, ตัวควบคุม, หรือการปรับแต่งที่เก็บไว้
 
@@ -40,7 +40,7 @@ GW GUI เป็นโปรแกรมวินโดวส์สําหร�
 
 ## การ เข้าใจ ความ ไหล เวียน ของ งาน
 
-GW GUI แยกการประมวลผลภาพด้วยดิสก์ออกจากปฏิบัติการกับแฟ้มภาพ:
+Retro Media Lab แยกการประมวลผลภาพด้วยดิสก์ออกจากปฏิบัติการกับแฟ้มภาพ:
 
 | เป้าหมาย | นําเข้า | ส่งออก | หน้าแนะนํา |
 |---|---|---|---|
@@ -63,7 +63,7 @@ GW GUI แยกการประมวลผลภาพด้วยดิส�
 - ตําแหน่งที่ปรับแต่ง `gw.exe` เมื่อใช้ Greaseweazle Host Tools เครื่องยนต์
 - ได้รับตามกฏหมาย ROM แฟ้มที่เครื่องจําลองต้องการ
 
-โปรแกรมตรวจสอบเมื่อเริ่มทํางานที่ .NET ถ้ามันขาดหายไป โปรดติดตามการแจ้งเตือนของการติดตั้ง แล้วเริ่มการทํางานใหม่อีกครั้ง GW GUI.
+โปรแกรมตรวจสอบเมื่อเริ่มทํางานที่ .NET ถ้ามันขาดหายไป โปรดติดตามการแจ้งเตือนของการติดตั้ง แล้วเริ่มการทํางานใหม่อีกครั้ง Retro Media Lab.
 
 ### ก่อนเชื่อมต่อฮาร์ดแวร์
 
@@ -75,11 +75,11 @@ Check ต่อไปนี้ก่อนที่จะทําปฏิบ�
 4. ยืนยันขนาดไดรฟ์และความหนาแน่นของดิสก์
 5. ป้องกันแผ่นต้นทางเมื่อเป็นไปได้
 
-GW GUI ไม่ อาจ ป้องกัน ความ เสีย หาย ที่ เกิด จาก การ ขับ รถ แท็กซี่ ที่ ไม่ ถูก วิธี, พลัง ขับ ขี่ ที่ ไม่ เหมาะ สม, หรือ แรง ขับ ที่ ไม่ ปลอด ภัย แบบ เครื่องจักร. ทดสอบฮาร์ดแวร์ที่ไม่คุ้นเคยกับดิสก์ที่ใช้ได้ก่อน
+Retro Media Lab ไม่ อาจ ป้องกัน ความ เสีย หาย ที่ เกิด จาก การ ขับ รถ แท็กซี่ ที่ ไม่ ถูก วิธี, พลัง ขับ ขี่ ที่ ไม่ เหมาะ สม, หรือ แรง ขับ ที่ ไม่ ปลอด ภัย แบบ เครื่องจักร. ทดสอบฮาร์ดแวร์ที่ไม่คุ้นเคยกับดิสก์ที่ใช้ได้ก่อน
 
 ### เปิดตัวครั้งแรก
 
-1. เปิด `gwgui.exe`.
+1. เปิด `retromedialab.exe`.
 2. เปิด **ตัวเลือก**.
 3. ใน **ตัวควบคุมและไดรฟ์** สแกนตัวควบคุมและปรับแต่งไดรฟ์
 4. ตรวจสอบหรือเลือกพาธไปยัง `gw.exe`.
@@ -92,7 +92,7 @@ GW GUI ไม่ อาจ ป้องกัน ความ เสีย ห�
 
 ### เลือกเครื่องยนต์
 
-GW GUI สามารถเปิดเผยวิธีปฏิบัติได้มากกว่าหนึ่งอย่าง เดอะ **Greaseweazle Host Tools** กลไกเรียกค่าปรับแต่ง `gw.exe`สืบค้นภายใน GW GUI ส่วนจับของเครื่องยนต์สนับสนุนการทํางานภายในโปรแกรม การคัดเลือกเครื่องยนต์มีความชัดเจนและอิสระในการอ่าน, การเขียน, การแปลง, และ Disk Explorer. ถ้าปฏิบัติการไม่รองรับเครื่องยนต์ที่เลือกไว้ GW GUI รายงาน สภาพ ดัง กล่าว แทน ที่ จะ เปลี่ยน เครื่อง ยนต์ โดย อัตโนมัติ.
+Retro Media Lab สามารถเปิดเผยวิธีปฏิบัติได้มากกว่าหนึ่งอย่าง เดอะ **Greaseweazle Host Tools** กลไกเรียกค่าปรับแต่ง `gw.exe`สืบค้นภายใน Retro Media Lab ส่วนจับของเครื่องยนต์สนับสนุนการทํางานภายในโปรแกรม การคัดเลือกเครื่องยนต์มีความชัดเจนและอิสระในการอ่าน, การเขียน, การแปลง, และ Disk Explorer. ถ้าปฏิบัติการไม่รองรับเครื่องยนต์ที่เลือกไว้ Retro Media Lab รายงาน สภาพ ดัง กล่าว แทน ที่ จะ เปลี่ยน เครื่อง ยนต์ โดย อัตโนมัติ.
 
 ## หน้าต่างหลัก
 
@@ -129,7 +129,7 @@ GW GUI สามารถเปิดเผยวิธีปฏิบัติ�
 
 เปิดสิ **อ่าน** แท็บเพื่อจับภาพแผ่นฟลอปปีทางกายภาพในรูปแบบอิมเมจ
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-read-en.png" alt="แท็บสําหรับอ่าน" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-read-en.png" alt="แท็บสําหรับอ่าน" width="78%"></p>
 
 ### กระบวนการพื้นฐาน
 
@@ -186,7 +186,7 @@ A **โพรไฟล์** ปรับใช้ชุดพารามิเ�
 
 เปิดสิ **เขียน** แท็บเพื่อเขียนภาพที่มีอยู่ก่อนแล้วไปยังแผ่นฟลอปปี้
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-write-en.png" alt="แท็บการเขียน" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-write-en.png" alt="แท็บการเขียน" width="78%"></p>
 
 ### กระบวนการพื้นฐาน
 
@@ -225,7 +225,7 @@ A **โพรไฟล์** ปรับใช้ชุดพารามิเ�
 
 เดอะ **เปลี่ยน** แท็บเปลี่ยนภาพต้นฉบับเป็นรูปแบบต่าง ๆ ของปลายทาง
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-conversion-en.png" alt="แท็บการแปลง" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-conversion-en.png" alt="แท็บการแปลง" width="78%"></p>
 
 ### กระบวนการพื้นฐาน
 
@@ -263,7 +263,7 @@ A **โพรไฟล์** ปรับใช้ชุดพารามิเ�
 
 เดอะ **การถ่ายภาพ** แท็บ แสดงโครงสร้างและการกระจายข้อมูลของภาพ
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-visualization-en.png" alt="แถบปรับภาพ" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-visualization-en.png" alt="แถบปรับภาพ" width="78%"></p>
 
 1. คลิก **เปิดอิมเมจของดิสก์**.
 2. เก็บไว้ **ตรวจสอบอัตโนมัติ** เปิดหรือเลือกรูปแบบเครื่องจักรด้วยตนเอง
@@ -292,7 +292,7 @@ A **โพรไฟล์** ปรับใช้ชุดพารามิเ�
 
 เดอะ **Disk Explorer** การเรียกดูแท็บต่าง ๆ รองรับภาพจากดิสก์เป็นโครงสร้างแฟ้ม
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-disk-explorer-en.png" alt="Disk Explorer แท็บ" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-disk-explorer-en.png" alt="Disk Explorer แท็บ" width="78%"></p>
 
 1. เปิดภาพหรืออ่านแผ่นที่มีอยู่ก่อนแล้ว
 2. เก็บไว้ **ตรวจสอบอัตโนมัติ** เปิดการทํางาน จนกว่าคุณจะต้องการที่จะบังคับเครื่องหรือรูปแบบ
@@ -316,7 +316,7 @@ Disk Explorer ไม่ ได้ หมาย ความ ว่า ร่อ�
 
 เดอะ **เครื่องมือ** กลุ่มแท็บ Greaseweazle งานซ่อมบํารุง
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-tools-en.png" alt="แท็บเครื่องมือ" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-tools-en.png" alt="แท็บเครื่องมือ" width="78%"></p>
 
 เลือกคําสั่งจากรายการทางด้านซ้าย ทบทวนพารามิเตอร์แล้วคลิก **ประมวลผล** ควรใช้คําสั่งปรับโครงสร้างหรือเปลี่ยนฮาร์ดแวร์ หลังจากตรวจสอบตัวควบคุมและไดรฟ์แล้วเท่านั้น
 
@@ -330,7 +330,7 @@ Disk Explorer ไม่ ได้ หมาย ความ ว่า ร่อ�
 
 เดอะ **จําลอง ** รายการแท็บบันทึกการปรับแต่งแล้ว เลือกหนึ่งแล้วคลิก ** เปิด**...เครื่องวิ่งแต่ละเครื่องปรากฏในแท็บของตัวเอง
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-emulation-welcome-en.png" alt="การจําลองหน้าจอ" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-emulation-welcome-en.png" alt="การจําลองหน้าจอ" width="78%"></p>
 
 สร้างและแก้ไขเครื่องจักรใน **ตัวเลือกต่าง ๆ > จําลอง > การปรับแต่ง ** ถึง ** ตัวเลือกต่าง ๆ > จําลอง > Amiga**.
 
@@ -338,7 +338,7 @@ Disk Explorer ไม่ ได้ หมาย ความ ว่า ร่อ�
 
 ### ควบคุมการทํางานเครื่อง
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-emulation-running-en.png" alt="ประมวลผลเครื่องเลียนแบบ" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-emulation-running-en.png" alt="ประมวลผลเครื่องเลียนแบบ" width="78%"></p>
 
 แถบเครื่องมือรันเครื่อง ให้พลังงาน, หยุด, ตั้งค่าใหม่, บันทึกสถานะ, เรียกโหลด, จับภาพ, และควบคุมการแสดงผล บทความ นี้ ยัง แสดง ให้ เห็น ด้วย ว่า:
 
@@ -379,7 +379,7 @@ Disk Explorer ไม่ ได้ หมาย ความ ว่า ร่อ�
 
 ### ค่าทั่วไป
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-general-en.png" alt="ตัวเลือกทั่วไป" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-general-en.png" alt="ตัวเลือกทั่วไป" width="72%"></p>
 
 เดอะ **ค่าทั่วไป** แท็บบรรจุ:
 
@@ -395,7 +395,7 @@ Disk Explorer ไม่ ได้ หมาย ความ ว่า ร่อ�
 
 ### ปูมบันทึก
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-logs-en.png" alt="ตัวเลือกของปูมบันทึก" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-logs-en.png" alt="ตัวเลือกของปูมบันทึก" width="72%"></p>
 
 การบันทึกสามารถตั้งค่าอิสระสําหรับแต่ละปฏิบัติการได้ สําหรับทุกหมวดหมู่ ให้เลือกว่าจะให้บันทึกปูมบันทึกหรือไม่ ให้ตั้งค่าขนาดแฟ้มสูงสุด และพิจารณาว่าจะให้คงปูมบันทึกตัวก่อนหรือไม่ ขนาดของ `0` หมายถึง ไม่จํากัด **เปิดโฟลเดอร์** เปิดไดเรกทอรีปูมบันทึกตัวปัจจุบัน
 
@@ -403,7 +403,7 @@ Disk Explorer ไม่ ได้ หมาย ความ ว่า ร่อ�
 
 ### ตัวควบคุมและไดรฟ์
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-controllers-and-drives-en.png" alt="ตัวควบคุมและไดรฟ์" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-controllers-and-drives-en.png" alt="ตัวควบคุมและไดรฟ์" width="72%"></p>
 
 ใช้แท็บนี้กับ:
 
@@ -433,15 +433,15 @@ Disk Explorer ไม่ ได้ หมาย ความ ว่า ร่อ�
 
 ### เครื่องยนต์
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-engines-en.png" alt="การเลือก" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-engines-en.png" alt="การเลือก" width="72%"></p>
 
-เลือกเครื่องยนต์อิสระในการอ่าน, เขียน, เปลี่ยน, และ Disk Explorerเครื่องยนต์ที่เลือกไว้จะถูกใช้งานอย่างเข้มงวด: ถ้ามันไม่สามารถดําเนินการตามที่ร้องขอมาได้ GW GUI รายงาน การ จํากัด แทน ที่ จะ เปลี่ยน เครื่อง ยนต์ อย่าง เงียบ ๆ.
+เลือกเครื่องยนต์อิสระในการอ่าน, เขียน, เปลี่ยน, และ Disk Explorerเครื่องยนต์ที่เลือกไว้จะถูกใช้งานอย่างเข้มงวด: ถ้ามันไม่สามารถดําเนินการตามที่ร้องขอมาได้ Retro Media Lab รายงาน การ จํากัด แทน ที่ จะ เปลี่ยน เครื่อง ยนต์ อย่าง เงียบ ๆ.
 
 การเป็นเอกราชนี้เจตนา ตัว อย่าง เช่น การ อ่าน ร่าง กาย อาจ ใช้ Greaseweazle Host Tools ในขณะที่การแปลงภาพและการสํารวจ ใช้กลไกภายใน ตัวเลือกของเครื่องยนต์บันทึกในโพรไฟล์หรือโครงการ หมายเหตุเมื่อความเหลื่อมล้ําที่สําคัญ
 
 ### โพรไฟล์
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-profiles-en.png" alt="โพรไฟล์" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-profiles-en.png" alt="โพรไฟล์" width="72%"></p>
 
 โพรไฟล์เก็บค่าต่าง ๆ ไว้สําหรับการอ่าน, เขียน และทําการแปลง เลือกหมวดหมู่ที่เกี่ยวข้องเพื่อจัดการโพรไฟล์ โพรไฟล์ที่เลือกไว้จะถูกแสดงในแถบสถานะลมหลักและในหน้าจอปฏิบัติการ
 
@@ -453,7 +453,7 @@ Disk Explorer ไม่ ได้ หมาย ความ ว่า ร่อ�
 
 ### โฟลเดอร์การจําลองทั่วไป
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-general-en.png" alt="ตัวเลือกการจําลองทั่วไป" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-general-en.png" alt="ตัวเลือกการจําลองทั่วไป" width="72%"></p>
 
 ตั้งค่าโฟลเดอร์เก็บเอกสารร่วม และโฟลเดอร์ปริยายสําหรับจับภาพและบันทึกสถานะ **เปิดโฟลเดอร์** เปิดตําแหน่งที่ใช้ร่วมกันในการสํารวจแฟ้ม
 
@@ -461,7 +461,7 @@ Disk Explorer ไม่ ได้ หมาย ความ ว่า ร่อ�
 
 ### ปุ่มพิมพ์ลัดส่วนรวม
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-shortcuts-en.png" alt="การจําลองปุ่มพิมพ์ลัด" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-shortcuts-en.png" alt="การจําลองปุ่มพิมพ์ลัด" width="72%"></p>
 
 สืบค้นสําหรับการกระทําหรือกุญแจที่ได้รับมอบหมาย, กําหนดหรือลบปุ่มพิมพ์ลัด, เรียกคืนค่าปริยาย, และการขัดแย้งที่ชัดเจน คอลัมน์สถานะระบุการมอบหมายที่ถูกต้องและการขัดแย้ง
 
@@ -469,7 +469,7 @@ Disk Explorer ไม่ ได้ หมาย ความ ว่า ร่อ�
 
 ### บันทึกการปรับแต่ง
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-configurations-en.png" alt="บันทึกการปรับแต่งการจําลอง" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-configurations-en.png" alt="บันทึกการปรับแต่งการจําลอง" width="72%"></p>
 
 หน้านี้รายการเครื่องบันทึก เลือกการปรับแต่งที่จะแก้ไขใน **Amiga** แท็บ คุณสามารถเรียกรายการใหม่อีกครั้ง หรือลบการปรับแต่งที่เลือกไว้
 
@@ -481,7 +481,7 @@ Disk Explorer ไม่ ได้ หมาย ความ ว่า ร่อ�
 
 ### ค่าทั่วไป
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-general-en.png" alt="Amiga ตั้งค่าทั่วไป" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-general-en.png" alt="Amiga ตั้งค่าทั่วไป" width="72%"></p>
 
 เลือก Amiga รุ่น, บันทึกการปรับแต่ง, ติดตั้งหรือแทนที่รุ่นตัวจําลอง, และกําหนดโฟลเดอร์ปริยายสําหรับฮาร์ดดิสก์และสื่ออื่น ๆ **ค้นหารุ่น** ประมวลผลแหล่งกําเนิดการกลับหัวอย่างเป็นทางการ
 
@@ -489,7 +489,7 @@ Disk Explorer ไม่ ได้ หมาย ความ ว่า ร่อ�
 
 ### CPU
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-cpu-en.png" alt="Amiga CPU ตั้งค่า" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-cpu-en.png" alt="Amiga CPU ตั้งค่า" width="72%"></p>
 
 เดอะ CPU หน้าแสดงตัวประมวลผลที่เลือกโดยแบบจําลองเครื่องจักร และให้ความแม่นยําที่เข้ากันได้ FPUและตัวเลือกความเร็ว ตัวเลือกที่ไม่สามารถปรับใช้กับรุ่นที่เลือกไว้ได้
 
@@ -502,7 +502,7 @@ Disk Explorer ไม่ ได้ หมาย ความ ว่า ร่อ�
 
 ### RAM
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-ram-en.png" alt="Amiga RAM ตั้งค่า" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-ram-en.png" alt="Amiga RAM ตั้งค่า" width="72%"></p>
 
 ปรับแต่งชิป RAMช้าๆ RAMเร็ว RAMและสนับสนุนการขยายความทรงจํา ข้อความที่เข้ากันได้อธิบายข้อจํากัดสําหรับเครื่องที่เลือก และหน่วยความจําที่ปรับแต่งแล้วทั้งหมด แสดงอยู่ที่ด้านล่าง
 
@@ -510,17 +510,17 @@ Disk Explorer ไม่ ได้ หมาย ความ ว่า ร่อ�
 
 ### ROM
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-rom-en.png" alt="Amiga ROM ตั้งค่า" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-rom-en.png" alt="Amiga ROM ตั้งค่า" width="72%"></p>
 
 เลือกการเริ่มทํางานของระบบ ROMเพิ่ม ROMและ ROM กุญแจ การตรวจจับ--ROM รายการ ต่าง ๆ แสดง ชื่อ, แก้ไข ใหม่, และ เข้า กัน ได้ กับ รุ่น ที่ เลือก ไว้. เลือกที่ตรวจพบ ROM คลิก **ใช้** หรือเรียกดูแฟ้มด้วยตัวเอง
 
-ROM แฟ้มที่ยังไม่ได้จัดให้ GW GUIใช้รอมได้ตามกฎหมาย
+ROM แฟ้มที่ยังไม่ได้จัดให้ Retro Media Labใช้รอมได้ตามกฎหมาย
 
 รายการที่ตรวจสอบสามารถคาดเดาได้จากชื่อแฟ้มได้: มันรายงาน ROM การแสดงตัวและแก้ไขและประเมินความเข้ากันได้กับรุ่นที่เลือกไว้ **ใช้ได้** เป็นทางเลือกที่ปกติ ** เข้ากันได้บางส่วน ** ระบุว่า ROM อาจจะบูต แต่ไม่ตรงกับเครื่อง ** รีเฟรช ** ตั้งค่าใหม่ ROM สถานที่ ** ใช้** มอบหมายการค้นหาที่เลือก ROM แด่การปรับแต่ง
 
 ### วิดีโอ
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-video-en.png" alt="Amiga ตั้งค่าวิดีโอ" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-video-en.png" alt="Amiga ตั้งค่าวิดีโอ" width="72%"></p>
 
 ปรับแต่งค่ามาตรฐานวิดีโอ, ค่าสัดส่วนด้านสัดส่วน, ความละเอียด, โหมดบรรทัด, ตัวแปลกรอบ, ความลึกสี, การข้ามเฟรม, แกมมา, และการแก้ไขแบบกระพริบ การตั้งค่า shiftet เพิ่มเติม จะอยู่ด้านล่างของหน้านี้ เมื่อถูกรองรับจากรุ่นที่เลือก
 
@@ -541,7 +541,7 @@ ROM แฟ้มที่ยังไม่ได้จัดให้ GW GUIใ
 
 ### เสียง
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-audio-en.png" alt="Amiga ตั้งค่าเสียง" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-audio-en.png" alt="Amiga ตั้งค่าเสียง" width="72%"></p>
 
 เปิดหรือปิดเสียง ให้เลือกอุปกรณ์ส่งออกเสียงและรุ่นหลัง จากนั้นปรับแต่งการแทรก Amiga กําลังกรอง, ประเภทตัวกรอง, การแยกสเตอริโอ, เสียงแผ่นฟลอปปี-ไดรฟ์ และปริมาตรซีดีออดิโอ
 
@@ -549,7 +549,7 @@ ROM แฟ้มที่ยังไม่ได้จัดให้ GW GUIใ
 
 ### สื่อ
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-storage-en.png" alt="Amiga ตั้งค่าการจัดเก็บ" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-storage-en.png" alt="Amiga ตั้งค่าการจัดเก็บ" width="72%"></p>
 
 หน้า เก็บ รายการ ตัว ระบุ อุปกรณ์, ประเภท, รุ่น, สื่อ ที่ เกี่ยว ข้อง, และ สิ่ง ต่าง ๆ ที่ มี อยู่. เพิ่ม, ปรับแต่ง, หรือลบอุปกรณ์ที่นี่ แผ่นฟลอปปี้และซีดี สามารถใส่หรือแทนที่ได้โดยตรงจากเครื่องที่กําลังทํางานอยู่
 
@@ -557,7 +557,7 @@ ROM แฟ้มที่ยังไม่ได้จัดให้ GW GUIใ
 
 ### แป้นพิมพ์
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-keyboard-en.png" alt="Amiga ตั้งค่าแป้นพิมพ์" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-keyboard-en.png" alt="Amiga ตั้งค่าแป้นพิมพ์" width="72%"></p>
 
 ค้นหา Amiga การกําหนดกุญแจและโฮสต์, การกําหนดกุญแจใหม่, การลบแผนที่, การเรียกคืนค่าปริยาย, หรือการขัดแย้งที่ชัดเจน คอลัมน์สถานะรายงานว่า การมอบหมายแต่ละรายการถูกต้องหรือไม่
 
@@ -565,7 +565,7 @@ ROM แฟ้มที่ยังไม่ได้จัดให้ GW GUIใ
 
 ### เมาส์
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-mouse-en.png" alt="Amiga ตั้งค่าเมาส์" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-mouse-en.png" alt="Amiga ตั้งค่าเมาส์" width="72%"></p>
 
 ตั้งค่าความเร็วของเมาส์ โดยเลือกว่าจะให้แท่งแอนาล็อกตัวใดควบคุมเมาส์, ปรับพื้นที่ตายและความเร็วที่คล้าย ๆ กัน และปรับแต่งการจับคู่การเคลื่อนเมาส์ เรียกคืนค่าปริยายหรือการขัดแย้งในการทําแผนที่ที่ชัดเจนเมื่อจําเป็น
 
@@ -573,7 +573,7 @@ ROM แฟ้มที่ยังไม่ได้จัดให้ GW GUIใ
 
 ### ตัวควบคุม
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-controllers-en.png" alt="Amiga ตั้งค่าตัวควบคุม" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-controllers-en.png" alt="Amiga ตั้งค่าตัวควบคุม" width="72%"></p>
 
 ตรวจจับตัวควบคุมการเชื่อมต่อ, มอบหมายอุปกรณ์และประเภทของตัวควบคุม Amiga พอร์ตต่าง ๆ และปรับแต่งการวางแผงควบคุม และการตั้งค่าการยิงเทอร์โบ ตัวเลือกที่มีอยู่ขึ้นอยู่กับฮาร์ดแวร์ที่ตรวจพบและเครื่องที่เลือก
 
@@ -585,15 +585,15 @@ ROM แฟ้มที่ยังไม่ได้จัดให้ GW GUIใ
 
 ### ข้อมูลตัวควบคุม
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-controller-information-en.png" alt="ข้อมูลตัวควบคุม" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-controller-information-en.png" alt="ข้อมูลตัวควบคุม" width="62%"></p>
 
 แสดงข้อมูลของตัวควบคุมที่เลือก ขยาย **แสดงผล Raw** เมื่อคุณต้องการการตอบรับคําสั่งที่สมบูรณ์
 
-ใช้นี่เป็นคําสั่งวินิจฉัยครั้งแรก การตอบสนองที่ประสบความสําเร็จยืนยันว่า GW GUI สามารถเริ่มโปรแกรมประมวลผลเครื่องมือของโฮสต์และสื่อสารกับอุปกรณ์ที่เลือกได้ บันทึกข้อมูลบริษัทและฮาร์ดแวร์ ก่อนที่จะทําการปรับปรุง
+ใช้นี่เป็นคําสั่งวินิจฉัยครั้งแรก การตอบสนองที่ประสบความสําเร็จยืนยันว่า Retro Media Lab สามารถเริ่มโปรแกรมประมวลผลเครื่องมือของโฮสต์และสื่อสารกับอุปกรณ์ที่เลือกได้ บันทึกข้อมูลบริษัทและฮาร์ดแวร์ ก่อนที่จะทําการปรับปรุง
 
 ### USB แบนด์วิธ
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-usb-bandwidth-en.png" alt="USB แบนด์วิธ" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-usb-bandwidth-en.png" alt="USB แบนด์วิธ" width="62%"></p>
 
 วัดค่าที่ใช้ได้ USB วงจรสื่อสาร ใช้มันเพื่อวินิจฉัยการโอนแบบไม่เสถียรหรือไม่เหมาะสม USB เชื่อมโยง
 
@@ -601,7 +601,7 @@ ROM แฟ้มที่ยังไม่ได้จัดให้ GW GUIใ
 
 ### ความเร็วในไดรฟ์
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-drive-speed-en.png" alt="ความเร็วในไดรฟ์" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-drive-speed-en.png" alt="ความเร็วในไดรฟ์" width="62%"></p>
 
 วัดความเร็วการหมุน เพิ่มจํานวนของการวัด เมื่อคุณต้องการผลตัวแทนมากขึ้น
 
@@ -609,7 +609,7 @@ ROM แฟ้มที่ยังไม่ได้จัดให้ GW GUIใ
 
 ### ค้นหาหัว
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-seek-head-en.png" alt="ค้นหาหัว" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-seek-head-en.png" alt="ค้นหาหัว" width="62%"></p>
 
 ย้ายหัวไดรว์ไปยังกระบอกที่เลือกไว้ **อนุญาตให้ใช้กระบอกแบบสุดขั้ว ** อนุญาตตามปกติจํากัดตําแหน่งและ ** ให้มอเตอร์ทํางาน** ออกจากมอเตอร์ทํางานในระหว่างการดําเนินการ ใช้ตําแหน่งสุดขั้วเฉพาะเมื่อขั้นตอนฮาร์ดแวร์ โดยตรงที่ต้องการพวกเขา
 
@@ -617,7 +617,7 @@ ROM แฟ้มที่ยังไม่ได้จัดให้ GW GUIใ
 
 ### วิเคราะห์การจัดตําแหน่งไดรฟ์
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-drive-alignment-en.png" alt="วิเคราะห์การจัดตําแหน่งไดรฟ์" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-drive-alignment-en.png" alt="วิเคราะห์การจัดตําแหน่งไดรฟ์" width="62%"></p>
 
 Runs read สําหรับการวิเคราะห์ลักษณะการขับ มันรองรับการเลือกเพลง, การปฏิวัติและอ่านนับ, รูปแบบ decotting, flix, ดัชนี, ความเร็ว PLLหมุดความหนาแน่น TG43และกลับตาลปัตร งาน จัด ระเบียบ ต้อง มี สื่อ อ้างอิง และ ความ รู้ ด้าน อุปกรณ์ ที่ เหมาะ สม.
 
@@ -625,7 +625,7 @@ Runs read สําหรับการวิเคราะห์ลักษ�
 
 ### เข็มหมุดฮาร์ดแวร์
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-hardware-pins-en.png" alt="เข็มหมุดฮาร์ดแวร์" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-hardware-pins-en.png" alt="เข็มหมุดฮาร์ดแวร์" width="62%"></p>
 
 อ่านหรือเปลี่ยนแปลงเข็มควบคุมที่รองรับ เลือกเข็มหมุด, เปิด **เปลี่ยนเข็มหมุด ** เมื่อมีการเขียนค่าและเลือก ** สูง** เมื่อจําเป็นจากปฏิบัติการฮาร์ดแวร์
 
@@ -633,7 +633,7 @@ Runs read สําหรับการวิเคราะห์ลักษ�
 
 ### ตั้งค่าเครื่องมือควบคุมใหม่
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-reset-controller-en.png" alt="ตั้งค่าเครื่องมือควบคุมใหม่" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-reset-controller-en.png" alt="ตั้งค่าเครื่องมือควบคุมใหม่" width="62%"></p>
 
 ตั้งค่าใหม่ Greaseweazle ผู้ควบคุม ใช้นี่เมื่อตรวจจับตัวควบคุมได้แต่ไม่ตอบสนองตามปกติ
 
@@ -641,7 +641,7 @@ Runs read สําหรับการวิเคราะห์ลักษ�
 
 ### หน่วงเวลา
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-delays-en.png" alt="หน่วงเวลาตัวควบคุม" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-delays-en.png" alt="หน่วงเวลาตัวควบคุม" width="62%"></p>
 
 อ่าน หรือ เปลี่ยน ค่า กําหนด เวลา รวม ทั้ง การ คัด เลือก, การ ทํา ตาม ขั้น ตอน ต่าง ๆ, การ ตั้ง หลัก การ, การ ใช้ มอเตอร์, การ ลด การ เลือก ตั้ง โดย อัตโนมัติ, การ เขียน เวลา, และ การ ทํา หน้ากาก ดัชนี ช้า ลง. เปิดใช้งานเฉพาะค่าที่คุณตั้งใจจะแก้ไขเท่านั้น
 
@@ -649,7 +649,7 @@ Runs read สําหรับการวิเคราะห์ลักษ�
 
 ### แม่ข่าย
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-firmware-en.png" alt="การปรับปรุงเครื่องแม่ข่าย" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-firmware-en.png" alt="การปรับปรุงเครื่องแม่ข่าย" width="62%"></p>
 
 ปรับปรุงเครื่องควบคุม **ปรับปรุงโปรแกรมโหลดโหลดโหลดข้อมูล** มี การ ระบุ อย่าง ชัดเจน ว่า มี ความ เสี่ยง และ ควร รักษา ตัว ให้ อยู่ ใน สภาพ ที่ ไม่ สามารถ ทํา ได้ นอก เสีย จาก ว่า ขั้น ตอน ต่าง ๆ ของ บริษัท นั้น เรียก ร้อง. อย่าปลดเครื่องควบคุมระหว่างการปรับปรุง
 
@@ -659,7 +659,7 @@ Runs read สําหรับการวิเคราะห์ลักษ�
 
 เปิดประวัติปฏิบัติการเพื่อตรวจสอบปูมบันทึกที่ถูกบันทึกโดยปฏิบัติการ
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/operation-history-en.png" alt="ประวัติการปฏิบัติการ" width="68%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/operation-history-en.png" alt="ประวัติการปฏิบัติการ" width="68%"></p>
 
 เลือกปูมบันทึกด้านซ้ายเพื่อแสดงเนื้อหา **ส่งออก** บันทึกสําเนาสําหรับวิเคราะห์หรือรองรับ พาธและบรรทัดคําสั่งอาจมีชื่อโฟลเดอร์ส่วนตัวอยู่ ดังนั้น ทบทวนปูมบันทึกการส่งออกก่อนที่จะใช้ร่วมกัน
 
@@ -673,7 +673,7 @@ Runs read สําหรับการวิเคราะห์ลักษ�
 
 ## ข้อมูลของโปรแกรมและการใช้แบบพกพา
 
-GW GUI เก็บข้อมูลผู้ใช้แยกออกจากรายการโปรแกรม ขึ้นอยู่กับแพกเกจและโหมดที่เลือก, การตั้งค่า, ปูมบันทึก, เครื่องมือดาวน์โหลด, ส่วนประกอบตัวจําลอง, จับภาพ, รัฐ, และการปรับแต่งเครื่องต่าง ๆ จะถูกเก็บไว้ในโปรแกรม `Data` ไดเรกทอรีหรือในตําแหน่งที่ผู้ใช้กําหนด
+Retro Media Lab เก็บข้อมูลผู้ใช้แยกออกจากรายการโปรแกรม ขึ้นอยู่กับแพกเกจและโหมดที่เลือก, การตั้งค่า, ปูมบันทึก, เครื่องมือดาวน์โหลด, ส่วนประกอบตัวจําลอง, จับภาพ, รัฐ, และการปรับแต่งเครื่องต่าง ๆ จะถูกเก็บไว้ในโปรแกรม `Data` ไดเรกทอรีหรือในตําแหน่งที่ผู้ใช้กําหนด
 
 ก่อนจะทําการแทนที่หรือย้ายการติดตั้งแบบพกพา ให้เก็บโฟลเดอร์โปรแกรมที่สมบูรณ์ไว้และสํารองข้อมูล `Data` โฟลเดอร์ ห้ามย้ายแฟ้มส่วนตัวจาก `lib`เพราะว่าโปรแกรมได้แก้ไข ห้องสมุดส่วนตัวและสามส่วนจากโครงสร้างนั้น
 
@@ -762,7 +762,7 @@ GW GUI เก็บข้อมูลผู้ใช้แยกออกจา�
 4. ตรวจสอบสถานะตัวควบคุมและความเร็ว
 5. ทํางาน **ข้อมูลตัวควบคุม** ถ้าการตรวจสอบสําเร็จ แต่คําสั่งล้มเหลว
 
-ถ้า ยัง ไม่ ปรากฏ ให้ ลอง ใช้ อีก ทาง หนึ่ง โดย ตรง USB พอร์ตและเคเบิล จากนั้นเรสแคน โปรดตรวจสอบตัวจัดการอุปกรณ์วินโดวส์ สําหรับอุปกรณ์อนุกรมที่ตรวจพบใหม่ ตัวควบคุมที่มองเห็นได้ไปยังวินโดวส์ แต่ไม่ได้อยู่กับ GW GUI ตามปกติแล้ว จะชี้ไปยังพอร์ตที่ไม่ว่าง, การปรับแต่งแบบย่อ, หรือปัญหาเครื่องมือของโฮสต์; ตัวควบคุมที่ไม่อยู่จากหน้าต่างไปยัง USBไฟฟ้า คนขับ หรือฮาร์ดแวร์
+ถ้า ยัง ไม่ ปรากฏ ให้ ลอง ใช้ อีก ทาง หนึ่ง โดย ตรง USB พอร์ตและเคเบิล จากนั้นเรสแคน โปรดตรวจสอบตัวจัดการอุปกรณ์วินโดวส์ สําหรับอุปกรณ์อนุกรมที่ตรวจพบใหม่ ตัวควบคุมที่มองเห็นได้ไปยังวินโดวส์ แต่ไม่ได้อยู่กับ Retro Media Lab ตามปกติแล้ว จะชี้ไปยังพอร์ตที่ไม่ว่าง, การปรับแต่งแบบย่อ, หรือปัญหาเครื่องมือของโฮสต์; ตัวควบคุมที่ไม่อยู่จากหน้าต่างไปยัง USBไฟฟ้า คนขับ หรือฮาร์ดแวร์
 
 ### `gw.exe` ไม่พบ
 
@@ -772,7 +772,7 @@ GW GUI เก็บข้อมูลผู้ใช้แยกออกจา�
 
 ### ปฏิบัติการที่ใช้เครื่องยนต์ผิด
 
-เปิด **ตัวเลือกต่าง ๆ > เครื่องยนต์** และตรวจสอบเครื่องยนต์ที่ได้รับมอบหมายในการดําเนินงานที่แน่นอนที่ GW GUI ไม่ ถอย กลับ ไป ยัง เครื่อง อื่น.
+เปิด **ตัวเลือกต่าง ๆ > เครื่องยนต์** และตรวจสอบเครื่องยนต์ที่ได้รับมอบหมายในการดําเนินงานที่แน่นอนที่ Retro Media Lab ไม่ ถอย กลับ ไป ยัง เครื่อง อื่น.
 
 ตั้งค่ากลไกแยก: การเปลี่ยนกลไกการแปลงไม่เปลี่ยนการอ่าน, การเขียน, หรือ Disk Explorer. เปิดปฏิบัติการที่ล้มเหลวอีกครั้ง หลังจากบันทึกตัวเลือกแล้ว และยืนยันคําสั่งที่สร้างในคอนโซล
 
@@ -815,7 +815,7 @@ GW GUI เก็บข้อมูลผู้ใช้แยกออกจา�
 
 ## อภิธานศัพท์
 
-| จํานวนงวด: | หมายถึง GW GUI |
+| จํานวนงวด: | หมายถึง Retro Media Lab |
 |---|---|
 | ตัวควบคุม | เดอะ Greaseweazle ส่วนเชื่อมต่อฮาร์ดแวร์ USB |
 | ไดรฟ์ | ฟลอปปีไดรฟ์ทางกายภาพที่แนบกับตัวควบคุม |

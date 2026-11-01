@@ -1,8 +1,8 @@
-[🌐 Languages / Langues](https://github.com/overthetop78/GW-GUI/wiki/Home)
+[🌐 Languages / Langues](https://github.com/overthetop78/Retro-Media-Lab/wiki/Home)
 
-# GW GUI Felhasználói útmutató
+# Retro Media Lab Felhasználói útmutató
 
-GW GUI egy Windows alkalmazás olvasásra, írásra, konvertálásra, ellenőrzésre, és a floppy- disk képek emulálására. Képes irányítani. Greaseweazle hardver, dolgozz a lemez-kép fájlokat a belső motor, és fuss mentett emulated-gép konfigurációk.
+Retro Media Lab egy Windows alkalmazás olvasásra, írásra, konvertálásra, ellenőrzésre, és a floppy- disk képek emulálására. Képes irányítani. Greaseweazle hardver, dolgozz a lemez-kép fájlokat a belső motor, és fuss mentett emulated-gép konfigurációk.
 
 Ez az útmutató az alkalmazás aktuális verziójában látható angol felületet írja le. A nyomtatható felhasználói kézikönyv forrásaként van megírva: a képernyőképek illusztrálják a vezérlőket, míg a környező szöveg elmagyarázza, hogy mit válasszunk, miért válasszunk, és hogyan ellenőrizzük az eredményt.
 
@@ -10,7 +10,7 @@ Ez az útmutató az alkalmazás aktuális verziójában látható angol felület
 
 ### Hogyan kell alkalmazni ezt az útmutatót?
 
-Ha ez az első alkalom, hogy GW GUI, teljes [Kezdődik](#getting-started), majd kövesse [Egy lemez olvasása](#reading-a-disk)Ha az alkalmazás már be van konfigurálva, menjen közvetlenül a művelet fejezetéhez. Az opciók fejezetei referenciaként szolgálnak, amikor az eljárás arra kéri Önt, hogy változtasson meg egy meghajtót, motort, profilt vagy emulatált gépet.
+Ha ez az első alkalom, hogy Retro Media Lab, teljes [Kezdődik](#getting-started), majd kövesse [Egy lemez olvasása](#reading-a-disk)Ha az alkalmazás már be van konfigurálva, menjen közvetlenül a művelet fejezetéhez. Az opciók fejezetei referenciaként szolgálnak, amikor az eljárás arra kéri Önt, hogy változtasson meg egy meghajtót, motort, profilt vagy emulatált gépet.
 
 Az interfész nevei a következők: **félkövér**. Filenames, ösvények, parancsok, és szó szerinti értékek jelennek meg, mint `code`. Megjegyzés magyarázza a normál viselkedést; figyelmeztetések azonosítja műveletek, amelyek megváltoztathatják a lemez, vezérlő, vagy tárolt konfiguráció.
 
@@ -40,7 +40,7 @@ Az interfész nevei a következők: **félkövér**. Filenames, ösvények, para
 
 ## A munkafolyamat megértése
 
-GW GUI elválasztja a fizikai lemezen végzett műveleteket az image-file műveletektől:
+Retro Media Lab elválasztja a fizikai lemezen végzett műveleteket az image-file műveletektől:
 
 | Cél | Bemenet | Kimenet | Ajánlott oldal |
 |---|---|---|---|
@@ -63,7 +63,7 @@ A megőrzés, először, hogy egy nyers fogás, és tartsa változatlan, mint eg
 - A beállított út `gw.exe` amikor a Greaseweazle Host Tools motor.
 - Jogilag előállított ROM akták, amikor egy emulált gépnek szüksége van rájuk.
 
-Az alkalmazás ellenőrzi a szükséges .NET futási idő indításakor. Ha hiányzik, kövesse a telepítési parancsot, majd indítsa újra GW GUI.
+Az alkalmazás ellenőrzi a szükséges .NET futási idő indításakor. Ha hiányzik, kövesse a telepítési parancsot, majd indítsa újra Retro Media Lab.
 
 ### A hardver csatlakoztatása előtt
 
@@ -75,11 +75,11 @@ A fizikai lemezen végzett művelet előtt ellenőrizze a következőket:
 4. Erősítse meg, hogy a meghajtó mérete és sűrűsége megegyezik a lemezzel.
 5. Írás- védje a forráslemezt, ha lehetséges.
 
-GW GUI nem akadályozhatja meg a hibás kábelezés, a nem megfelelő teljesítmény vagy a mechanikusan nem biztonságos hajtás okozta károkat. Először teszteljünk ismeretlen hardvert feláldozható lemezzel.
+Retro Media Lab nem akadályozhatja meg a hibás kábelezés, a nem megfelelő teljesítmény vagy a mechanikusan nem biztonságos hajtás okozta károkat. Először teszteljünk ismeretlen hardvert feláldozható lemezzel.
 
 ### Első kilövés
 
-1. Megnyitás `gwgui.exe`.
+1. Megnyitás `retromedialab.exe`.
 2. Megnyitás **Opciók**.
 3. In **Vezérlő és meghajtó** Keresse meg a vezérlőt, és állítsa be a meghajtót.
 4. Az út ellenőrzése vagy kiválasztása `gw.exe`.
@@ -92,7 +92,7 @@ A munkabeállítás kell mutatni a vezérlő és a meghajtó az állapotsorban, 
 
 ### Motor kiválasztása
 
-GW GUI egyes műveletek esetében egynél több végrehajtást fedhet fel. A **Greaseweazle Host Tools** a motor a beállított `gw.exe`; a belső GW GUI az alkalmazáson belüli támogatott műveletek motorkezelői. A motor kiválasztása egyértelmű és független az olvasáshoz, íráshoz, átalakításhoz, és Disk Explorer. Ha egy műveletet a kiválasztott motor nem támogat, GW GUI Ezt az állapotot a motor automatikus módosítása helyett jelenti.
+Retro Media Lab egyes műveletek esetében egynél több végrehajtást fedhet fel. A **Greaseweazle Host Tools** a motor a beállított `gw.exe`; a belső Retro Media Lab az alkalmazáson belüli támogatott műveletek motorkezelői. A motor kiválasztása egyértelmű és független az olvasáshoz, íráshoz, átalakításhoz, és Disk Explorer. Ha egy műveletet a kiválasztott motor nem támogat, Retro Media Lab Ezt az állapotot a motor automatikus módosítása helyett jelenti.
 
 ## Fő ablak
 
@@ -129,7 +129,7 @@ Az állapotsor bal oldala azonosítja az aktív fizikai meghajtót. A központ a
 
 A **Olvassa el** tab, hogy rögzítse a fizikai floppy lemez, mint egy kép.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-read-en.png" alt="A lap olvasása" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-read-en.png" alt="A lap olvasása" width="78%"></p>
 
 ### Alapeljárás
 
@@ -186,7 +186,7 @@ Ha az ismételt olvasatok eltérnek egymástól, akkor az egyes nyers fogásokat
 
 A **Írás** A lap egy létező képet ír egy fizikai floppy lemezre.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-write-en.png" alt="A lap írása" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-write-en.png" alt="A lap írása" width="78%"></p>
 
 ### Alapeljárás
 
@@ -225,7 +225,7 @@ Ha az írás nem sikerül a konzisztens síneken, ellenőrizze a lemez állapot�
 
 A **Átalakítás** A lap a forrásképet egy vagy több célformátummá alakítja.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-conversion-en.png" alt="Átalakító lap" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-conversion-en.png" alt="Átalakító lap" width="78%"></p>
 
 ### Alapeljárás
 
@@ -263,7 +263,7 @@ Az átalakítás a célformátumból eredő adatvesztés bejelentése közben is
 
 A **Visualization** A lap megjeleníti a kép szerkezetét és adateloszlását.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-visualization-en.png" alt="Visualization lap" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-visualization-en.png" alt="Visualization lap" width="78%"></p>
 
 1. Kattintson ide **Lemezkép megnyitása**.
 2. Tartsa **Automatikus észlelés** engedélyezése, vagy válassza ki a gép és a formátum kézzel.
@@ -292,7 +292,7 @@ Kezdje a kapcsolódó zoom lehetővé teszi, hogy hasonlítsa össze mindkét ol
 
 A **Disk Explorer** A tab böngésző fájlhierarchiaként támogatott lemezképeket.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-disk-explorer-en.png" alt="Disk Explorer tab" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-disk-explorer-en.png" alt="Disk Explorer tab" width="78%"></p>
 
 1. Meglévő kép megnyitása vagy lemez elolvasása.
 2. Tartsa **Automatikus észlelés** engedélyezve, hacsak nem kell kényszeríteni egy gépet vagy formátumot.
@@ -316,7 +316,7 @@ Először is erősítsd meg, hogy a képút helyes. Ezután ellenőrizze az ész
 
 A **Szerszámok** Tabletta csoportok Greaseweazle karbantartási műveletek.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-tools-en.png" alt="Szerszámlap" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-tools-en.png" alt="Szerszámlap" width="78%"></p>
 
 Válasszon egy parancsot a bal oldali listáról, vizsgálja felül a paramétereket, majd kattintson a **Végrehajtás**. Destruktív vagy hardver-változó parancsok csak a kiválasztott vezérlő és meghajtó ellenőrzése után használhatók.
 
@@ -330,7 +330,7 @@ Az egyéni diagnosztikai párbeszédek leírása [Hardware diagnosztika és karb
 
 A **Emuláció ** tab listák mentett konfigurációk. Válasszon egyet és kattintson ** Megnyitás**Minden futó gép a saját fülében jelenik meg.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-emulation-welcome-en.png" alt="Emulációs üdvözlő képernyő" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-emulation-welcome-en.png" alt="Emulációs üdvözlő képernyő" width="78%"></p>
 
 Gépek létrehozása és szerkesztése **Opciók > Emuláció > Beállítások ** és ** Opciók > Emuláció > Amiga**.
 
@@ -338,7 +338,7 @@ Ha nincs konfigurálás, akkor először készíts egyet a Beállítások mezőb
 
 ### Futómű vezérlése
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-emulation-running-en.png" alt="Mozgásszimulátor" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-emulation-running-en.png" alt="Mozgásszimulátor" width="78%"></p>
 
 A Running- machine eszköztár áramellátást, szünetet, reset, save-state, load-state, capture és kijelző vezérlőket biztosít. Azt is mutatja, hogy:
 
@@ -379,7 +379,7 @@ Megnyitás **Opciók** a főablaktól az alkalmazás beállításához.
 
 ### Általános
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-general-en.png" alt="Általános lehetőségek" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-general-en.png" alt="Általános lehetőségek" width="72%"></p>
 
 A **Általános** A lap tartalma:
 
@@ -395,7 +395,7 @@ A fájlnév preview frissítések, mielőtt bármilyen fájl jön létre. A kett
 
 ### Naplók
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-logs-en.png" alt="Naplóbejegyzések" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-logs-en.png" alt="Naplóbejegyzések" width="72%"></p>
 
 A naplózást minden művelethez önállóan lehet beállítani. Minden kategória esetében válassza ki, hogy mentse-e a naplókat, állítsa be a maximális fájlméretet, és határozza meg, hogy a korábbi naplókat meg kell-e őrizni. A méret `0` Azt jelenti, korlátlan. **A mappa megnyitása** megnyitja az aktuális naplókönyvtárat.
 
@@ -403,7 +403,7 @@ Beállítás **Korábbi naplók vezetése** megőrzési és diagnosztikai munká
 
 ### Vezérlő és meghajtó
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-controllers-and-drives-en.png" alt="Vezérlő és meghajtó" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-controllers-and-drives-en.png" alt="Vezérlő és meghajtó" width="72%"></p>
 
 Ezt a lapot használja:
 
@@ -433,15 +433,15 @@ A hulladékkezelő csak a mentett konfiguráció eltávolítására használhat�
 
 ### Motorok
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-engines-en.png" alt="A motor kiválasztása" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-engines-en.png" alt="A motor kiválasztása" width="72%"></p>
 
-Válassza ki a motort függetlenül olvasás, írás, átalakítás, és Disk Explorer. A kiválasztott motort szigorúan használják: ha nem tudja végrehajtani a kért műveletet, GW GUI a korlátozást jelenti, ahelyett, hogy csendben kapcsolná a motorokat.
+Válassza ki a motort függetlenül olvasás, írás, átalakítás, és Disk Explorer. A kiválasztott motort szigorúan használják: ha nem tudja végrehajtani a kért műveletet, Retro Media Lab a korlátozást jelenti, ahelyett, hogy csendben kapcsolná a motorokat.
 
 Ez a függetlenség szándékos. Például a fizikai olvasatok használhatják Greaseweazle Host Tools míg a képátalakítás és a feltárás a belső motort használja. A motorválasztásokat profilba vagy projektfeljegyzésbe kell rögzíteni, ha a reprodukálhatóság számít.
 
 ### Profilok
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-profiles-en.png" alt="Profilok" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-profiles-en.png" alt="Profilok" width="72%"></p>
 
 Profilok tároló újra használható beállítások olvasási, írási és konverziós műveletek. Válassza ki a megfelelő kategóriát a profilok kezeléséhez. A kiválasztott profil megjelenik a főablak állapotsorában és az operációs képernyőkben.
 
@@ -453,7 +453,7 @@ A **Emuláció** Az opciók általános tárolási beállításokat, globális r
 
 ### Általános emulációs mappák
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-general-en.png" alt="Általános emulációs lehetőségek" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-general-en.png" alt="Általános emulációs lehetőségek" width="72%"></p>
 
 Állítsa be a megosztott emuláció tároló mappát és az alapértelmezett mappákat a rögzítéshez és a mentéshez. **A mappa megnyitása** megnyitja a megosztott helyet File Explorer.
 
@@ -461,7 +461,7 @@ Tartsa a fogások és mentett államok külön mappák. A rögzítés egy közö
 
 ### Globális rövidítések
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-shortcuts-en.png" alt="Emulációs rövidítések" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-shortcuts-en.png" alt="Emulációs rövidítések" width="72%"></p>
 
 Keresés egy művelet vagy kulcsfontosságú hozzárendelés, hozzárendelése vagy eltávolítása rövidítések, visszaállítja az alapértelmezett, és egyértelmű konfliktusok. A státus oszlop azonosítja az érvényes és ellentmondásos megbízásokat.
 
@@ -469,7 +469,7 @@ A rövidítés megváltoztatásához keresse meg a műveletet, kattintson a **Ki
 
 ### Mentett konfigurációk
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-configurations-en.png" alt="Mentett emulációs konfigurációk" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-configurations-en.png" alt="Mentett emulációs konfigurációk" width="72%"></p>
 
 Ez az oldal a mentett gépeket sorolja fel. Válassza ki a beállítást szerkeszteni a **Amiga** Tab. Frissítheti a listát vagy törölheti a kijelölt konfigurációt.
 
@@ -481,7 +481,7 @@ Az aktuális interfész részletes Amiga konfigurációs oldalak. Ugyanez a beá
 
 ### Általános
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-general-en.png" alt="Amiga általános beállítások" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-general-en.png" alt="Amiga általános beállítások" width="72%"></p>
 
 Válassza ki a Amiga modell, mentse a konfiguráció, telepítse vagy cserélje az emulátor verziót, és határozza meg az alapértelmezett mappák a merevlemezek és más média. **Keresés** lekérdezi a hivatalos emulátor-verzió forrást.
 
@@ -489,7 +489,7 @@ Kezdje a modellel, mert később már nem fog menni. Módosítása megváltoztat
 
 ### CPU
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-cpu-en.png" alt="Amiga CPU beállítások" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-cpu-en.png" alt="Amiga CPU beállítások" width="72%"></p>
 
 A CPU az oldal a gépmodell által kiválasztott processzort mutatja, és kompatibilis precizitást biztosít, FPUés gyors döntéseket. A kiválasztott modellre nem alkalmazandó lehetőségek továbbra is tiltva maradnak.
 
@@ -502,7 +502,7 @@ Alapkonfigurációhoz tartsa meg a modelszármazékot CPU és eredeti sebesség.
 
 ### RAM
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-ram-en.png" alt="Amiga RAM beállítások" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-ram-en.png" alt="Amiga RAM beállítások" width="72%"></p>
 
 Chip beállítása RAMLassan. RAM, RAM, és támogatta bővítési memória. A kompatibilitási üzenetek magyarázzák a kiválasztott gép korlátozásait, és az összes beállított memória alul jelenik meg.
 
@@ -510,17 +510,17 @@ Chip beállítása RAMLassan. RAM, RAM, és támogatta bővítési memória. A k
 
 ### ROM
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-rom-en.png" alt="Amiga ROM beállítások" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-rom-en.png" alt="Amiga ROM beállítások" width="72%"></p>
 
 Válassza ki a Kickstart rendszert ROM, opcionális kiterjesztés ROM, és ROM Kulcs. A felfedezett...ROM list megjeleníti nevek, revíziók, és kompatibilitás a kiválasztott modell. Kijelölés ROM és kattintson **Felhasználás** vagy kézzel böngészhet egy fájlba.
 
-ROM A fájlokat nem a GW GUI. Használjon ROM-ot, amit legálisan használhat.
+ROM A fájlokat nem a Retro Media Lab. Használjon ROM-ot, amit legálisan használhat.
 
 Az észlelt lista jobb, mint találgatni egy fájlnév: jelenti a ROM azonosítás és felülvizsgálat, valamint a kiválasztott modellel való kompatibilitás értékelése. **Kompatibilis ** a szokásos választás; ** Részben kompatibilis ** jelzi, hogy ROM lehet boot, de nem pontosan illeszkedik a gép. ** Frissítés ** a beállított ROM helyszínek. ** Felhasználás** kijelöli a kiválasztott észleltet ROM a konfigurációhoz.
 
 ### Videó
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-video-en.png" alt="Amiga videobeállítások" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-video-en.png" alt="Amiga videobeállítások" width="72%"></p>
 
 Beállítja a videó szabványt, a képarány, felbontás, vonal mód, szegélyvágás, renderer, színmélység, képkocka ugrás, gamma, és flicker javítás. További chipset beállítások is elérhetők az oldalon, ha a kiválasztott modell támogatja.
 
@@ -541,7 +541,7 @@ Egyszerre egy kijelző beállítása. Ha az emulációs ablak üres vagy instabi
 
 ### Hang
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-audio-en.png" alt="Amiga hangbeállítások" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-audio-en.png" alt="Amiga hangbeállítások" width="72%"></p>
 
 Hang engedélyezése vagy letiltása, a kimeneti eszköz és a késleltetés kiválasztása, majd interpoláció beállítása, Amiga szűrés, szűrő típus, sztereó szétválasztás, floppy- meghajtó hang, és CD- audio hangerő.
 
@@ -549,7 +549,7 @@ Az enyhébb késleltetés csökkenti a késést, de egy forgalmas számítógép
 
 ### Tárolás
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-storage-en.png" alt="Amiga tárolási beállítások" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-storage-en.png" alt="Amiga tárolási beállítások" width="72%"></p>
 
 A tároló oldal felsorolja az eszközök azonosítóit, típusait, modelljeit, a kapcsolódó médiát és a rendelkezésre álló intézkedéseket. Itt lehet összeadni, beállítani vagy eltávolítani az eszközöket. A floppy lemezeket és CD-ket közvetlenül egy futtató gépről lehet behelyezni vagy kicserélni.
 
@@ -557,7 +557,7 @@ A **eszközazonosító ** az emulált rendszer hogyan kezeli a készüléket. **
 
 ### Billentyűzet
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-keyboard-en.png" alt="Amiga billentyűzetbeállítások" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-keyboard-en.png" alt="Amiga billentyűzetbeállítások" width="72%"></p>
 
 Keresés Amiga kulcsok és host megbízások, új billentyűk hozzárendelése, a térképek eltávolítása, alapértelmezések helyreállítása vagy egyértelmű konfliktusok. A státus oszlop azt jelenti, hogy minden megbízás érvényes-e.
 
@@ -565,7 +565,7 @@ A bal oszlop az emulált nevet adja Amiga kulcs; **Egyesület** mutatja a gazdat
 
 ### Egér
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-mouse-en.png" alt="Amiga egér beállítások" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-mouse-en.png" alt="Amiga egér beállítások" width="72%"></p>
 
 Állítsa be a fizikai egér sebességét, válassza ki, melyik analóg stick vezérli az egeret, állítsa be az analóg halott zóna és sebesség, és állítsa be a Mouse-action feltérképezések. Ha szükséges, az alapértelmezések vagy egyértelmű feltérképezési konfliktusok visszaállítása.
 
@@ -573,7 +573,7 @@ Növelje a halott zónát, ha a vezérlő irányít. A bal - és jobb-stick sebe
 
 ### Vezérlők
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-controllers-en.png" alt="Amiga Vezérlőbeállítások" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-controllers-en.png" alt="Amiga Vezérlőbeállítások" width="72%"></p>
 
 Kapcsolt vezérlők, eszközök és vezérlők kijelölése Amiga portok, és konfigurálja vezérlő térképek és turbo- tűz beállítások. A rendelkezésre álló lehetőségek az észlelt hardvertől és a kiválasztott géptől függenek.
 
@@ -585,15 +585,15 @@ Ezek a párbeszédek a **Szerszámok ** Tab. Minden párbeszédablak előnézeti
 
 ### Adatkezelő
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-controller-information-en.png" alt="Adatkezelő" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-controller-information-en.png" alt="Adatkezelő" width="62%"></p>
 
 A kijelölt vezérlő által jelentett információk megjelenítése. Kibontás **Nyersteljesítmény** amikor a teljes parancs válaszra van szükséged.
 
-Használja ezt az első diagnosztikai parancsként. A sikeres válasz megerősíti, hogy GW GUI elindíthatja a beállított Host Tools programot, és kommunikálhat a kiválasztott eszközzel. A frissítést megelőzően rögzítse a firmware és hardver adatokat.
+Használja ezt az első diagnosztikai parancsként. A sikeres válasz megerősíti, hogy Retro Media Lab elindíthatja a beállított Host Tools programot, és kommunikálhat a kiválasztott eszközzel. A frissítést megelőzően rögzítse a firmware és hardver adatokat.
 
 ### USB sávszélesség
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-usb-bandwidth-en.png" alt="USB sávszélesség" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-usb-bandwidth-en.png" alt="USB sávszélesség" width="62%"></p>
 
 A rendelkezésre álló intézkedések USB kommunikációs sávszélesség. Instabil transzferek diagnosztizálására vagy alkalmatlan USB kapcsolat.
 
@@ -601,7 +601,7 @@ Más szoftverek bezárása a vezérlő segítségével a vizsgálat előtt. Ism�
 
 ### Hajtási sebesség
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-drive-speed-en.png" alt="Hajtási sebesség" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-drive-speed-en.png" alt="Hajtási sebesség" width="62%"></p>
 
 Méri a forgási sebességet. Növelje a mérések számát, ha reprezentatívabb eredményre van szüksége.
 
@@ -609,7 +609,7 @@ Egy mérés gyors ellenőrzés; több mérés is mutatja, hogy a sebesség stabi
 
 ### Kereső fej
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-seek-head-en.png" alt="Kereső fej" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-seek-head-en.png" alt="Kereső fej" width="62%"></p>
 
 A meghajtó fejet egy kiválasztott hengerre mozgatja. **Szélső hengerek engedélyezése ** általában korlátozott pozíciókat engedélyez, és ** A motor maradjon aktív** hagyja a motort a művelet során. Csak akkor használjon szélsőséges pozíciókat, ha a hardveres eljárás kifejezetten előírja.
 
@@ -617,7 +617,7 @@ Normál keresés hasznos megerősítése fej mozgás vagy helymeghatározás el�
 
 ### Hajtásbeállító diagnosztika
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-drive-alignment-en.png" alt="Hajtásbeállító diagnosztika" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-drive-alignment-en.png" alt="Hajtásbeállító diagnosztika" width="62%"></p>
 
 Megismételte a beállítási elemzést. Támogatja a pályák kiválasztását, a forradalmi és olvasási számokat, dekódolási formátumot, nyers fluxust, indexet, sebességet, PLL, density- pin, hard- sector, TG43, és vissza-adatok opciók. Az összehangolás megfelelő referenciaprofil és hardver ismereteket igényel.
 
@@ -625,7 +625,7 @@ Kezdje egy ismert referencia lemez és a legkisebb felülírás. **Váltóvágá
 
 ### Hardvercsapok
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-hardware-pins-en.png" alt="Hardvercsapok" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-hardware-pins-en.png" alt="Hardvercsapok" width="62%"></p>
 
 A támogatott vezérlőpin olvasása vagy módosítása. Válassza ki a pin, engedélyezése **Pin módosítása ** csak akkor, ha egy értéket ír, és válassza ki ** Magas szint** ha a tervezett hardverművelet megköveteli.
 
@@ -633,7 +633,7 @@ A **Pin módosítása** kikapcsolva, a parancs lekérdezi a kitűzőt. Ez a bizt
 
 ### Irányító újraindítása
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-reset-controller-en.png" alt="Irányító újraindítása" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-reset-controller-en.png" alt="Irányító újraindítása" width="62%"></p>
 
 A Greaseweazle Irányító. Ezt használja, ha a vezérlő észleli, de már nem reagál rendesen.
 
@@ -641,7 +641,7 @@ Várjuk meg, amíg bármilyen aktív lemezművelet befejeződik az újraindítá
 
 ### Késedelmek
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-delays-en.png" alt="Ellenőrzési késedelmek" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-delays-en.png" alt="Ellenőrzési késedelmek" width="62%"></p>
 
 Beolvassa vagy módosítja a vezérlő időzítési értékeit, beleértve a kiválasztást, a fejlépést, a települést, a motort, az automatikus választásokat, az írási időzítést és az indexmaszkot. Csak azokat az értékeket adja meg, amelyeket módosítani kíván.
 
@@ -649,7 +649,7 @@ Az ellenőrizetlen mezők változatlanul hagyják a megfelelő vezérlőértéke
 
 ### Firmware
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-firmware-en.png" alt="A szoftverek frissítése" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-firmware-en.png" alt="A szoftverek frissítése" width="62%"></p>
 
 Frissíti a vezérlő firmware. **A bootloader frissítése** kifejezetten kockázatosnak minősül, és mozgáskorlátozottnak kell maradnia, kivéve, ha a hivatalos firmware eljárás megköveteli. Frissítés közben ne bontsa le a vezérlőt.
 
@@ -659,7 +659,7 @@ Frissítés előtt erősítse meg a csatlakoztatott vezérlő **Adatkezelő** st
 
 Nyissa meg a művelet előzményeit, hogy ellenőrizze mentett naplók művelet.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/operation-history-en.png" alt="Műveleti előzmények" width="68%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/operation-history-en.png" alt="Műveleti előzmények" width="68%"></p>
 
 Válasszon ki egy logot a bal oldalon a tartalom megjelenítéséhez. **Export** elmentett egy másolatot diagnosztikához vagy támogatáshoz. A paths és a parancssorok tartalmazhatnak személyes mappa neveket, ezért az exportált naplók megosztása előtt felülvizsgálhatják azokat.
 
@@ -673,7 +673,7 @@ Két kísérlet összehasonlításakor ellenőrizze, hogy a vezérlő, a meghajt
 
 ## Alkalmazási adatok és hordozható használat
 
-GW GUI a felhasználói adatokat elkülöníti az alkalmazásikontrolloktól. A kiválasztott csomagtól és módtól függően a beállítások, naplók, letöltött eszközök, emulátor alkatrészek, rögzítések, állapotok és gépkonfigurációk az alkalmazásban is tárolhatók `Data` könyvtár vagy a beállított user- adatok helyein.
+Retro Media Lab a felhasználói adatokat elkülöníti az alkalmazásikontrolloktól. A kiválasztott csomagtól és módtól függően a beállítások, naplók, letöltött eszközök, emulátor alkatrészek, rögzítések, állapotok és gépkonfigurációk az alkalmazásban is tárolhatók `Data` könyvtár vagy a beállított user- adatok helyein.
 
 A hordozható installáció cseréje vagy mozgatása előtt a teljes alkalmazás mappát együtt kell tartani, és a `Data` mappa. Ne mozgassa az egyes fájlokat `lib`, mert az alkalmazás megszünteti a saját és harmadik fél könyvtárak ebből a szerkezetből.
 
@@ -762,7 +762,7 @@ A hardver-változó eszköz előtt:
 4. Ellenőrizze a vezérlő állapotát és a meghajtó konfigurációját.
 5. Futás! **Adatkezelő** ha az észlelés sikerrel jár, de a parancs nem.
 
-Ha még mindig nem jelenik meg, próbálja meg egy másik közvetlen USB Kikötő és kábel, aztán rescan. Ellenőrizze a Windows Device Manager egy újonnan felfedezett soros eszköz. A vezérlő látható a Windows, de hiányzik GW GUI általában mutat egy forgalmas port, állott konfiguráció, vagy Host Tools probléma; egy vezérlő hiányzik a Windows pontok USB, teljesítmény, vezető, vagy hardver.
+Ha még mindig nem jelenik meg, próbálja meg egy másik közvetlen USB Kikötő és kábel, aztán rescan. Ellenőrizze a Windows Device Manager egy újonnan felfedezett soros eszköz. A vezérlő látható a Windows, de hiányzik Retro Media Lab általában mutat egy forgalmas port, állott konfiguráció, vagy Host Tools probléma; egy vezérlő hiányzik a Windows pontok USB, teljesítmény, vezető, vagy hardver.
 
 ### `gw.exe` nem található
 
@@ -772,7 +772,7 @@ Miután kiválasztottad, fuss. **Adatkezelő**. Ha ez nem sikerül, mielőtt kap
 
 ### Egy művelet rossz motort használ
 
-Megnyitás **Opciók > Motorok** és ellenőrizze az adott művelethez rendelt motort. GW GUI nem esik vissza csendben a másik motorra.
+Megnyitás **Opciók > Motorok** és ellenőrizze az adott művelethez rendelt motort. Retro Media Lab nem esik vissza csendben a másik motorra.
 
 A motor beállítása különálló: a konverziós motor megváltoztatása nem változtat az olvasáson, íráson vagy Disk Explorer. Újra megnyitni a hiba művelet mentése után az opciót, és ellenőrizze a generált parancs a konzolban.
 
@@ -815,7 +815,7 @@ Ismételje meg az olvasást egy új fájlnévre, növelje a forradalmakat, ahol 
 
 ## Glosszárium
 
-| kifejezés | Vagyis: GW GUI |
+| kifejezés | Vagyis: Retro Media Lab |
 |---|---|
 | Vezérlő | A Greaseweazle hardver interfész csatlakoztatva USB |
 | Indítás | A kezelőhöz csatlakoztatott fizikai floppy meghajtó |

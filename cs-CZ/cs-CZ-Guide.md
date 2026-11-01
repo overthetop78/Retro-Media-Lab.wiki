@@ -1,8 +1,8 @@
-[🌐 Languages / Langues](https://github.com/overthetop78/GW-GUI/wiki/Home)
+[🌐 Languages / Langues](https://github.com/overthetop78/Retro-Media-Lab/wiki/Home)
 
-# Uživatelská příručka GW GUI
+# Uživatelská příručka Retro Media Lab
 
-GW GUI je aplikace pro Windows určená ke čtení, zápisu, převodu, kontrole a emulaci obrazů disků. Dokáže ovládat hardware Greaseweazle, pracovat se soubory obrazů disků prostřednictvím interního enginu a spouštět uložené konfigurace emulovaných počítačů.
+Retro Media Lab je aplikace pro Windows určená ke čtení, zápisu, převodu, kontrole a emulaci obrazů disků. Dokáže ovládat hardware Greaseweazle, pracovat se soubory obrazů disků prostřednictvím interního enginu a spouštět uložené konfigurace emulovaných počítačů.
 
 Tato příručka popisuje anglické rozhraní uvedené v aktuální verzi aplikace. Je zapsán jako zdroj manuálu pro tisk: screenshoty ilustrují ovládání, zatímco okolní text vysvětluje, co si vybrat, proč si vybrat a jak ověřit výsledek.
 
@@ -10,7 +10,7 @@ Tato příručka popisuje anglické rozhraní uvedené v aktuální verzi aplika
 
 ### Jak se tento návod používá
 
-Pokud je to poprvé, co používáte GW GUI, kompletní [Getting started ](#getting-started), pak následovat [Čtení disku ](#reading-a-disk). Pokud je aplikace již nakonfigurována, přejděte přímo do kapitoly pro operaci, kterou chcete provést. Kapitola možností slouží jako reference, pokud vás procedura požádá o změnu nastavení pohonu, motoru, profilu nebo emulovaného stroje.
+Pokud je to poprvé, co používáte Retro Media Lab, kompletní [Getting started ](#getting-started), pak následovat [Čtení disku ](#reading-a-disk). Pokud je aplikace již nakonfigurována, přejděte přímo do kapitoly pro operaci, kterou chcete provést. Kapitola možností slouží jako reference, pokud vás procedura požádá o změnu nastavení pohonu, motoru, profilu nebo emulovaného stroje.
 
 Jména rozhraní jsou uvedena v **bold**. Jména souborů, cesty, příkazy a doslovné hodnoty jsou zobrazeny jako `code`. Poznámky vysvětlují normální chování; varování identifikují operace, které mohou změnit disk, regulátor nebo uloženou konfiguraci.
 
@@ -40,7 +40,7 @@ Jména rozhraní jsou uvedena v **bold**. Jména souborů, cesty, příkazy a do
 
 ## Pochopení pracovního postupu
 
-GW GUI odděluje operace s fyzickým diskem od operací se soubory obrazů:
+Retro Media Lab odděluje operace s fyzickým diskem od operací se soubory obrazů:
 
 | Cíl | Vstup | Výstup | Doporučená karta |
 |---|---|---|---|
@@ -63,7 +63,7 @@ Pro zachování, nejprve udělat syrové zachycení a udržet ji beze změny jak
 - Nakonfigurovaná cesta do `gw.exe` při použití Greaseweazle Host Tools motoru.
 - Právně získané soubory ROM, když je emulovaný stroj vyžaduje.
 
-Aplikace kontroluje požadovaný .NET runtime při spuštění. Pokud chybí, postupujte podle volby instalace a poté restartujte GW GUI.
+Aplikace kontroluje požadovaný .NET runtime při spuštění. Pokud chybí, postupujte podle volby instalace a poté restartujte Retro Media Lab.
 
 ### Před připojením hardwaru
 
@@ -75,11 +75,11 @@ Před spuštěním operace fyzického disku zkontrolujte následující:
 4. Potvrďte, že velikost a hustota pohonu odpovídají disku.
 5. Pokud je to možné, chraňte zdrojový disk proti zápisu.
 
-GW GUI nemůže zabránit poškození způsobenému nesprávným kabeláží, nevhodným výkonem nebo mechanicky nebezpečným pohonem. Nejprve otestujte neznámé hardware s postradatelným diskem.
+Retro Media Lab nemůže zabránit poškození způsobenému nesprávným kabeláží, nevhodným výkonem nebo mechanicky nebezpečným pohonem. Nejprve otestujte neznámé hardware s postradatelným diskem.
 
 ### První start
 
-1. Otevřít `gwgui.exe`.
+1. Otevřít `retromedialab.exe`.
 2. Otevřete **Options**.
 3. V **Controllers a pohony**, skenovat pro regulátor a konfigurovat disk.
 4. Ověřte nebo vyberte cestu do `gw.exe`.
@@ -92,7 +92,7 @@ Pracovní nastavení by mělo ukázat regulátor a řídit v stavové liště, n
 
 ### Výběr motoru
 
-GW GUI může pro některé operace odhalit více než jednu implementaci. Motor **Greaseweazle Host Tools ** se odvolává na konfigurované **; vnitřní ovládání motoru GW GUI podporuje provoz uvnitř aplikace. Výběr motoru je explicitní a nezávislý pro čtení, psaní, konverzi a Disk Explorer. Pokud není provoz podporován zvoleným motorem, GW GUI tuto podmínku hlásí místo automatické výměny motorů.
+Retro Media Lab může pro některé operace odhalit více než jednu implementaci. Motor **Greaseweazle Host Tools ** se odvolává na konfigurované **; vnitřní ovládání motoru Retro Media Lab podporuje provoz uvnitř aplikace. Výběr motoru je explicitní a nezávislý pro čtení, psaní, konverzi a Disk Explorer. Pokud není provoz podporován zvoleným motorem, Retro Media Lab tuto podmínku hlásí místo automatické výměny motorů.
 
 ## Hlavní okno
 
@@ -129,7 +129,7 @@ Levá strana stavové lišty identifikuje aktivní fyzický pohon. Střed zobraz
 
 Otevřete kartu **Read** pro zachycení fyzického disketového disku jako obrazu.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-read-en.png" alt="Přečíst kartu" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-read-en.png" alt="Přečíst kartu" width="78%"></p>
 
 ### Základní postup
 
@@ -186,7 +186,7 @@ Pokud se opakované čtení liší, zachovat každý surový zachycení spíše 
 
 Otevřete kartu **Write** pro zápis stávajícího obrazu na fyzický disketový disk.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-write-en.png" alt="Záložka" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-write-en.png" alt="Záložka" width="78%"></p>
 
 ### Základní postup
 
@@ -225,7 +225,7 @@ Pokud psaní selže na konzistentních tratích, zkontrolujte stav disku, hustot
 
 Záložka **Conversion** převádí zdrojový obrázek do jednoho nebo několika formátů cíle.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-conversion-en.png" alt="Převod karty" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-conversion-en.png" alt="Převod karty" width="78%"></p>
 
 ### Základní postup
 
@@ -263,7 +263,7 @@ Přepočet může být dokončen při vykazování ztráty informací, která je
 
 Záložka **Vizualizace** zobrazuje strukturu a distribuci dat obrazu.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-visualization-en.png" alt="Záložka Vizualizace" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-visualization-en.png" alt="Záložka Vizualizace" width="78%"></p>
 
 1. Klikněte na **Otevřít obrázek disku**.
 2. Udržujte **Automatická detekce** povolena, nebo vyberte stroj a formát ručně.
@@ -292,7 +292,7 @@ Začněte s připojeným zoomem umožňujícím porovnání obou stran ve stejn�
 
 Záložka **Disk Explorer** zobrazuje podporované obrázky disků jako hierarchii souborů.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-disk-explorer-en.png" alt="Tabka Disk Explorer" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-disk-explorer-en.png" alt="Tabka Disk Explorer" width="78%"></p>
 
 1. Otevřete existující obrázek nebo si přečtěte disk.
 2. Udržujte **Automatická detekce** povolena, pokud nepotřebujete vynutit stroj nebo formát.
@@ -316,7 +316,7 @@ Nejprve potvrďte, že cesta obrazu je správná. Pak zkontrolujte detekovaný s
 
 Tabulky **Tools** skupiny Greaseweazle údržby.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-tools-en.png" alt="Karta Nástroje" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-tools-en.png" alt="Karta Nástroje" width="78%"></p>
 
 Zvolte příkaz ze seznamu vlevo, zkontrolujte jeho parametry a potom klikněte na **Execute**. Příkazy k destruktivnímu nebo pevnému uložení by měly být použity pouze po ověření vybraného regulátoru a řízení.
 
@@ -330,7 +330,7 @@ Jednotlivé diagnostické dialogy jsou popsány v [Hardwarová diagnostika a úd
 
 Záložka **Emulace ** obsahuje uložené konfigurace. Vyberte jednu a klikněte na ** Open**. Každý běžící stroj se objeví na své vlastní kartě.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-emulation-welcome-en.png" alt="Emulační vítací obrazovka" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-emulation-welcome-en.png" alt="Emulační vítací obrazovka" width="78%"></p>
 
 Vytvořit a upravovat stroje v Možnosti **> Emulace > Konfigurace ** a ** Možnosti > Emulace > Amiga Amiga.
 
@@ -338,7 +338,7 @@ Pokud se neobjeví žádná konfigurace, nejprve vytvořte jednu v Možnosti. Ul
 
 ### Ovládání běžeckých strojů
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-emulation-running-en.png" alt="Spouštěcí emulovaný stroj" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-emulation-running-en.png" alt="Spouštěcí emulovaný stroj" width="78%"></p>
 
 Nástrojová lišta running- machine poskytuje napájení, pauzu, reset, save- state, načítání, zachycení a ovládání displeje. Také ukazuje:
 
@@ -379,7 +379,7 @@ Konfiguraci aplikace otevřete pomocí **Options** v hlavním okně.
 
 ### Obecné
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-general-en.png" alt="Obecné možnosti" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-general-en.png" alt="Obecné možnosti" width="72%"></p>
 
 Záložka **General** obsahuje:
 
@@ -395,7 +395,7 @@ Název souboru se před vytvořením souborů aktualizuje. Použijte to k detekc
 
 ### Záznamy
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-logs-en.png" alt="Možnosti záznamu" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-logs-en.png" alt="Možnosti záznamu" width="72%"></p>
 
 Záznamy lze konfigurovat nezávisle pro každou operaci. Pro každou kategorii zvolte, zda uložit protokoly, nastavit maximální velikost souboru, a rozhodnout, zda předchozí protokoly by měly být zachovány. Velikost `0` znamená neomezenou. **Otevřená složka** otevře aktuální adresář záznamu.
 
@@ -403,7 +403,7 @@ Povolit **Mějte předchozí protokoly** pro konzervační a diagnostické prác
 
 ### Regulátory a pohony
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-controllers-and-drives-en.png" alt="Regulátory a pohony" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-controllers-and-drives-en.png" alt="Regulátory a pohony" width="72%"></p>
 
 Použijte tuto kartu na:
 
@@ -433,15 +433,15 @@ Ovládání koše lze použít pouze k odstranění uložené konfigurace; neodp
 
 ### Motory
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-engines-en.png" alt="Výběr motoru" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-engines-en.png" alt="Výběr motoru" width="72%"></p>
 
-Zvolte nezávisle motor pro čtení, zápis, konverzi a Disk Explorer. Vybraný motor se používá striktně: pokud nemůže provést požadovaný provoz, ohlásí GW GUI omezení místo tichého spínání motorů.
+Zvolte nezávisle motor pro čtení, zápis, konverzi a Disk Explorer. Vybraný motor se používá striktně: pokud nemůže provést požadovaný provoz, ohlásí Retro Media Lab omezení místo tichého spínání motorů.
 
 Tato nezávislost je úmyslná. Například fyzické údaje mohou používat Greaseweazle Host Tools, zatímco konverzi obrazu a průzkum využívají vnitřní motor. Zaznamenejte volbu motoru do profilu nebo poznámky k projektu, pokud jde o reprodukovatelnost.
 
 ### Profily
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-profiles-en.png" alt="Profily" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-profiles-en.png" alt="Profily" width="72%"></p>
 
 Profiles ukládá opakovaně použitelné nastavení pro operace čtení, zápisu a konverze. Pro správu profilů vyberte příslušnou kategorii. Zvolený profil je zobrazen ve stavové liště hlavního okna a v provozních obrazovkách.
 
@@ -453,7 +453,7 @@ Možnosti emulace ** obsahují obecné nastavení úložiště, globální zkrat
 
 ### Obecné emulační složky
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-general-en.png" alt="Obecné možnosti emulace" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-general-en.png" alt="Obecné možnosti emulace" width="72%"></p>
 
 Nastavte sdílenou emulační složku a výchozí složky pro zachytávání a ukládání stavů. **Otevřená složka** otevře sdílenou polohu v File Exploreru.
 
@@ -461,7 +461,7 @@ Udržujte záznamy a uložené stavy v samostatných složkách. Pochycení je b
 
 ### Globální zkratky
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-shortcuts-en.png" alt="Emulační zkratky" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-shortcuts-en.png" alt="Emulační zkratky" width="72%"></p>
 
 Hledat akci nebo klíčové zadání, přiřadit nebo odstranit zkratky, obnovit chyby a jasné konflikty. Sloupec stavu označuje platné a protichůdné úkoly.
 
@@ -469,7 +469,7 @@ Chcete-li změnit zkratku, najděte akci, klikněte na **Přiřazení ** a stisk
 
 ### Uložené konfigurace
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-configurations-en.png" alt="Uložené konfigurace emulace" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-configurations-en.png" alt="Uložené konfigurace emulace" width="72%"></p>
 
 Tato stránka zobrazuje uložené stroje. Vyberte konfiguraci pro její úpravu v záložce **Amiga**. Seznam můžete obnovit nebo smazat vybranou konfiguraci.
 
@@ -481,7 +481,7 @@ Aktuální rozhraní poskytuje podrobné konfigurační stránky Amiga. Stejnou 
 
 ### Obecné
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-general-en.png" alt="Amiga obecná nastavení" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-general-en.png" alt="Amiga obecná nastavení" width="72%"></p>
 
 Vyberte model Amiga, uložte konfiguraci, nainstalujte nebo nahraďte emulátor a definujte výchozí složky pro pevné disky a jiná média. **Vyhledávání verze** dotazy oficiální emulator- version zdroj.
 
@@ -489,7 +489,7 @@ Začněte s modelem, protože omezuje pozdější stránky. Změna může změni
 
 ### CPU
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-cpu-en.png" alt="Nastavení Amiga CPU" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-cpu-en.png" alt="Nastavení Amiga CPU" width="72%"></p>
 
 Stránka CPU zobrazuje procesor vybraný modelem stroje a poskytuje kompatibilní přesnost, FPU a volbu rychlosti. Volby, které se nevztahují na vybraný model, zůstávají zakázány.
 
@@ -502,7 +502,7 @@ Pro základní konfiguraci si ponechte model odvozený od CPU a původní rychlo
 
 ### RAM
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-ram-en.png" alt="Nastavení Amiga RAM" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-ram-en.png" alt="Nastavení Amiga RAM" width="72%"></p>
 
 Nastavte Chip RAM, Slow RAM, Fast RAM a podporovanou rozšiřující paměť. Zprávy o kompatibilitě vysvětlují omezení pro vybraný stroj a celková nastavená paměť je zobrazena dole.
 
@@ -510,17 +510,17 @@ Nastavte Chip RAM, Slow RAM, Fast RAM a podporovanou rozšiřující paměť. Zp
 
 ### ROM
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-rom-en.png" alt="Nastavení Amiga ROM" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-rom-en.png" alt="Nastavení Amiga ROM" width="72%"></p>
 
 Vyberte systém Kickstart ROM, volitelný rozšířený ROM a ROM klíč. Detekovaný seznam ROM zobrazuje názvy, revize a kompatibilitu se zvoleným modelem. Zvolte detekovaný **a klikněte na ** Použít **, nebo navštivte soubor ručně.
 
-Soubory s příponou ROM nejsou dodávány společností GW GUI. Používejte ROM, které můžete legálně používat.
+Soubory s příponou ROM nejsou dodávány společností Retro Media Lab. Používejte ROM, které můžete legálně používat.
 
 Detekovaný seznam je vhodnější než hádat z názvu souboru: zobrazí identitu a revizi ROM a vyhodnotí kompatibilitu se zvoleným modelem. **Kompatibilní ** je normální volba; ** Částečně kompatibilní ROM naznačuje, že ROM může spustit, ale není přesně shodný stroj.** Refresh ** obnovuje konfigurované polohy ROM.** Použití ** přiřazuje zvolený detekovaný ROM do konfigurace.
 
 ### Video
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-video-en.png" alt="Nastavení videa Amiga" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-video-en.png" alt="Nastavení videa Amiga" width="72%"></p>
 
 Konfigurovat video standard, poměr stran, rozlišení, řádkový režim, střih hranic, renderer, barevná hloubka, přeskakování rámů, gama, a nastavení blikání. Další nastavení čipset jsou k dispozici níže po stránce, pokud je podporována zvoleným modelem.
 
@@ -541,7 +541,7 @@ Změnit jedno nastavení displeje najednou. Pokud se emulační okno stane práz
 
 ### Audio
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-audio-en.png" alt="Nastavení zvuku Amiga" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-audio-en.png" alt="Nastavení zvuku Amiga" width="72%"></p>
 
 Povolit nebo zakázat zvuk, zvolit výstupní zařízení a latenci, pak konfigurovat interpolaci, filtrování Amiga, typ filtru, stereo separace, floppy- drive zvuk a CD- audio hlasitost.
 
@@ -549,7 +549,7 @@ Nižší latence snižuje zpoždění, ale může způsobit výpadky na rušném
 
 ### Skladování
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-storage-en.png" alt="Nastavení úložiště Amiga" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-storage-en.png" alt="Nastavení úložiště Amiga" width="72%"></p>
 
 Ukládací stránka uvádí identifikátory zařízení, typy, modely, související média a dostupné akce. Přidat, konfigurovat, nebo odstranit zařízení zde. Disky a CD lze vložit nebo vyměnit přímo z běžícího stroje.
 
@@ -557,7 +557,7 @@ Identifikátor zařízení **** je způsob, jakým emulovaný systém zařízen�
 
 ### Klávesnice
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-keyboard-en.png" alt="Nastavení klávesnice Amiga" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-keyboard-en.png" alt="Nastavení klávesnice Amiga" width="72%"></p>
 
 Hledat klávesy Amiga a úkoly hostitele, přiřadit nové klíče, odstranit mapování, obnovit chyby, nebo jasné konflikty. Sloupec stavu uvádí, zda je každý úkol platný.
 
@@ -565,7 +565,7 @@ Levý sloupec pojmenuje emulovaný klíč Amiga; **Association** ukazuje kombina
 
 ### Myš
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-mouse-en.png" alt="Nastavení myši Amiga" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-mouse-en.png" alt="Nastavení myši Amiga" width="72%"></p>
 
 Nastavte fyzickou rychlost myši, vyberte, která analogová hůl ovládá myš, upravte analogově mrtvou zónu a rychlost a nastavte mapování akce myši. Obnovit závady nebo jasné mapování konfliktů v případě potřeby.
 
@@ -573,7 +573,7 @@ Zvyšte mrtvou zónu, pokud regulátor způsobí směrování ukazovátka. Při 
 
 ### Kontroloři
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-controllers-en.png" alt="Nastavení regulátoru Amiga" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-controllers-en.png" alt="Nastavení regulátoru Amiga" width="72%"></p>
 
 Detekovat připojené regulátory, přiřadit zařízení a typy regulátorů do portů Amiga a konfigurovat mapování regulátorů a nastavení turbodmychadla. Dostupné volby závisí na zjištěném hardwaru a zvoleném stroji.
 
@@ -585,15 +585,15 @@ Tyto dialogy jsou otevřeny z karty **Tools **. Každé dialogové okno zobrazuj
 
 ### Informace o ovladačích
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-controller-information-en.png" alt="Informace o ovladačích" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-controller-information-en.png" alt="Informace o ovladačích" width="62%"></p>
 
 Zobrazí informace hlášené zvoleným ovladačem. Expand **Syrový výstup**, když potřebujete kompletní odpověď na příkaz.
 
-Použijte to jako první diagnostický příkaz. Úspěšná odpověď potvrzuje, že GW GUI může spustit nakonfigurovaný spustitelný Host Tools a komunikovat s vybraným zařízením. Před provedením aktualizace zaznamenejte informace o firmwaru a hardwaru.
+Použijte to jako první diagnostický příkaz. Úspěšná odpověď potvrzuje, že Retro Media Lab může spustit nakonfigurovaný spustitelný Host Tools a komunikovat s vybraným zařízením. Před provedením aktualizace zaznamenejte informace o firmwaru a hardwaru.
 
 ### šířka pásma USB
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-usb-bandwidth-en.png" alt="šířka pásma USB" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-usb-bandwidth-en.png" alt="šířka pásma USB" width="62%"></p>
 
 Měří dostupnou komunikační šířku USB. Použijte ji k diagnostice nestabilních přenosů nebo nevhodného spojení USB.
 
@@ -601,7 +601,7 @@ Zavřít jiný software pomocí regulátoru před testováním. Po změně portu
 
 ### Rychlost diskové mechaniky
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-drive-speed-en.png" alt="Rychlost diskové mechaniky" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-drive-speed-en.png" alt="Rychlost diskové mechaniky" width="62%"></p>
 
 Měří rychlost otáčení pohonu. Zvyšte počet měření, pokud potřebujete reprezentativnější výsledek.
 
@@ -609,7 +609,7 @@ Jedno měření je rychlá kontrola; několik měření ukazuje, zda je rychlost
 
 ### Pohyb hlavy
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-seek-head-en.png" alt="Pohyb hlavy" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-seek-head-en.png" alt="Pohyb hlavy" width="62%"></p>
 
 Přesune hlavu pohonu do zvoleného válce. **Povolit extrémní tlakové láhve ** umožňuje normálně omezené polohy, a ** Keep motor aktivní** opustí motor běží během provozu. Použijte extrémní pozice pouze tehdy, když je hardware výslovně vyžaduje.
 
@@ -617,7 +617,7 @@ Normální vyhledávání je užitečné pro potvrzení pohybu hlavy nebo umíst
 
 ### Diagnostika seřízení pohonu
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-drive-alignment-en.png" alt="Diagnostika seřízení pohonu" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-drive-alignment-en.png" alt="Diagnostika seřízení pohonu" width="62%"></p>
 
 Provádí opakované čtení pro analýzu zarovnání. Podporuje výběr trati, počet otáček a čtení, dekódování formátu, surový tok, index, rychlost, PLL, density- pin, hard-sector, TG43 a reverse- data. Práce na sladění vyžaduje odpovídající referenční média a znalosti hardwaru.
 
@@ -625,7 +625,7 @@ Začněte se známým referenčním diskem a nejmenší sadou přejezdů. **Stř
 
 ### Hardwarové kolíky
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-hardware-pins-en.png" alt="Hardwarové kolíky" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-hardware-pins-en.png" alt="Hardwarové kolíky" width="62%"></p>
 
 Čte nebo mění podporovaný řadicí pin. Vyberte pin, zapněte **Změnit pin ** pouze při zápisu hodnoty, a vyberte ** na vysoké úrovni**, pokud to vyžaduje zamýšlená hardwarová operace.
 
@@ -633,7 +633,7 @@ S **Změnit pin** deaktivován, příkaz dotaz pin. Tohle je bezpečnější vý
 
 ### Resetovat regulátor
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-reset-controller-en.png" alt="Resetovat regulátor" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-reset-controller-en.png" alt="Resetovat regulátor" width="62%"></p>
 
 Resetuje řadič Greaseweazle. Používejte toto, když je kontroler detekován, ale již neodpovídá normálně.
 
@@ -641,7 +641,7 @@ Vyčkejte, až bude veškerá aktivní operace na disku dokončena před resetov
 
 ### Zpoždění
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-delays-en.png" alt="Zpoždění kontrolorů" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-delays-en.png" alt="Zpoždění kontrolorů" width="62%"></p>
 
 Čte nebo mění hodnoty času regulátoru, včetně výběru, stepu hlavy, vypořádání, motoru, automatického vyřazení, načasování zápisu a zpoždění indexové masky. Povolit pouze hodnoty, které hodláte upravit.
 
@@ -649,7 +649,7 @@ Nezaškrtnutá pole ponechají odpovídající hodnotu regulátoru beze změny. 
 
 ### Firmware
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-firmware-en.png" alt="Aktualizace firmwaru" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-firmware-en.png" alt="Aktualizace firmwaru" width="62%"></p>
 
 Aktualizuje regulátor firmware. **Aktualizovat bootloader** je výslovně označen jako riskantní a měl by zůstat zakázán, pokud to nevyžaduje oficiální firmware. Během aktualizace neodpojte ovladač.
 
@@ -659,7 +659,7 @@ Před aktualizací potvrďte připojený ovladač s informacemi o ovladači ****
 
 Otevřete historii operace pro kontrolu uložených záznamů pomocí operace.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/operation-history-en.png" alt="Historie operací" width="68%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/operation-history-en.png" alt="Historie operací" width="68%"></p>
 
 Pro zobrazení obsahu zvolte záznam vlevo. **Export** ukládá kopii pro diagnostiku nebo podporu. Cesty a příkazové řádky mohou obsahovat osobní jména adresářů, takže před jejich sdílením zkontrolujte vyvážené protokoly.
 
@@ -673,7 +673,7 @@ Při porovnávání dvou pokusů zkontrolujte, zda byl ovladač, pohon, motor, p
 
 ## Údaje o aplikaci a přenosné použití
 
-GW GUI udržuje uživatelská data oddělená od aplikačních binárů. V závislosti na zvoleném balíku a režimu jsou nastavení, protokoly, stažené nástroje, emulační komponenty, zachycení, stavy a konfigurace stroje uloženy buď v adresáři `Data` aplikace, nebo v konfigurovaných uživatelsky-datových lokalitách.
+Retro Media Lab udržuje uživatelská data oddělená od aplikačních binárů. V závislosti na zvoleném balíku a režimu jsou nastavení, protokoly, stažené nástroje, emulační komponenty, zachycení, stavy a konfigurace stroje uloženy buď v adresáři `Data` aplikace, nebo v konfigurovaných uživatelsky-datových lokalitách.
 
 Před nahrazením nebo přesunutím přenosné instalace držte kompletní složku aplikace pohromadě a zálohujte složku `Data`. Nepřenášejte jednotlivé soubory z `lib`, protože aplikace z této struktury řeší své vlastní knihovny a knihovny třetích stran.
 
@@ -762,7 +762,7 @@ Před nástrojem pro výměnu pevného skladu:
 4. Ověřte stav regulátoru a konfiguraci pohonu.
 5. Spustit **Řídicí informace**, pokud detekce uspěje, ale příkazy selžou.
 
-Pokud se stále neobjeví, zkuste jiný přímý port USB a kabel, pak rescan. Zkontrolujte Windows Device Manager pro nově detekované sériové zařízení. Regulátor viditelný pro Windows, ale chybějící v GW GUI obvykle ukazuje na rušný port, stalou konfiguraci nebo problém s Host Tools; regulátor chybějící ve Windows ukazuje na USB, výkon, ovladač nebo hardware.
+Pokud se stále neobjeví, zkuste jiný přímý port USB a kabel, pak rescan. Zkontrolujte Windows Device Manager pro nově detekované sériové zařízení. Regulátor viditelný pro Windows, ale chybějící v Retro Media Lab obvykle ukazuje na rušný port, stalou konfiguraci nebo problém s Host Tools; regulátor chybějící ve Windows ukazuje na USB, výkon, ovladač nebo hardware.
 
 ### `gw.exe` nelze nalézt
 
@@ -772,7 +772,7 @@ Po jeho výběru spusťte informace o ovladači **. Pokud to selže před kontak
 
 ### Operace používá špatný motor
 
-Otevřete **Options > Engines** a zkontrolujte engine přiřazený dané operaci. GW GUI bez upozornění nepřepne na jiný engine.
+Otevřete **Options > Engines** a zkontrolujte engine přiřazený dané operaci. Retro Media Lab bez upozornění nepřepne na jiný engine.
 
 Nastavení motoru je oddělené: změna konverzního motoru nemění čtení, zápis ani Disk Explorer. Znovu otevřete chybnou operaci po uložení volby a potvrďte generovaný příkaz v konzoli.
 
@@ -815,7 +815,7 @@ Opakujte čtení do nového názvu souboru, případně zvyšte otáčky a porov
 
 ## Glosář
 
-| Termín | Význam v GW GUI |
+| Termín | Význam v Retro Media Lab |
 |---|---|
 | Regulátor | Hardwarové rozhraní Greaseweazle připojené přes USB |
 | Jeď. | Fyzický disketový pohon připojený k regulátoru |

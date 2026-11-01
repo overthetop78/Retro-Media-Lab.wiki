@@ -1,8 +1,8 @@
-[🌐 Languages / Langues](https://github.com/overthetop78/GW-GUI/wiki/Home)
+[🌐 Languages / Langues](https://github.com/overthetop78/Retro-Media-Lab/wiki/Home)
 
-# GW GUI Panduan Pengguna
+# Retro Media Lab Panduan Pengguna
 
-GW GUI adalah aplikasi Windows untuk membaca, menulis, mengubah, memeriksa, dan meniru gambar disket floppy-. Ini dapat mengontrol Greaseweazle perangkat keras, bekerja dengan file disk-image melalui mesin internal, dan menjalankan konfigurasi emulated- mesin disimpan.
+Retro Media Lab adalah aplikasi Windows untuk membaca, menulis, mengubah, memeriksa, dan meniru gambar disket floppy-. Ini dapat mengontrol Greaseweazle perangkat keras, bekerja dengan file disk-image melalui mesin internal, dan menjalankan konfigurasi emulated- mesin disimpan.
 
 Panduan ini menggambarkan antar muka Inggris yang ditampilkan pada versi aplikasi saat ini. Ini ditulis sebagai sumber manual pengguna yang dapat dicetak: cuplikan layar mengilustrasikan kendali, sedangkan teks di sekitarnya menjelaskan apa yang harus dipilih, mengapa memilihnya, dan bagaimana memverifikasi hasilnya.
 
@@ -10,7 +10,7 @@ Panduan ini menggambarkan antar muka Inggris yang ditampilkan pada versi aplikas
 
 ### Bagaimana menggunakan panduan ini
 
-Jika ini adalah pertama kalinya Anda menggunakan GW GUI, lengkap [Mendapatkan dimulai](#getting-started), kemudian mengikuti [Membaca disk](#reading-a-disk)Jika aplikasi telah dikonfigurasi, pergi langsung ke bab untuk operasi yang ingin Anda lakukan. Bab-bab opsi berfungsi sebagai referensi ketika prosedur meminta Anda untuk mengubah drive, mesin, profil, atau emulated- pengaturan mesin.
+Jika ini adalah pertama kalinya Anda menggunakan Retro Media Lab, lengkap [Mendapatkan dimulai](#getting-started), kemudian mengikuti [Membaca disk](#reading-a-disk)Jika aplikasi telah dikonfigurasi, pergi langsung ke bab untuk operasi yang ingin Anda lakukan. Bab-bab opsi berfungsi sebagai referensi ketika prosedur meminta Anda untuk mengubah drive, mesin, profil, atau emulated- pengaturan mesin.
 
 Nama antarmuka ditampilkan pada **tebal** Nama berkas, jalur, perintah, dan nilai literal ditampilkan sebagai `code`. Catatan menjelaskan perilaku normal; peringatan mengidentifikasi operasi yang dapat mengubah disk, pengontrol, atau konfigurasi tersimpan.
 
@@ -40,7 +40,7 @@ Nama antarmuka ditampilkan pada **tebal** Nama berkas, jalur, perintah, dan nila
 
 ## Memahami alur kerja
 
-GW GUI memisahkan operasi fixcal- disk dari operasi berkas image-:
+Retro Media Lab memisahkan operasi fixcal- disk dari operasi berkas image-:
 
 | Gol | Masukan | Keluaran | Halaman yang direkomendasikan |
 |---|---|---|---|
@@ -63,7 +63,7 @@ Untuk pelestarian, pertama membuat penangkapan mentah dan tetap tidak berubah se
 - Path yang dikonfigurasi ke `gw.exe` ketika menggunakan Greaseweazle Host Tools Mesin.
 - Diperoleh secara sah ROM berkas ketika sebuah mesin beremulasi membutuhkan mereka.
 
-Aplikasi ini harus diperiksa. Waktu berjalan di awal. Jika hilang, ikuti prompt instalasi, kemudian jalankan ulang GW GUI.
+Aplikasi ini harus diperiksa. Waktu berjalan di awal. Jika hilang, ikuti prompt instalasi, kemudian jalankan ulang Retro Media Lab.
 
 ### Sebelum menghubungkan perangkat keras
 
@@ -75,11 +75,11 @@ Periksa berikut sebelum menjalankan operasi physical- disk:
 4. Konfirmasikan bahwa ukuran drive dan kepadatan cocok dengan disk.
 5. Write- lindungi disk sumber ketika memungkinkan.
 
-GW GUI tidak dapat mencegah kerusakan yang disebabkan oleh kabel yang salah, kekuatan yang tidak cocok, atau drive mekanis tidak aman. Uji perangkat keras asing dengan disk yang dibuang terlebih dahulu.
+Retro Media Lab tidak dapat mencegah kerusakan yang disebabkan oleh kabel yang salah, kekuatan yang tidak cocok, atau drive mekanis tidak aman. Uji perangkat keras asing dengan disk yang dibuang terlebih dahulu.
 
 ### Peluncuran pertama
 
-1. Buka `gwgui.exe`.
+1. Buka `retromedialab.exe`.
 2. Buka **Opsi**.
 3. Masuk **Kontrol dan drive**, memindai pengontrol dan mengatur drive.
 4. Verifikasi atau pilih lokasi ke `gw.exe`.
@@ -92,7 +92,7 @@ Pengaturan kerja harus menunjukkan pengontrol dan drive di bar status, misalnya 
 
 ### Memilih mesin
 
-GW GUI dapat mengekspos lebih dari satu implementasi untuk beberapa operasi. The **Greaseweazle Host Tools** mesin memanggil dikonfigurasi `gw.exe`; internal GW GUI mesin menangani operasi yang didukung di dalam aplikasi. Pemilihan mesin eksplisit dan independen untuk membaca, menulis, konversi, dan Disk ExplorerJika sebuah operasi tidak didukung oleh mesin yang dipilih, GW GUI laporan bahwa kondisi bukannya mengubah mesin otomatis.
+Retro Media Lab dapat mengekspos lebih dari satu implementasi untuk beberapa operasi. The **Greaseweazle Host Tools** mesin memanggil dikonfigurasi `gw.exe`; internal Retro Media Lab mesin menangani operasi yang didukung di dalam aplikasi. Pemilihan mesin eksplisit dan independen untuk membaca, menulis, konversi, dan Disk ExplorerJika sebuah operasi tidak didukung oleh mesin yang dipilih, Retro Media Lab laporan bahwa kondisi bukannya mengubah mesin otomatis.
 
 ## Jendela utama
 
@@ -129,7 +129,7 @@ Sisi kiri dari batang status mengidentifikasi drive fisik aktif. Pusat menunjukk
 
 Buka **Baca** tab untuk menangkap disket disket fisik sebagai gambar.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-read-en.png" alt="Baca tab" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-read-en.png" alt="Baca tab" width="78%"></p>
 
 ### Prosedur dasar
 
@@ -186,7 +186,7 @@ Jika diulang dibaca berbeda, melestarikan setiap penangkapan mentah daripada men
 
 Buka **Tulis** tab untuk menulis gambar yang ada ke disk disket fisik.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-write-en.png" alt="Tulis tab" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-write-en.png" alt="Tulis tab" width="78%"></p>
 
 ### Prosedur dasar
 
@@ -225,7 +225,7 @@ Jika menulis gagal pada trek yang konsisten, periksa kondisi disk, kepadatan, dr
 
 The **Konversi** tab mengubah citra sumber menjadi satu atau beberapa format tujuan.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-conversion-en.png" alt="Tab konversi" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-conversion-en.png" alt="Tab konversi" width="78%"></p>
 
 ### Prosedur dasar
 
@@ -263,7 +263,7 @@ Sebuah konversi dapat selesai ketika melaporkan kehilangan informasi yang meleka
 
 The **Visualisasi** tab menampilkan struktur dan distribusi data dari sebuah gambar.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-visualization-en.png" alt="Tab visualisasi" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-visualization-en.png" alt="Tab visualisasi" width="78%"></p>
 
 1. Klik **Buka suatu image disk**.
 2. Simpan **Deteksi otomatis** diaktifkan, atau pilih mesin dan format secara manual.
@@ -292,7 +292,7 @@ Mulai dengan zum terkait diaktifkan untuk membandingkan kedua sisi pada skala ya
 
 The **Disk Explorer** tab browses didukung image disk sebagai hirarki berkas.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-disk-explorer-en.png" alt="Disk Explorer tab" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-disk-explorer-en.png" alt="Disk Explorer tab" width="78%"></p>
 
 1. Buka gambar yang sudah ada atau baca disk.
 2. Simpan **Deteksi otomatis** diaktifkan kecuali Anda perlu memaksa suatu mesin atau format.
@@ -316,7 +316,7 @@ Pertama mengkonfirmasi bahwa jalur gambar benar. Kemudian periksa mesin dan form
 
 The **Perkakas** Grup tab Greaseweazle Operasi pemeliharaan.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-tools-en.png" alt="Tab alat" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-tools-en.png" alt="Tab alat" width="78%"></p>
 
 Pilih sebuah perintah dari daftar di sebelah kiri, tinjau parameternya, kemudian klik **Jalankan** Destructive atau hardware- perintah yang berubah hanya harus digunakan setelah memverifikasi pengontrol yang dipilih dan drive.
 
@@ -330,7 +330,7 @@ Dialog diagnostik individu digambarkan dalam [Diagnosa dan pemeliharaan Perangka
 
 The **Emulasi ** Daftar tab konfigurasi disimpan. Pilih satu dan klik ** Buka**Setiap mesin berjalan muncul di tab sendiri.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-emulation-welcome-en.png" alt="Layar selamat datang emulasi" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-emulation-welcome-en.png" alt="Layar selamat datang emulasi" width="78%"></p>
 
 Membuat dan menyunting mesin dalam **Opsi > Emulasi > Konfigurasi ** dan ** Opsi > Emulasi > Amiga**.
 
@@ -338,7 +338,7 @@ Bila tak ada konfigurasi, buat satu di Opsi terlebih dahulu. Konfigurasi disimpa
 
 ### Jalankan - mesin kontrol
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-emulation-running-en.png" alt="Menjalankan mesin yang diemulasi" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-emulation-running-en.png" alt="Menjalankan mesin yang diemulasi" width="78%"></p>
 
 Alat menjalankan-mesin menyediakan daya, jeda, reset, save- state, load- negara, menangkap, dan menampilkan kontrol. Ini juga menunjukkan:
 
@@ -379,7 +379,7 @@ Buka **Opsi** dari jendela utama untuk mengatur aplikasi.
 
 ### Umum
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-general-en.png" alt="Opsi umum" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-general-en.png" alt="Opsi umum" width="72%"></p>
 
 The **Umum** tab berisi:
 
@@ -395,7 +395,7 @@ Nama berkas pratinjau pemutakhiran sebelum berkas dibuat. Gunakan untuk mendetek
 
 ### Log
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-logs-en.png" alt="Opsi log" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-logs-en.png" alt="Opsi log" width="72%"></p>
 
 Logging dapat dikonfigurasi secara independen untuk setiap operasi. Untuk setiap kategori, pilih apakah akan menyimpan log, set ukuran berkas maksimum, dan memutuskan apakah log sebelumnya harus ditahan. Ukuran `0` berarti tak terbatas. **Buka folder** membuka direktori log kini.
 
@@ -403,7 +403,7 @@ Aktifkan **Simpan log sebelumnya** untuk pelestarian dan pekerjaan diagnostik di
 
 ### Kontrol dan drive
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-controllers-and-drives-en.png" alt="Kontrol dan drive" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-controllers-and-drives-en.png" alt="Kontrol dan drive" width="72%"></p>
 
 Gunakan tab ini ke:
 
@@ -433,15 +433,15 @@ Gunakan kontrol sampah hanya untuk menghapus konfigurasi yang disimpan; ini tida
 
 ### Mesin
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-engines-en.png" alt="Pemilihan mesin" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-engines-en.png" alt="Pemilihan mesin" width="72%"></p>
 
-Pilih mesin secara independen untuk membaca, menulis, konversi, dan Disk ExplorerMesin yang dipilih dipakai secara ketat: jika tidak dapat melakukan operasi yang diminta, GW GUI Melaporkan keterbatasan bukannya beralih diam-diam mesin.
+Pilih mesin secara independen untuk membaca, menulis, konversi, dan Disk ExplorerMesin yang dipilih dipakai secara ketat: jika tidak dapat melakukan operasi yang diminta, Retro Media Lab Melaporkan keterbatasan bukannya beralih diam-diam mesin.
 
 Kemerdekaan ini disengaja. Sebagai contoh, pembacaan fisik dapat menggunakan Greaseweazle Host Tools sementara konversi gambar dan eksplorasi menggunakan mesin internal. Rekam pilihan mesin dalam profil atau catatan proyek ketika reproduksi penting.
 
 ### Profil
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-profiles-en.png" alt="Profil" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-profiles-en.png" alt="Profil" width="72%"></p>
 
 Pengaturan penyimpanan yang dapat dipakai ulang untuk operasi baca, tulis, dan konversi. Pilih kategori relevan untuk mengelola profil. Profil yang dipilih ditampilkan pada batang status jendela utama dan pada layar operasi.
 
@@ -453,7 +453,7 @@ The **Emulasi** pilihan berisi pengaturan penyimpanan umum, jalan pintas global,
 
 ### Folder emulasi umum
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-general-en.png" alt="Opsi emulasi umum" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-general-en.png" alt="Opsi emulasi umum" width="72%"></p>
 
 Tata folder penyimpanan emulasi bersama dan folder baku bagi penangkapan dan status yang disimpan. **Buka folder** membuka lokasi berbagi di File Explorer.
 
@@ -461,7 +461,7 @@ Jauhkan penangkapan dan negara bagian tersimpan dalam folder terpisah. Penangkap
 
 ### Jalan pintas global
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-shortcuts-en.png" alt="Jalan pintas emulasi" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-shortcuts-en.png" alt="Jalan pintas emulasi" width="72%"></p>
 
 Cari suatu aksi atau penempatan kunci, assign atau hapus pintasan, pulihkan baku, dan konflik jelas. Kolom status mengidentifikasi tugas valid dan konflik.
 
@@ -469,7 +469,7 @@ Untuk mengubah jalan pintas, temukan aksi, klik **Atur **, dan tekan kombinasi k
 
 ### Konfigurasi tersimpan
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-configurations-en.png" alt="Konfigurasi emulasi tersimpan" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-configurations-en.png" alt="Konfigurasi emulasi tersimpan" width="72%"></p>
 
 Daftar halaman mesin yang disimpan. Pilih sebuah konfigurasi untuk mengeditnya **Amiga** tab. Anda dapat menyegarkan daftar atau menghapus konfigurasi yang dipilih.
 
@@ -481,7 +481,7 @@ Antar muka kini menyediakan rincian Amiga halaman konfigurasi. Struktur pengatur
 
 ### Umum
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-general-en.png" alt="Amiga pengaturan umum" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-general-en.png" alt="Amiga pengaturan umum" width="72%"></p>
 
 Pilih Amiga model, simpan konfigurasi, instal atau ganti versi emulator, dan definisikan folder baku untuk hard disk dan media lain. **Versi pencarian** query resmi sumber emulator-versi.
 
@@ -489,7 +489,7 @@ Mulailah dengan model karena membatasi halaman kemudian. Mengubah itu dapat meng
 
 ### CPU
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-cpu-en.png" alt="Amiga CPU pengaturan" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-cpu-en.png" alt="Amiga CPU pengaturan" width="72%"></p>
 
 The CPU halaman menunjukkan prosesor yang dipilih oleh model mesin dan menyediakan presisi yang kompatibel, FPU, dan pilihan kecepatan. Opsi yang tidak diterapkan pada model yang dipilih tetap tidak aktif.
 
@@ -502,7 +502,7 @@ Untuk sebuah konfigurasi baseline, simpan model-turunan CPU dan kecepatan asli. 
 
 ### RAM
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-ram-en.png" alt="Amiga RAM pengaturan" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-ram-en.png" alt="Amiga RAM pengaturan" width="72%"></p>
 
 Atur Chip RAM, Lambat RAM, Cepat RAM, dan didukung memori ekspansi. Pesan kompatibilitas menjelaskan pembatasan untuk mesin yang dipilih, dan total memori yang dikonfigurasi ditampilkan di bagian bawah.
 
@@ -510,17 +510,17 @@ Atur Chip RAM, Lambat RAM, Cepat RAM, dan didukung memori ekspansi. Pesan kompat
 
 ### ROM
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-rom-en.png" alt="Amiga ROM pengaturan" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-rom-en.png" alt="Amiga ROM pengaturan" width="72%"></p>
 
 Pilih sistem Kickstart ROM, opsional extended ROM, dan ROM kunci. Terdeteksi...ROM tampilkan nama, revisi, dan kompatibilitas dengan model yang dipilih. Pilih sebuah terdeteksi ROM dan klik **Gunakan**, atau menelusuri ke berkas secara manual.
 
-ROM berkas tidak diberikan oleh GW GUIGunakan ROM yang diperbolehkan untuk digunakan.
+ROM berkas tidak diberikan oleh Retro Media LabGunakan ROM yang diperbolehkan untuk digunakan.
 
 Daftar terdeteksi lebih baik untuk menebak dari nama berkas: itu melaporkan ROM identitas dan revisi dan evaluasi kompatibilitas dengan model yang dipilih. **Cocok ** adalah pilihan normal; ** Sebagian kompatibel ** Menunjukkan bahwa ROM mungkin boot tetapi tidak persis sesuai mesin. ** Segarkan ** batalkan konfigurasi ROM lokasi. ** Gunakan** assign yang dipilih terdeteksi ROM ke konfigurasi.
 
 ### Video
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-video-en.png" alt="Amiga pengaturan video" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-video-en.png" alt="Amiga pengaturan video" width="72%"></p>
 
 Atur standar video, rasio aspek, resolusi, mode baris, cropping perbatasan, renderer, kedalaman warna, membingkai, gamma, dan fixing flicker. Pengaturan chipset tambahan tersedia lebih jauh di bawah halaman ketika didukung oleh model yang dipilih.
 
@@ -541,7 +541,7 @@ Ubah satu tampilan pengaturan pada satu waktu. Jika jendela emulasi menjadi koso
 
 ### Audio
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-audio-en.png" alt="Amiga pengaturan audio" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-audio-en.png" alt="Amiga pengaturan audio" width="72%"></p>
 
 Aktifkan atau matikan audio, pilih perangkat keluaran dan latensi, kemudian konfigurasi interpolasi, Amiga Penyaringan, tipe penyaring, pemisahan stereo, suara penggerak floppy-, dan volume audio CD-.
 
@@ -549,7 +549,7 @@ Latensi bawah mengurangi penundaan tapi dapat menyebabkan drop-out pada komputer
 
 ### Penyimpanan
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-storage-en.png" alt="Amiga pengaturan penyimpanan" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-storage-en.png" alt="Amiga pengaturan penyimpanan" width="72%"></p>
 
 Halaman penyimpanan daftar pengidentifikasi perangkat, tipe, model, media terkait, dan aksi yang tersedia. Tambah, konfigurasi, atau hapus perangkat di sini. Floppy disk dan CD dapat dimasukkan atau diganti langsung dari mesin yang sedang berjalan.
 
@@ -557,7 +557,7 @@ The **identifikasi perangkat ** adalah bagaimana sistem emulasi alamat perangkat
 
 ### Papan Ketik
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-keyboard-en.png" alt="Amiga Pengaturan papan tik" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-keyboard-en.png" alt="Amiga Pengaturan papan tik" width="72%"></p>
 
 Cari Amiga kunci dan host tugas, menetapkan kunci baru, menghapus pemetaan, mengembalikan baku, atau konflik jelas. Kolom status melaporkan apakah setiap tugas valid.
 
@@ -565,7 +565,7 @@ Nama kolom kiri yang ditata Amiga kunci; **Asosiasi** Menunjukkan kombinasi kunc
 
 ### Tetikus
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-mouse-en.png" alt="Amiga Pengaturan tetikus" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-mouse-en.png" alt="Amiga Pengaturan tetikus" width="72%"></p>
 
 Atur kecepatan tetikus fisik, pilih batang analog mana yang mengontrol tetikus, atur zona mati dan kecepatan analog, dan konfigurasi pemetaan aksi. Kembalikan default atau bersihkan pemetaan konflik bila diperlukan.
 
@@ -573,7 +573,7 @@ Meningkatkan zona mati jika pengendali menyebabkan melayang pointer. Sesuaikan k
 
 ### Pengontrol
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-controllers-en.png" alt="Amiga pengaturan pengontrol" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-controllers-en.png" alt="Amiga pengaturan pengontrol" width="72%"></p>
 
 Mendeteksi controller terhubung, perangkat assign dan tipe pengontrol ke Amiga port, and configure controller maplings and turbo- fire settings. Pilihan tersedia bergantung pada perangkat keras terdeteksi dan mesin yang dipilih.
 
@@ -585,15 +585,15 @@ Dialog ini dibuka dari **Perkakas ** tab. Setiap dialog pratilik yang dihasilkan
 
 ### Informasi kendali
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-controller-information-en.png" alt="Informasi kendali" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-controller-information-en.png" alt="Informasi kendali" width="62%"></p>
 
 Tampilkan informasi yang dilaporkan oleh pengendali terpilih. Ekspansi **Keluaran mentah** ketika Anda membutuhkan lengkap perintah respon.
 
-Gunakan ini sebagai perintah diagnostik pertama. Sebuah respon sukses menegaskan bahwa GW GUI dapat memulai perangkat Host yang dikonfigurasi yang dapat dieksekusi dan berkomunikasi dengan perangkat yang dipilih. Rekam informasi firmware dan hardware sebelum melakukan pemutakhiran.
+Gunakan ini sebagai perintah diagnostik pertama. Sebuah respon sukses menegaskan bahwa Retro Media Lab dapat memulai perangkat Host yang dikonfigurasi yang dapat dieksekusi dan berkomunikasi dengan perangkat yang dipilih. Rekam informasi firmware dan hardware sebelum melakukan pemutakhiran.
 
 ### USB lebar bandwidth
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-usb-bandwidth-en.png" alt="USB lebar bandwidth" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-usb-bandwidth-en.png" alt="USB lebar bandwidth" width="62%"></p>
 
 Mengukur tersedia USB komunikasi bandwidth. Gunakan untuk mendiagnosa transfer yang tidak stabil atau tidak sesuai USB koneksi.
 
@@ -601,7 +601,7 @@ Tutup perangkat lunak lain memakai pengontrol sebelum pengujian. Ulangi pengukur
 
 ### Kecepatan kandar
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-drive-speed-en.png" alt="Kecepatan kandar" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-drive-speed-en.png" alt="Kecepatan kandar" width="62%"></p>
 
 Mengukur kecepatan rotasi drive. Meningkatkan jumlah pengukuran ketika Anda membutuhkan hasil yang lebih mewakili.
 
@@ -609,7 +609,7 @@ Sebuah pengukuran tunggal adalah pemeriksaan cepat; beberapa pengukuran mengungk
 
 ### Kepala pencari
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-seek-head-en.png" alt="Kepala pencari" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-seek-head-en.png" alt="Kepala pencari" width="62%"></p>
 
 Pindahkan kepala drive ke silinder terpilih. **Ijinkan cylinders ekstrim ** memungkinkan posisi secara normal dibatasi, dan ** Jauhkan motor aktif** meninggalkan motor berjalan selama operasi. Gunakan posisi ekstrim hanya ketika prosedur perangkat keras secara eksplisit membutuhkan mereka.
 
@@ -617,7 +617,7 @@ Pencarian normal berguna untuk memastikan pergerakan kepala atau posisi sebelum 
 
 ### Diagnosa perataan kandar
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-drive-alignment-en.png" alt="Diagnosa perataan kandar" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-drive-alignment-en.png" alt="Diagnosa perataan kandar" width="62%"></p>
 
 Berjalan berulang membaca untuk driving-alignment analisis. Ini mendukung pemilihan trek, revolusi dan jumlah baca, format decoding, flux mentah, indeks, kecepatan, PLL, density- pin, sektor hard-, TG43, dan reverse- pilihan data. Penyesuaian pekerjaan memerlukan referensi yang sesuai media dan pengetahuan hardware.
 
@@ -625,7 +625,7 @@ Dimulai dengan disk referensi yang dikenal dan set terkecil overrides. **Memutar
 
 ### Pin hardware
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-hardware-pins-en.png" alt="Pin hardware" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-hardware-pins-en.png" alt="Pin hardware" width="62%"></p>
 
 Pembaca atau perubahan pin pengendali yang didukung. Pilih pin, aktifkan **Ubah pin ** hanya ketika menulis nilai, dan pilih ** Tingkat tinggi** ketika dibutuhkan oleh operasi perangkat keras yang dimaksudkan.
 
@@ -633,7 +633,7 @@ Dengan **Ubah pin** dinonaktifkan, queries perintah pin. Ini yang paling aman. M
 
 ### Reset pengontrol
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-reset-controller-en.png" alt="Reset pengontrol" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-reset-controller-en.png" alt="Reset pengontrol" width="62%"></p>
 
 Reset Greaseweazle Pengontrol. Gunakan ini ketika pengontrol terdeteksi tapi tidak lagi merespon secara normal.
 
@@ -641,7 +641,7 @@ Tunggu untuk operasi diska yang aktif untuk selesai sebelum pengaturan ulang. Se
 
 ### Puja
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-delays-en.png" alt="Pengontrol penundaan" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-delays-en.png" alt="Pengontrol penundaan" width="62%"></p>
 
 Membaca atau mengubah nilai pengontrol waktu, termasuk pilihan, langkah kepala, menetap, motor, pilihan penurunan otomatis, menulis waktu, dan indeks penundaan topeng. Aktifkan hanya nilai yang ingin Anda ubah.
 
@@ -649,7 +649,7 @@ Ruas tak tercontreng meninggalkan nilai pengontrol yang sesuai tak berubah. Sebe
 
 ### Firmware
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-firmware-en.png" alt="Pemutakhiran firmware" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-firmware-en.png" alt="Pemutakhiran firmware" width="62%"></p>
 
 Pemutakhiran pengontrol firmware. **Mutakhirkan pemuat boot** secara eksplisit ditandai sebagai berisiko dan harus tetap dinonaktifkan kecuali prosedur firmware resmi membutuhkannya. Jangan putuskan pengontrol selama pemutakhiran.
 
@@ -659,7 +659,7 @@ Sebelum memperbarui, konfirmasikan pengontrol terhubung dengan **Informasi kenda
 
 Buka riwayat operasi untuk memeriksa log yang disimpan oleh operasi.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/operation-history-en.png" alt="Riwayat operasi" width="68%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/operation-history-en.png" alt="Riwayat operasi" width="68%"></p>
 
 Pilih log di sebelah kiri untuk menampilkan isinya. **Ekspor** Simpan salinan untuk diagnosa atau dukungan. Path dan baris perintah mungkin berisi nama folder pribadi, jadi tinjau log yang diekspor sebelum berbagi.
 
@@ -673,7 +673,7 @@ Ketika membandingkan dua upaya, periksa bahwa pengendali, penggerak, mesin, prof
 
 ## Data aplikasi dan penggunaan portabel
 
-GW GUI menjaga data pengguna terpisah dari binari aplikasi. Tergantung pada paket dan mode yang dipilih, pengaturan, log, perangkat yang diunduh, komponen emulator, menangkap, menyatakan, dan konfigurasi mesin disimpan baik dalam aplikasi `Data` direktori atau di lokasi terkonfigurasi data.
+Retro Media Lab menjaga data pengguna terpisah dari binari aplikasi. Tergantung pada paket dan mode yang dipilih, pengaturan, log, perangkat yang diunduh, komponen emulator, menangkap, menyatakan, dan konfigurasi mesin disimpan baik dalam aplikasi `Data` direktori atau di lokasi terkonfigurasi data.
 
 Sebelum mengganti atau memindahkan instalasi portabel, simpan folder aplikasi lengkap bersama dan backup up `Data` folder. Jangan pindahkan berkas individu dari `lib`, karena aplikasi menyelesaikan sendiri dan ketiga perpustakaan partai dari struktur itu.
 
@@ -762,7 +762,7 @@ Sebelum alat yang berubah-keras:
 4. Verifikasi status pengontrol dan konfigurasi drive.
 5. Lari **Informasi kendali** jika deteksi berhasil tapi perintah gagal.
 
-Jika masih tidak muncul, mencoba langsung lain USB Port dan kabel, kemudian memindai ulang. Periksa Manajer Perangkat Windows untuk perangkat serial yang baru terdeteksi. Pengontrol terlihat ke Windows tetapi tidak hadir dari GW GUI biasanya menunjuk ke port, konfigurasi, basi, atau masalah Host Tools; seorang pengendali tidak hadir dari Windows point ke USB, Power, driver, atau hardware.
+Jika masih tidak muncul, mencoba langsung lain USB Port dan kabel, kemudian memindai ulang. Periksa Manajer Perangkat Windows untuk perangkat serial yang baru terdeteksi. Pengontrol terlihat ke Windows tetapi tidak hadir dari Retro Media Lab biasanya menunjuk ke port, konfigurasi, basi, atau masalah Host Tools; seorang pengendali tidak hadir dari Windows point ke USB, Power, driver, atau hardware.
 
 ### `gw.exe` tidak ditemukan
 
@@ -772,7 +772,7 @@ Setelah memilihnya, lari **Informasi kendali** Jika itu gagal sebelum menghubung
 
 ### Sebuah operasi menggunakan mesin yang salah
 
-Buka **Opsi > Mesin** dan memeriksa mesin yang ditugaskan untuk operasi yang tepat. GW GUI tidak diam-diam jatuh kembali ke mesin lain.
+Buka **Opsi > Mesin** dan memeriksa mesin yang ditugaskan untuk operasi yang tepat. Retro Media Lab tidak diam-diam jatuh kembali ke mesin lain.
 
 Pengaturan mesin terpisah: mengubah mesin konversi tidak mengubah membaca, menulis, atau Disk Explorer. Membuka kembali operasi gagal setelah menyimpan opsi dan mengkonfirmasi perintah yang dihasilkan dalam konsol.
 
@@ -815,7 +815,7 @@ Ulangi pembacaan ke nama berkas baru, tingkatkan revolusi yang sesuai, dan bandi
 
 ## Glossary
 
-| Masa | Artinya dalam GW GUI |
+| Masa | Artinya dalam Retro Media Lab |
 |---|---|
 | Controller | The Greaseweazle antar muka perangkat keras tersambung USB |
 | Kandar | Kandar floppy fisik melekat ke controller |

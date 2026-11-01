@@ -1,8 +1,8 @@
-[🌐 Languages / Langues](https://github.com/overthetop78/GW-GUI/wiki/Home)
+[🌐 Languages / Langues](https://github.com/overthetop78/Retro-Media-Lab/wiki/Home)
 
-# GW GUI מדריך המשתמש
+# Retro Media Lab מדריך המשתמש
 
-GW GUI הוא יישום Windows לקריאה, כתיבה, המרת, בדיקה, וחיקוי תמונות floppy-disk. זה יכול לשלוט Greaseweazle חומרה, עבודה עם קבצי תמונת דיסק באמצעות המנוע הפנימי שלה, והפעלה הצילה תצורה של חיקוי-מכונה.
+Retro Media Lab הוא יישום Windows לקריאה, כתיבה, המרת, בדיקה, וחיקוי תמונות floppy-disk. זה יכול לשלוט Greaseweazle חומרה, עבודה עם קבצי תמונת דיסק באמצעות המנוע הפנימי שלה, והפעלה הצילה תצורה של חיקוי-מכונה.
 
 מדריך זה מתאר את ממשק האנגלי המוצג בגרסה הנוכחית של היישום. הוא נכתב כמקור של המשתמש המודפס: צילומי מסך ממחישים את הפקדים, ואילו הטקסט שמסביב מסביר מה לבחור, מדוע לבחור אותו וכיצד לאמת את התוצאה.
 
@@ -10,7 +10,7 @@ GW GUI הוא יישום Windows לקריאה, כתיבה, המרת, בדיקה,
 
 ### כיצד להשתמש במדריך זה
 
-אם זו הפעם הראשונה שלך באמצעות GW GUIמלא [התחל](#getting-started)עקבו אחרי [קראת דיסק](#reading-a-disk)אם היישום כבר מוגדר, ללכת ישירות לפרק עבור המבצע שאתה רוצה לבצע. הפרקים של האפשרויות משמשים כפניה כאשר הליך מבקש ממך לשנות כונן, מנוע, פרופיל, או חיקוי-מכונה.
+אם זו הפעם הראשונה שלך באמצעות Retro Media Labמלא [התחל](#getting-started)עקבו אחרי [קראת דיסק](#reading-a-disk)אם היישום כבר מוגדר, ללכת ישירות לפרק עבור המבצע שאתה רוצה לבצע. הפרקים של האפשרויות משמשים כפניה כאשר הליך מבקש ממך לשנות כונן, מנוע, פרופיל, או חיקוי-מכונה.
 
 שמות הממשק מוצגים **נועז** שמות, שבילים, פקודות וערכים מילוליים מוצגים כפי שהם `code`הערות מסבירות התנהגות נורמלית; אזהרות זיהוי פעולות שעשויות לשנות דיסק, בקר או תצורה מאוחסנת.
 
@@ -40,7 +40,7 @@ GW GUI הוא יישום Windows לקריאה, כתיבה, המרת, בדיקה,
 
 ## הבנת זרימת העבודה
 
-GW GUI מפריד בין פעולות פיזיות-דיסק מפעילות צילום:
+Retro Media Lab מפריד בין פעולות פיזיות-דיסק מפעילות צילום:
 
 | Goal | Input | Output | דף מומלץ |
 |---|---|---|---|
@@ -63,7 +63,7 @@ GW GUI מפריד בין פעולות פיזיות-דיסק מפעילות צי�
 - דרך מוגדרת ל `gw.exe` בעת שימוש Greaseweazle Host Tools מנוע
 - באופן חוקי ROM קבצים כאשר מכונה חיקוי דורשת מהם.
 
-היישום בודק את הזמן הנדרש .NET בסטארט-אפ. אם הוא חסר, בצע את מהירות ההתקנה, ולאחר מכן מחדש GW GUI.
+היישום בודק את הזמן הנדרש .NET בסטארט-אפ. אם הוא חסר, בצע את מהירות ההתקנה, ולאחר מכן מחדש Retro Media Lab.
 
 ### לפני חיבור חומרה
 
@@ -75,11 +75,11 @@ GW GUI מפריד בין פעולות פיזיות-דיסק מפעילות צי�
 4. ודא כי גודל כונן וצפיפות להתאים את הדיסק.
 5. הגנה על דיסק המקור במידת האפשר.
 
-GW GUI לא יכול למנוע נזק שנגרם על ידי קנונית לא נכונה, כוח לא מתאים, או כונן לא בטוח מכני. בדוק חומרה לא מוכרת עם דיסק מבוזר קודם.
+Retro Media Lab לא יכול למנוע נזק שנגרם על ידי קנונית לא נכונה, כוח לא מתאים, או כונן לא בטוח מכני. בדוק חומרה לא מוכרת עם דיסק מבוזר קודם.
 
 ### השיגור הראשון
 
-1. פתוח פתוח `gwgui.exe`.
+1. פתוח פתוח `retromedialab.exe`.
 2. פתוח פתוח **אפשרויות אפשרויות**.
 3. In In In **מפקחים ודחפים** לסרוק את הבקר ולהגדיר את הכונן.
 4. לבדוק או לבחור את הדרך `gw.exe`.
@@ -92,7 +92,7 @@ GW GUI לא יכול למנוע נזק שנגרם על ידי קנונית לא 
 
 ### בחירת מנוע
 
-GW GUI ניתן לחשוף יותר ממימוש אחד עבור פעולות מסוימות. The The The **Greaseweazle Host Tools** מנוע יוצר את ההגדרה `gw.exe`הפנימי GW GUI מנהלי מנועים תמכו בפעולות בתוך היישום. בחירת מנוע היא מפורשת ועצמאית לקריאה, כתיבה, המרה, ו Disk Explorerאם מבצע אינו נתמך על ידי המנוע שנבחר, GW GUI דיווח על מצב זה במקום להחליף מנועים באופן אוטומטי.
+Retro Media Lab ניתן לחשוף יותר ממימוש אחד עבור פעולות מסוימות. The The The **Greaseweazle Host Tools** מנוע יוצר את ההגדרה `gw.exe`הפנימי Retro Media Lab מנהלי מנועים תמכו בפעולות בתוך היישום. בחירת מנוע היא מפורשת ועצמאית לקריאה, כתיבה, המרה, ו Disk Explorerאם מבצע אינו נתמך על ידי המנוע שנבחר, Retro Media Lab דיווח על מצב זה במקום להחליף מנועים באופן אוטומטי.
 
 ## החלון הראשי
 
@@ -129,7 +129,7 @@ The The The **הוצאה להורג** כפתור אינו מרמז כי כל ה�
 
 פתח את **Read Read Read** הכרטיסיה כדי ללכוד דיסק פיזי כתמונה.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-read-en.png" alt="Read tab" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-read-en.png" alt="Read tab" width="78%"></p>
 
 ### הליך בסיסי
 
@@ -186,7 +186,7 @@ A A A A **פרופיל פרופיל ** חל על מערכת נשמרת של פר
 
 פתח את **לכתוב** הכרטיסיה לכתוב תמונה קיימת לדיסק פיזי.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-write-en.png" alt="תגית: tab" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-write-en.png" alt="תגית: tab" width="78%"></p>
 
 ### הליך בסיסי
 
@@ -225,7 +225,7 @@ A A A A **פרופיל פרופיל ** חל על מערכת נשמרת של פר
 
 The The The **הגייה** הכרטיסיה הופכת תמונה מקור לפורמטי יעד אחד או מספר.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-conversion-en.png" alt="המונחים tab" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-conversion-en.png" alt="המונחים tab" width="78%"></p>
 
 ### הליך בסיסי
 
@@ -263,7 +263,7 @@ The The The **מכונה Machine ** רשימה מסננים את הפורמטי�
 
 The The The **הדמיה** הכרטיסיה מציגה את המבנה ואת הפצת הנתונים של תמונה.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-visualization-en.png" alt="וידאו" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-visualization-en.png" alt="וידאו" width="78%"></p>
 
 1. לחץ Click **פתח תמונת דיסק**.
 2. שמור **זיהוי אוטומטי** ניתן, או לבחור את המכונה והפורמט באופן ידני.
@@ -292,7 +292,7 @@ The The The **הדמיה** הכרטיסיה מציגה את המבנה ואת ה
 
 The The The **Disk Explorer** כרטיסיות תומכות בתמונות דיסק כהיררכיה של קבצים.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-disk-explorer-en.png" alt="Disk Explorer הכרטיסיה" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-disk-explorer-en.png" alt="Disk Explorer הכרטיסיה" width="78%"></p>
 
 1. פתח תמונה קיימת או קרא דיסק.
 2. שמור **זיהוי אוטומטי** אם אתה צריך לכפות מכונה או פורמט.
@@ -316,7 +316,7 @@ Disk Explorer אין זה אומר שכל מסלול גולמי היה מקוב�
 
 The The The **כלים** קבוצות Greaseweazle פעולות תחזוקה.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-tools-en.png" alt="ארגז כלים" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-tools-en.png" alt="ארגז כלים" width="78%"></p>
 
 בחר פקודה מן הרשימה משמאל, לבדוק את הפרמטרים שלה, ולאחר מכן לחץ על **הוצאה להורג** פקודות שינוי או חומרה יש להשתמש רק לאחר אימות הבקר הנבחר והכונן.
 
@@ -330,7 +330,7 @@ The The The **כלים** קבוצות Greaseweazle פעולות תחזוקה.
 
 The The The **בידוד ** רשימות הכרטיסייה הצילו תצורה. בחר אחד ולחץ ** פתוח פתוח**כל מכונת ריצה מופיעה בכרטיסיה משלה.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-emulation-welcome-en.png" alt="קבלת מסך בברכה" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-emulation-welcome-en.png" alt="קבלת מסך בברכה" width="78%"></p>
 
 ליצור ולערוך מכונות **אפשרויות > Emulation > סודיות ** ו ** אפשרויות > Emulation > Amiga**.
 
@@ -338,7 +338,7 @@ The The The **בידוד ** רשימות הכרטיסייה הצילו תצור�
 
 ### ביקורת ריצה-מכונה
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-emulation-running-en.png" alt="הפעלת מכונה" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-emulation-running-en.png" alt="הפעלת מכונה" width="78%"></p>
 
 The Run-machine Toolbar מספק כוח, עצירה, איפוס, מדינת הצלה, מדינת עומס, לכידת ובקרת תצוגה. זה גם מראה:
 
@@ -379,7 +379,7 @@ The Toolbar מציג את המפתחות שהוקצו כיום. בתצורה מ�
 
 ### גנרל כללי
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-general-en.png" alt="אפשרויות כלליות" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-general-en.png" alt="אפשרויות כלליות" width="72%"></p>
 
 The The The **גנרל כללי** הכרטיסיה מכילה:
 
@@ -395,7 +395,7 @@ The The The **גנרל כללי** הכרטיסיה מכילה:
 
 ### תגית: Logs
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-logs-en.png" alt="אפשרויות Log" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-logs-en.png" alt="אפשרויות Log" width="72%"></p>
 
 ניתן להגדיר באופן עצמאי עבור כל פעולה. עבור כל קטגוריה, לבחור אם לשמור יומני, להגדיר גודל קובץ מקסימלי, ולהחליט אם יש לשמור יומני הקודם. גודל `0` פירושו בלתי מוגבל. **תיקיה פתוחה** פותחים את הדיונל הנוכחי.
 
@@ -403,7 +403,7 @@ The The The **גנרל כללי** הכרטיסיה מכילה:
 
 ### מפקחים ודחפים
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-controllers-and-drives-en.png" alt="מפקחים ודחפים" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-controllers-and-drives-en.png" alt="מפקחים ודחפים" width="72%"></p>
 
 השתמש בכרטיסיה זו כדי:
 
@@ -433,15 +433,15 @@ The The The **גנרל כללי** הכרטיסיה מכילה:
 
 ### מנועים
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-engines-en.png" alt="בחירת מנוע" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-engines-en.png" alt="בחירת מנוע" width="72%"></p>
 
-בחר את המנוע באופן עצמאי לקריאה, כתיבה, המרה, ו Disk Explorerהמנוע שנבחר משמש אך ורק: אם אינו יכול לבצע את הפעולה המבוקשת, GW GUI דיווח על המגבלות במקום להחליף בשקט את המנועים.
+בחר את המנוע באופן עצמאי לקריאה, כתיבה, המרה, ו Disk Explorerהמנוע שנבחר משמש אך ורק: אם אינו יכול לבצע את הפעולה המבוקשת, Retro Media Lab דיווח על המגבלות במקום להחליף בשקט את המנועים.
 
 עצמאות זו מכוונת. לדוגמה, קריאה פיזית עשויה להשתמש Greaseweazle Host Tools בעוד המרת תמונות וחיפוש משתמשים במנוע הפנימי. בחירת מנוע רשומה בפרופיל או בהערה של פרויקט כאשר שיפור העניינים.
 
 ### פרופילים
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-profiles-en.png" alt="פרופילים" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-profiles-en.png" alt="פרופילים" width="72%"></p>
 
 פרופילים מאחסנים הגדרות שניתן לקרוא, לכתוב ולבצע פעולות המרה. בחר את הקטגוריה הרלוונטית לניהול הפרופילים שלו. פרופיל נבחר מוצג בבר הראשי של מצב הרוחב ובמסך התפעול.
 
@@ -453,7 +453,7 @@ The The The **בידוד** אפשרויות מכילות הגדרות אחסון
 
 ### תיקיות חיקוי כללי
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-general-en.png" alt="אפשרויות חיקוי כללי" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-general-en.png" alt="אפשרויות חיקוי כללי" width="72%"></p>
 
 הגדר את תיקיית האחסון המשולבת ואת התיקיות ברירת המחדל עבור לוכדים ומדינות נשמרות. **תיקיה פתוחה** פתח את המיקום המשותף ב- File Explorer.
 
@@ -461,7 +461,7 @@ The The The **בידוד** אפשרויות מכילות הגדרות אחסון
 
 ### קיצורים גלובליים
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-shortcuts-en.png" alt="קיצורי דרך" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-shortcuts-en.png" alt="קיצורי דרך" width="72%"></p>
 
 חפש פעולה או משימה מרכזית, להקצות או להסיר קיצורי דרך, לשחזר ברירת מחדל וסכסוכים ברורים. עמודת הסטטוס מזהה משימות בתוקף ועימות.
 
@@ -469,7 +469,7 @@ The The The **בידוד** אפשרויות מכילות הגדרות אחסון
 
 ### תצורה נשמרת
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-configurations-en.png" alt="תצורה של חיקוי" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-configurations-en.png" alt="תצורה של חיקוי" width="72%"></p>
 
 רשימה זו הצילה מכונות. בחר תצורה כדי לערוך אותה ב **Amiga** הכרטיסיה אתה יכול לרענן את הרשימה או למחוק את התצורה שנבחרה.
 
@@ -481,7 +481,7 @@ The The The **בידוד** אפשרויות מכילות הגדרות אחסון
 
 ### גנרל כללי
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-general-en.png" alt="Amiga הגדרות כלליות" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-general-en.png" alt="Amiga הגדרות כלליות" width="72%"></p>
 
 בחרו את Amiga מודל, שמור את התצורה, להתקין או להחליף את גרסת החיקוי, ולהגדיר תיקיות ברירת מחדל עבור דיסקים קשיחים ומדיה אחרת. **גרסאות חיפוש** שאילתות המקור הרשמי של חיקוי.
 
@@ -489,7 +489,7 @@ The The The **בידוד** אפשרויות מכילות הגדרות אחסון
 
 ### CPU
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-cpu-en.png" alt="Amiga CPU הגדרות" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-cpu-en.png" alt="Amiga CPU הגדרות" width="72%"></p>
 
 The The The CPU דף מציג את המעבד שנבחר על ידי מודל המכונה ומספק דיוק תואם, FPUאפשרויות מהירות ומהירות. אפשרויות שאינן חלות על המודל שנבחר נותרו מוגבלות.
 
@@ -502,7 +502,7 @@ The The The CPU דף מציג את המעבד שנבחר על ידי מודל ה
 
 ### RAM
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-ram-en.png" alt="Amiga RAM הגדרות" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-ram-en.png" alt="Amiga RAM הגדרות" width="72%"></p>
 
 תגית: Chip RAMאיטי RAMמהר, RAMותמך בזיכרון הרחבה. הודעות תאימות מסבירות הגבלות על המכונה שנבחרה, והזיכרון הכולל מוגדר מוצג בתחתית.
 
@@ -510,17 +510,17 @@ The The The CPU דף מציג את המעבד שנבחר על ידי מודל ה
 
 ### ROM
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-rom-en.png" alt="Amiga ROM הגדרות" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-rom-en.png" alt="Amiga ROM הגדרות" width="72%"></p>
 
 בחר את המערכת Kickstart ROMאופציונלי מורחב ROMו ROM מפתח. מזהה -ROM הרשימה מציגה שמות, תיקונים והתאמה עם המודל שנבחר. בחר מזהה ROM לחץ **שימוש בשימוש** או לעיין בקובץ באופן ידני.
 
-ROM קבצים אינם מסופקים על ידי GW GUIהשתמש ROMs שאתה מותר מבחינה חוקית להשתמש.
+ROM קבצים אינם מסופקים על ידי Retro Media Labהשתמש ROMs שאתה מותר מבחינה חוקית להשתמש.
 
 הרשימה המזוהה עדיף לנחש משם קובץ: היא מדווחת ROM זהות ותיקון והערכה של תאימות עם המודל שנבחר. **המונחים ** זו הבחירה הרגילה; ** תואם חלקית ** מצביע על כך ROM אולי לחול אבל לא ממש מתאים למכונה. ** מרעננים ** מחדש את ההגדרה ROM מיקומים. ** שימוש בשימוש** להקצות את מזוהה שנבחר ROM לתצורה.
 
 ### וידאו
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-video-en.png" alt="Amiga הגדרות וידאו" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-video-en.png" alt="Amiga הגדרות וידאו" width="72%"></p>
 
 תקן וידאו, יחס היבט, החלטה, מצב קו, יבול הגבול, רפר, עומק צבע, מדלג מסגרת, gamma ו flicker לתקן. הגדרות צ'יפס נוספות זמינות בהמשך הדף כאשר נתמכות על ידי המודל שנבחר.
 
@@ -541,7 +541,7 @@ ROM קבצים אינם מסופקים על ידי GW GUIהשתמש ROMs שאת�
 
 ### אודיו Audio
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-audio-en.png" alt="Amiga הגדרות אודיו" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-audio-en.png" alt="Amiga הגדרות אודיו" width="72%"></p>
 
 אודיו אמין או בלתי ניתן להפרדה, לבחור את מכשיר הפלט ואת הסבלנות, ולאחר מכן להגדיר אינטרפולציה, Amiga סינון, סוג מסנן, הפרדה סטריאו, צליל floppy-drive, ונפח CD-audio.
 
@@ -549,7 +549,7 @@ ROM קבצים אינם מסופקים על ידי GW GUIהשתמש ROMs שאת�
 
 ### אחסון
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-storage-en.png" alt="Amiga הגדרות אחסון" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-storage-en.png" alt="Amiga הגדרות אחסון" width="72%"></p>
 
 דף האחסון מפרט מזהה המכשיר, סוגים, מודלים, מדיה מקושרת ופעולות זמינות. הוסף, להגדיר או להסיר מכשירים כאן. דיסקים Floppy ו תקליטורים ניתן להכניס או להחליף ישירות ממכונת ריצה.
 
@@ -557,7 +557,7 @@ The The The **מזהה המכשיר ** כך פועלת מערכת חיקוי ל�
 
 ### Keyboard Keyboard
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-keyboard-en.png" alt="Amiga הגדרות מקלדת" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-keyboard-en.png" alt="Amiga הגדרות מקלדת" width="72%"></p>
 
 חיפוש חיפוש Amiga מפתחות ומשימות מארחות, להקצות מפתחות חדשים, להסיר מיפוי, לשחזר ברירת מחדל או סכסוכים ברורים. עמודת הסטטוס מדווחת האם כל משימה תקפה.
 
@@ -565,7 +565,7 @@ The The The **מזהה המכשיר ** כך פועלת מערכת חיקוי ל�
 
 ### עכבר עכבר
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-mouse-en.png" alt="Amiga הגדרות עכבר" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-mouse-en.png" alt="Amiga הגדרות עכבר" width="72%"></p>
 
 הגדר מהירות עכבר פיזית, בחר אשר מקל אנלוגי שולט העכבר, להתאים את האזור מת אנלוגי ואת המהירות, ולהגדיר מיפוי פעולה עכברים. שחזור ברירת מחדל או מיפוי סכסוכים במידת הצורך.
 
@@ -573,7 +573,7 @@ The The The **מזהה המכשיר ** כך פועלת מערכת חיקוי ל�
 
 ### המפקחים
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-controllers-en.png" alt="Amiga הגדרות בקר" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-controllers-en.png" alt="Amiga הגדרות בקר" width="72%"></p>
 
 Detect מחובר בקרים, להקצות מכשירים וסוגי בקר Amiga נמלים, והגדרת מיפוי בקר והגדרות טורבו-אש. אפשרויות זמינות תלויות בחומרה מזוהה ובמכונה שנבחרה.
 
@@ -585,15 +585,15 @@ Detect מחובר בקרים, להקצות מכשירים וסוגי בקר Amig
 
 ### מידע על
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-controller-information-en.png" alt="מידע על" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-controller-information-en.png" alt="מידע על" width="62%"></p>
 
 מציג מידע על ידי הבקר שנבחר. התרחבות **פלט Raw** כאשר אתה צריך את התשובה המלאה.
 
-השתמשי בזה ככוח האבחון הראשון. תגובה מוצלחת מאשרת GW GUI באפשרותך להתחיל את הכלים המוגדרים של Host Tools executable ולתקשר עם המכשיר שנבחר. להקליט את המידע הקושחה והחומרה לפני ביצוע עדכון.
+השתמשי בזה ככוח האבחון הראשון. תגובה מוצלחת מאשרת Retro Media Lab באפשרותך להתחיל את הכלים המוגדרים של Host Tools executable ולתקשר עם המכשיר שנבחר. להקליט את המידע הקושחה והחומרה לפני ביצוע עדכון.
 
 ### USB רוחב פס
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-usb-bandwidth-en.png" alt="USB רוחב פס" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-usb-bandwidth-en.png" alt="USB רוחב פס" width="62%"></p>
 
 מדדים זמינים USB רוחב פס תקשורת השתמש בו כדי לאבחן העברות לא יציבות או לא מתאים USB קשר.
 
@@ -601,7 +601,7 @@ Detect מחובר בקרים, להקצות מכשירים וסוגי בקר Amig
 
 ### מהירות הנהיגה
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-drive-speed-en.png" alt="מהירות הנהיגה" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-drive-speed-en.png" alt="מהירות הנהיגה" width="62%"></p>
 
 מודד את מהירות הסיבוב. להגדיל את מספר המדידות כאשר אתה צריך תוצאה ייצוגית יותר.
 
@@ -609,7 +609,7 @@ Detect מחובר בקרים, להקצות מכשירים וסוגי בקר Amig
 
 ### מחפש ראש
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-seek-head-en.png" alt="מחפש ראש" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-seek-head-en.png" alt="מחפש ראש" width="62%"></p>
 
 מזיז את ראש הכונן אל גליל נבחר. **לאפשר צילינדרים קיצוניים ** אישורים בדרך כלל מוגבלים, ** שמור על מנוע פעיל** השאירו את המנוע במהלך המבצע. השתמש בעמדות קיצוניות רק כאשר הליך החומרה דורש מהם במפורש.
 
@@ -617,7 +617,7 @@ Detect מחובר בקרים, להקצות מכשירים וסוגי בקר Amig
 
 ### המונחים:
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-drive-alignment-en.png" alt="המונחים:" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-drive-alignment-en.png" alt="המונחים:" width="62%"></p>
 
 הפעלות חוזרות ונשנות קוראות לניתוח נהיגה-מחדש. הוא תומך בבחירת מסלולים, מהפכה ולקרוא ספירות, פורמט מרתיע, פלוקס גולמי, אינדקס, מהירות, PLL, צפיפות-pin, hard-sector, TG43אפשרויות לאחור-נתונים. עבודת Alignment דורשת התייחסות מתאימה אמצעי תקשורת וידע חומרה.
 
@@ -625,7 +625,7 @@ Detect מחובר בקרים, להקצות מכשירים וסוגי בקר Amig
 
 ### תגית: Hardware pins
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-hardware-pins-en.png" alt="תגית: Hardware pins" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-hardware-pins-en.png" alt="תגית: Hardware pins" width="62%"></p>
 
 לקרוא או לשנות את ערכת בקר נתמך. בחר את הסימון, מאפשר **שינוי pin ** רק כשכותבים ערך ובוחרים ** רמה גבוהה** כאשר נדרש על ידי פעולת החומרה המיועדת.
 
@@ -633,7 +633,7 @@ Detect מחובר בקרים, להקצות מכשירים וסוגי בקר Amig
 
 ### איפוס
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-reset-controller-en.png" alt="איפוס" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-reset-controller-en.png" alt="איפוס" width="62%"></p>
 
 איפוס Greaseweazle בקר. השתמש בכך כאשר הבקר מזוהה אך לא מגיב יותר כרגיל.
 
@@ -641,7 +641,7 @@ Detect מחובר בקרים, להקצות מכשירים וסוגי בקר Amig
 
 ### עיכובים
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-delays-en.png" alt="עיכובים" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-delays-en.png" alt="עיכובים" width="62%"></p>
 
 קורא או משנה את ערכי התזמון של בקר, כולל בחירה, צעד ראש, יישב, מנוע, אוטומטי des בחירה, לכתוב תזמון ועיכובי מסיכה אינדקס. אפשר רק את הערכים שאתם מתכוונים לשנות.
 
@@ -649,7 +649,7 @@ Detect מחובר בקרים, להקצות מכשירים וסוגי בקר Amig
 
 ### תוכנה
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-firmware-en.png" alt="עדכון" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-firmware-en.png" alt="עדכון" width="62%"></p>
 
 עדכון קושחה בקר **עדכון:חול** הוא מסומן במפורש כסיכון וחייב להישאר מוגבלים אלא אם כן הליך הקושחה הרשמי דורש זאת. אל תנתק את הבקר במהלך עדכון.
 
@@ -659,7 +659,7 @@ Detect מחובר בקרים, להקצות מכשירים וסוגי בקר Amig
 
 פתח את ההיסטוריה המבצעת כדי לבדוק יומני הצלה באמצעות פעולה.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/operation-history-en.png" alt="מבצע היסטוריה" width="68%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/operation-history-en.png" alt="מבצע היסטוריה" width="68%"></p>
 
 בחר יומן בצד שמאל כדי להציג את התוכן שלו. **יצוא היצוא** שמור עותק של אבחון או תמיכה. נתיבים וקווי פיקוד עשויים להכיל שמות תיקיות אישיות, כך שבדקו יומני ייצוא לפני שיתוףם.
 
@@ -673,7 +673,7 @@ Detect מחובר בקרים, להקצות מכשירים וסוגי בקר Amig
 
 ## מידע יישומים ושימוש נייד
 
-GW GUI שמור על נתוני המשתמש בנפרד מ בינאריות יישומים. בהתאם לחבילה והמצב שנבחר, הגדרות, יומניות, כלים להורדה, רכיבי חיקוי, לוכדים, מדינות ותצורת מכונה מאוחסנים גם ביישום `Data` במאי או במקומות המוגדרים של משתמשים.
+Retro Media Lab שמור על נתוני המשתמש בנפרד מ בינאריות יישומים. בהתאם לחבילה והמצב שנבחר, הגדרות, יומניות, כלים להורדה, רכיבי חיקוי, לוכדים, מדינות ותצורת מכונה מאוחסנים גם ביישום `Data` במאי או במקומות המוגדרים של משתמשים.
 
 לפני החלפת או העברת ההתקנה הניידת, לשמור על תיקיית היישום המלא יחד לגבות את התיקייה `Data` תיקיה. אל תעביר קבצים בודדים `lib`משום שהיישום פותר את ספריותיו ושלישיות מהמבנה הזה.
 
@@ -762,7 +762,7 @@ GW GUI שמור על נתוני המשתמש בנפרד מ בינאריות יי
 4. בדוק את מצב הבקר ותצורת הנהיגה.
 5. לרוץ **מידע על** אם הגילוי יצליח, אך פקודות נכשלות.
 
-אם זה עדיין לא מופיע, נסה עוד ישיר USB נמל וכבל, אחר כך ניתן. בדוק את Windows Device Manager עבור מכשיר סדרתי חדש מזוהה. בקר גלוי ל- Windows אך נעדר GW GUI בדרך כלל מצביע על נמל עסוק, תצורה מזוקקת או בעיית כלי מארח; בקר נעדר מ-Windows נקודות עד USBכוח, נהג או חומרה.
+אם זה עדיין לא מופיע, נסה עוד ישיר USB נמל וכבל, אחר כך ניתן. בדוק את Windows Device Manager עבור מכשיר סדרתי חדש מזוהה. בקר גלוי ל- Windows אך נעדר Retro Media Lab בדרך כלל מצביע על נמל עסוק, תצורה מזוקקת או בעיית כלי מארח; בקר נעדר מ-Windows נקודות עד USBכוח, נהג או חומרה.
 
 ### `gw.exe` אי אפשר למצוא
 
@@ -772,7 +772,7 @@ GW GUI שמור על נתוני המשתמש בנפרד מ בינאריות יי
 
 ### פעולה משתמשת במנוע הלא נכון
 
-פתוח פתוח **אפשרויות > מנועים** בדוק את המנוע שהוקצה למבצע המדויק הזה. GW GUI לא חוזרים בשקט אל המנוע השני.
+פתוח פתוח **אפשרויות > מנועים** בדוק את המנוע שהוקצה למבצע המדויק הזה. Retro Media Lab לא חוזרים בשקט אל המנוע השני.
 
 הגדרות מנוע נפרדות: שינוי מנוע ההמרה אינו משנה קריאה, כתיבה, או Disk Explorerפתח את הפעולה הכושלת לאחר שמירת האפשרות ואישר את הפיקוד שנוצר בקונסולה.
 
@@ -815,7 +815,7 @@ GW GUI שמור על נתוני המשתמש בנפרד מ בינאריות יי
 
 ## Glossary
 
-| סיום | משמעות GW GUI |
+| סיום | משמעות Retro Media Lab |
 |---|---|
 | המפקח | The The The Greaseweazle ממשק חומרה מחובר USB |
 | כונן Drive | הדחף הפיזי המחובר לבקר |

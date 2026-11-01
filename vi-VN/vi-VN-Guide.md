@@ -1,8 +1,8 @@
-[🌐 Languages / Langues](https://github.com/overthetop78/GW-GUI/wiki/Home)
+[🌐 Languages / Langues](https://github.com/overthetop78/Retro-Media-Lab/wiki/Home)
 
-# GW GUI Hướng dẫn người dùng
+# Retro Media Lab Hướng dẫn người dùng
 
-GW GUI là một ứng dụng của Windows cho việc đọc, viết, chuyển đổi, thanh tra, và mô phỏng hình mềm mềm. Nó có thể kiểm soát Greaseweazle Phần cứng, làm việc với các tập tin hình ảnh đĩa thông qua cơ chế nội bộ của nó, và chạy lưu mô phỏng cấu hình máy tính.
+Retro Media Lab là một ứng dụng của Windows cho việc đọc, viết, chuyển đổi, thanh tra, và mô phỏng hình mềm mềm. Nó có thể kiểm soát Greaseweazle Phần cứng, làm việc với các tập tin hình ảnh đĩa thông qua cơ chế nội bộ của nó, và chạy lưu mô phỏng cấu hình máy tính.
 
 Hướng dẫn này mô tả giao diện tiếng Anh hiển thị trong phiên bản hiện thời của ứng dụng. Nó được viết như là nguồn của sổ tay người dùng có thể in được: ảnh chụp màn hình minh họa điều khiển, trong khi văn bản xung quanh giải thích những gì cần lựa chọn, tại sao nên chọn, và làm thế nào để kiểm tra kết quả.
 
@@ -10,7 +10,7 @@ Hướng dẫn này mô tả giao diện tiếng Anh hiển thị trong phiên b
 
 ### Cách sử dụng hướng dẫn này
 
-Nếu đây là lần đầu tiên bạn sử dụng GW GUI, hoàn tất [Bắt đầu](#getting-started)Vậy thì theo tôi. [Đọc đĩa](#reading-a-disk)Nếu ứng dụng này đã được cấu hình, hãy đi thẳng đến chương trong thao tác này. Các chương tùy chọn được dùng để tham khảo khi một thủ tục yêu cầu bạn thay đổi ổ đĩa, động cơ, hồ sơ, hoặc thiết lập máy tính mô phỏng.
+Nếu đây là lần đầu tiên bạn sử dụng Retro Media Lab, hoàn tất [Bắt đầu](#getting-started)Vậy thì theo tôi. [Đọc đĩa](#reading-a-disk)Nếu ứng dụng này đã được cấu hình, hãy đi thẳng đến chương trong thao tác này. Các chương tùy chọn được dùng để tham khảo khi một thủ tục yêu cầu bạn thay đổi ổ đĩa, động cơ, hồ sơ, hoặc thiết lập máy tính mô phỏng.
 
 Name **táo** Tên tập tin, đường dẫn, lệnh và giá trị nghĩa đen được hiển thị như `code`Ghi chú giải thích cách ứng xử bình thường; cảnh báo xác định các thao tác có thể thay đổi đĩa, điều khiển hoặc cấu hình đã lưu.
 
@@ -40,7 +40,7 @@ Name **táo** Tên tập tin, đường dẫn, lệnh và giá trị nghĩa đen
 
 ## Hiểu được dòng chảy công việc
 
-GW GUI Phân biệt hoạt động vật lý-dik với thao tác ảnh:
+Retro Media Lab Phân biệt hoạt động vật lý-dik với thao tác ảnh:
 
 | Vào | Nhập | Xuất | Trang đã gợi ý |
 |---|---|---|---|
@@ -63,7 +63,7 @@ GW GUI Phân biệt hoạt động vật lý-dik với thao tác ảnh:
 - Một đường dẫn đã cấu hình tới `gw.exe` khi sử dụng Greaseweazle Host Tools Động cơ.
 - Nhận được hợp pháp ROM Tập tin khi một máy tính mô phỏng cần thiết.
 
-Ứng dụng sẽ kiểm tra giờ chạy yêu cầu khi khởi động. Nếu nó còn thiếu, hãy theo dấu nhắc cài đặt, rồi khởi chạy lại GW GUI.
+Ứng dụng sẽ kiểm tra giờ chạy yêu cầu khi khởi động. Nếu nó còn thiếu, hãy theo dấu nhắc cài đặt, rồi khởi chạy lại Retro Media Lab.
 
 ### Trước khi kết nối phần cứng
 
@@ -75,11 +75,11 @@ Hãy kiểm tra những điều sau đây trước khi chạy thao tác tự đ�
 4. Xác nhận kích cỡ và mật độ tương ứng với đĩa.
 5. Ghi- bảo vệ đĩa nguồn khi có thể.
 
-GW GUI Không thể ngăn ngừa những thiệt hại do sự tắc nghẽn không chính xác, sức mạnh không thích hợp, hoặc động cơ không an toàn. Kiểm tra phần cứng lạ trước.
+Retro Media Lab Không thể ngăn ngừa những thiệt hại do sự tắc nghẽn không chính xác, sức mạnh không thích hợp, hoặc động cơ không an toàn. Kiểm tra phần cứng lạ trước.
 
 ### Đầu tiên phóng
 
-1. Mở `gwgui.exe`.
+1. Mở `retromedialab.exe`.
 2. Mở **Tùy chọn**.
 3. Vào **Điều khiển và lái xe** quét và cấu hình ổ đĩa.
 4. Kiểm tra hoặc chọn đường dẫn tới `gw.exe`.
@@ -92,7 +92,7 @@ Một thiết lập làm việc nên hiển thị bộ điều khiển và ổ �
 
 ### Chọn một động cơ
 
-GW GUI có thể phơi bày nhiều hơn một thực hiện cho một số hoạt động. Hạt **Greaseweazle Host Tools** Comment `gw.exe`; nội bộ GW GUI Các điều khiển động cơ hỗ trợ thao tác bên trong ứng dụng. Chọn động cơ rõ ràng và độc lập để đọc, viết, chuyển đổi và Disk ExplorerNếu một thao tác không được máy đã chọn hỗ trợ, GW GUI báo cáo rằng điều kiện thay vì tự động thay đổi động cơ.
+Retro Media Lab có thể phơi bày nhiều hơn một thực hiện cho một số hoạt động. Hạt **Greaseweazle Host Tools** Comment `gw.exe`; nội bộ Retro Media Lab Các điều khiển động cơ hỗ trợ thao tác bên trong ứng dụng. Chọn động cơ rõ ràng và độc lập để đọc, viết, chuyển đổi và Disk ExplorerNếu một thao tác không được máy đã chọn hỗ trợ, Retro Media Lab báo cáo rằng điều kiện thay vì tự động thay đổi động cơ.
 
 ## Cửa sổ chính
 
@@ -129,7 +129,7 @@ Bên trái thanh trạng thái cho biết ổ đĩa hoạt động. Trung tâm h
 
 Mở cửa **Đọc** Thẻ để lấy đĩa mềm vật lý làm ảnh.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-read-en.png" alt="Thẻ đọc" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-read-en.png" alt="Thẻ đọc" width="78%"></p>
 
 ### Thủ tục cơ bản
 
@@ -186,7 +186,7 @@ Nếu đọc đi đọc lại khác, hãy giữ cho mỗi đoạn bắt sống t
 
 Mở cửa **Ghi** Thẻ để ghi ảnh đã có vào đĩa mềm vật lý.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-write-en.png" alt="Ghi" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-write-en.png" alt="Ghi" width="78%"></p>
 
 ### Thủ tục cơ bản
 
@@ -225,7 +225,7 @@ Nếu việc ghi bị lỗi tại dấu vết nhất định, hãy kiểm tra t�
 
 Hạt **Chuyển đổi** Thẻ sẽ chuyển đổi ảnh gốc thành một hay nhiều định dạng đích.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-conversion-en.png" alt="Thẻ đảo ngược" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-conversion-en.png" alt="Thẻ đảo ngược" width="78%"></p>
 
 ### Thủ tục cơ bản
 
@@ -263,7 +263,7 @@ Sự cải đạo có thể hoàn tất trong khi báo cáo sự mất thông ti
 
 Hạt **Hình ảnh hoá** Thẻ hiển thị cấu trúc và phân phối dữ liệu của ảnh.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-visualization-en.png" alt="Thẻ hình ảnh hoá" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-visualization-en.png" alt="Thẻ hình ảnh hoá" width="78%"></p>
 
 1. Ấn **Mở ảnh đĩa**.
 2. Giữ **Phát hiện tự động** đã bật, hoặc chọn máy và định dạng tự.
@@ -292,7 +292,7 @@ Bắt đầu với phóng đại liên kết có khả năng so sánh hai bên �
 
 Hạt **Disk Explorer** Duyệt thẻ hỗ trợ ảnh đĩa dạng phân cấp tập tin.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-disk-explorer-en.png" alt="Disk Explorer Thẻ" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-disk-explorer-en.png" alt="Disk Explorer Thẻ" width="78%"></p>
 
 1. Mở ảnh đã có hoặc đọc đĩa.
 2. Giữ **Phát hiện tự động** đã bật, trừ khi bạn cần phải ép buộc máy hay định dạng.
@@ -316,7 +316,7 @@ Disk Explorer không có nghĩa là mọi dấu vết sống đều được gi�
 
 Hạt **Công cụ** Nhóm thẻ Greaseweazle Hoạt động bảo trì.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-tools-en.png" alt="Thanh công cụ" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-tools-en.png" alt="Thanh công cụ" width="78%"></p>
 
 Chọn một lệnh từ danh sách bên trái, xem lại các tham số của nó, rồi nhấn vào **Thực hiện** Chỉ nên dùng lệnh hủy bỏ hay thay đổi phần cứng sau khi kiểm tra lại bộ điều khiển và ổ đĩa đã chọn.
 
@@ -330,7 +330,7 @@ Hộp thoại chuẩn đoán cá nhân được mô tả trong [Những chẩn �
 
 Hạt **Mô phỏng ** Danh sách thẻ đã lưu cấu hình. Chọn một và nhấn ** Mở**Mỗi máy chạy xuất hiện trên trang riêng của nó.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-emulation-welcome-en.png" alt="Comment" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-emulation-welcome-en.png" alt="Comment" width="78%"></p>
 
 Tạo và chỉnh sửa máy **Tùy chọn > Mô phỏng > Cấu hình ** và ** Tùy chọn > Mô phỏng > Amiga**.
 
@@ -338,7 +338,7 @@ Nếu không có cấu hình, hãy tạo một trong các tùy chọn trước. 
 
 ### Điều khiển máy chạy
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-emulation-running-en.png" alt="Đang chạy máy mô phỏng" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-emulation-running-en.png" alt="Đang chạy máy mô phỏng" width="78%"></p>
 
 Thanh công cụ chạy máy cung cấp năng lượng, tạm dừng, đặt lại, lưu trữ trạng thái, tải, thu và điều khiển hiển thị. Nó cũng cho thấy:
 
@@ -379,7 +379,7 @@ Mở **Tùy chọn** từ cửa sổ chính để cấu hình ứng dụng.
 
 ### Chung
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-general-en.png" alt="Tùy chọn chung" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-general-en.png" alt="Tùy chọn chung" width="72%"></p>
 
 Hạt **Chung** Thẻ chứa:
 
@@ -395,7 +395,7 @@ Xem thử tên tập tin cập nhật trước khi tạo tập tin. Dùng nó đ
 
 ### Bản ghi
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-logs-en.png" alt="Tùy chọn đăng nhập" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-logs-en.png" alt="Tùy chọn đăng nhập" width="72%"></p>
 
 Ghi lưu có thể được cấu hình độc lập cho mỗi thao tác. Đối với mỗi loại, hãy chọn có nên lưu bản ghi, đặt kích cỡ tập tin tối đa, và quyết định có nên giữ lại bản ghi trước hay không. Cỡ `0` có nghĩa là vô hạn. **Mở thư mục** mở thư mục bản ghi hiện thời.
 
@@ -403,7 +403,7 @@ Bật **Giữ bản ghi trước** Để bảo tồn và chẩn đoán, lịch s
 
 ### Điều khiển và lái xe
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-controllers-and-drives-en.png" alt="Điều khiển và lái xe" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-controllers-and-drives-en.png" alt="Điều khiển và lái xe" width="72%"></p>
 
 Dùng thẻ này:
 
@@ -433,15 +433,15 @@ Dùng bộ điều khiển thùng rác chỉ để gỡ bỏ cấu hình đã l�
 
 ### Máy
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-engines-en.png" alt="Chọn cơ chế" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-engines-en.png" alt="Chọn cơ chế" width="72%"></p>
 
-Chọn động cơ một cách độc lập để đọc, viết, chuyển đổi và Disk Explorer.. Máy đã chọn được dùng hoàn toàn: nếu nó không thể thực hiện thao tác đã yêu cầu, GW GUI báo cáo giới hạn thay vì lặng lẽ chuyển động cơ.
+Chọn động cơ một cách độc lập để đọc, viết, chuyển đổi và Disk Explorer.. Máy đã chọn được dùng hoàn toàn: nếu nó không thể thực hiện thao tác đã yêu cầu, Retro Media Lab báo cáo giới hạn thay vì lặng lẽ chuyển động cơ.
 
 Sự độc lập này là cố ý. Thí dụ, đọc sách về thể chất có thể dùng Greaseweazle Host Tools Trong khi chuyển đổi hình ảnh và khám phá sử dụng động cơ nội bộ. Ghi lại các lựa chọn của động cơ trong hồ sơ hoặc dự án lưu ý khi tính khả thi quan trọng.
 
 ### Hồ sơ
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-profiles-en.png" alt="Hồ sơ" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-profiles-en.png" alt="Hồ sơ" width="72%"></p>
 
 Phân tích lưu thiết lập có thể sử dụng lại cho thao tác đọc, ghi và chuyển đổi. Chọn phân loại thích hợp để quản lý hồ sơ của nó. Một hồ sơ đã chọn được hiển thị trong thanh trạng thái chính và trong màn hình thao tác.
 
@@ -453,7 +453,7 @@ Hạt **Mô phỏng** tùy chọn chứa thiết lập lưu trữ chung, gõ t�
 
 ### Đang đồng bộ thư mục
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-general-en.png" alt="Tùy chọn phân cách chung" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-general-en.png" alt="Tùy chọn phân cách chung" width="72%"></p>
 
 Đặt thư mục lưu tạm và thư mục mặc định cho việc bắt và lưu các trạng thái. **Mở thư mục** mở vị trí chung trong Tập tin Explorer.
 
@@ -461,7 +461,7 @@ Giữ lấy và lưu các trạng thái trong mỗi thư mục riêng. Chụp l�
 
 ### Từ nóng toàn cục
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-shortcuts-en.png" alt="Cách gõ tắt" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-shortcuts-en.png" alt="Cách gõ tắt" width="72%"></p>
 
 Tìm kiếm một hành động hoặc nhiệm vụ then chốt, chỉ định hoặc gỡ bỏ từ nóng, phục hồi mặc định và xung đột rõ ràng. Cột trạng thái xác định các bài tập hợp lệ và mâu thuẫn nhau.
 
@@ -469,7 +469,7 @@ Tìm kiếm một hành động hoặc nhiệm vụ then chốt, chỉ định h
 
 ### Cấu hình đã lưu
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-configurations-en.png" alt="Lưu cấu hình" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-configurations-en.png" alt="Lưu cấu hình" width="72%"></p>
 
 Trang này liệt kê các máy đã lưu. Chọn một cấu hình để sửa đổi nó trong **Amiga** Thẻ. Bạn có thể thay đổi danh sách hoặc xoá cấu hình đã chọn.
 
@@ -481,7 +481,7 @@ Giao diện hiện thời cung cấp chi tiết Amiga trang cấu hình. Cấu t
 
 ### Chung
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-general-en.png" alt="Amiga Thiết lập chung" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-general-en.png" alt="Amiga Thiết lập chung" width="72%"></p>
 
 Chọn Amiga Mô hình, lưu cấu hình, cài đặt hoặc thay thế phiên bản giả lập, và xác định thư mục mặc định cho đĩa cứng và các phương tiện khác. **Phiên bản tìm kiếm** Yêu cầu mã nguồn giả lập chính thức.
 
@@ -489,7 +489,7 @@ Bắt đầu với mô hình vì nó ép các trang sau. Thay đổi nó có th�
 
 ### CPU
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-cpu-en.png" alt="Amiga CPU thiết lập" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-cpu-en.png" alt="Amiga CPU thiết lập" width="72%"></p>
 
 Hạt CPU trang hiển thị bộ xử lý được chọn bởi mô hình máy và cung cấp độ chính xác tương thích, FPUvà sự lựa chọn tốc độ. Tùy chọn không áp dụng cho mô hình đã chọn vẫn bị tắt.
 
@@ -502,7 +502,7 @@ Hạt CPU trang hiển thị bộ xử lý được chọn bởi mô hình máy 
 
 ### RAM
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-ram-en.png" alt="Amiga RAM thiết lập" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-ram-en.png" alt="Amiga RAM thiết lập" width="72%"></p>
 
 Cấu hình Chip RAMChậm RAMNhanh RAMvà hỗ trợ bộ nhớ mở rộng. Thông điệp tương thích giải thích những hạn chế cho máy đã chọn, và tổng bộ nhớ đã cấu hình được hiển thị ở dưới cùng.
 
@@ -510,17 +510,17 @@ Cấu hình Chip RAMChậm RAMNhanh RAMvà hỗ trợ bộ nhớ mở rộng. Th
 
 ### ROM
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-rom-en.png" alt="Amiga ROM thiết lập" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-rom-en.png" alt="Amiga ROM thiết lập" width="72%"></p>
 
 Chọn khởi chạy cú pháp hệ thống ROM, mở rộng tùy chọn ROM, và ROM Chìa khóa. Phát hiện...ROM Danh sách hiển thị tên, sửa đổi và tương thích với mô hình đã chọn. Chọn một phát hiện ROM rồi nhấn **Dùng** hoặc duyệt qua tập tin bằng tay.
 
-ROM tập tin không được cung cấp bởi GW GUIDùng ROM hợp pháp để dùng.
+ROM tập tin không được cung cấp bởi Retro Media LabDùng ROM hợp pháp để dùng.
 
 Danh sách được phát hiện là thích hợp hơn để đoán từ tên tập tin: nó báo cáo ROM Danh tính, chỉnh sửa và đánh giá tương thích với mô hình đã chọn. **Tương thích ** là sự lựa chọn bình thường; ** Tương thích một phần ** Cho thấy rằng ROM Có thể khởi động nhưng không chính xác tương ứng với máy. ** Cập nhật ** Name ROM Vị trí. ** Dùng** chỉ định thiết bị phát hiện đã chọn ROM để cấu hình.
 
 ### Ảnh động
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-video-en.png" alt="Amiga Thiết lập ảnh động" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-video-en.png" alt="Amiga Thiết lập ảnh động" width="72%"></p>
 
 Cấu hình tỷ lệ hình thể, tỷ lệ hình thể, độ phân giải, chế độ đường kẻ, độ cắt biên, độ sâu màu, khung bỏ qua, gamma, và nhấp nháy sửa chữa. Thiết lập chip phụ thêm sẵn sàng dưới trang này khi được hỗ trợ bởi mô hình đã chọn.
 
@@ -541,7 +541,7 @@ Thay đổi thiết lập hiển thị cùng một lúc. Nếu cửa sổ mô ph
 
 ### Âm thanh
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-audio-en.png" alt="Amiga Thiết lập âm thanh" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-audio-en.png" alt="Amiga Thiết lập âm thanh" width="72%"></p>
 
 Bật hay tắt âm thanh, chọn thiết bị xuất và độ nhạy, rồi cấu hình độ phân giải, Amiga Bộ lọc, loại lọc, tách âm thanh, âm thanh lái mềm, và âm thanh quảng cáo CD.
 
@@ -549,7 +549,7 @@ Sự chậm trễ giảm thiểu nhưng có thể gây ra sự bỏ học trên 
 
 ### Lưu trữ
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-storage-en.png" alt="Amiga Thiết lập kho lưu" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-storage-en.png" alt="Amiga Thiết lập kho lưu" width="72%"></p>
 
 Trang kho liệt kê thiết bị nhận diện, kiểu, mô hình, phương tiện truyền thông liên quan và hành động sẵn có. Thêm, cấu hình, hoặc gỡ bỏ thiết bị ở đây. Đĩa mềm và CD có thể được chèn hoặc thay thế trực tiếp từ một máy đang chạy.
 
@@ -557,7 +557,7 @@ Hạt **Bộ nhận diện thiết bị ** Đó là cách hệ thống mô phỏ
 
 ### Bàn phím
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-keyboard-en.png" alt="Amiga Thiết lập bàn phím" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-keyboard-en.png" alt="Amiga Thiết lập bàn phím" width="72%"></p>
 
 Tìm kiếm Amiga phím và nhiệm vụ máy, chỉ định các phím mới, gỡ bỏ bản đồ, phục hồi mặc định, hoặc rõ ràng xung đột. Báo cáo cột trạng thái có đúng không.
 
@@ -565,7 +565,7 @@ Các tên cột bên trái được mô phỏng Amiga Khóa: **Hợp** hiển th
 
 ### Chuột
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-mouse-en.png" alt="Amiga Thiết lập con chuột" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-mouse-en.png" alt="Amiga Thiết lập con chuột" width="72%"></p>
 
 Đặt tốc độ chân dung của chuột, chọn cây tương tự điều khiển con chuột, điều chỉnh vùng chết và tốc độ tương tự, và cấu hình bản đồ hành động của chuột. Phục hồi mặc định hoặc rõ ràng xung đột bản đồ khi cần thiết.
 
@@ -573,7 +573,7 @@ Tăng khu vực chết lên nếu bộ điều khiển gây ra sự dịch chuy�
 
 ### Điều khiển
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-controllers-en.png" alt="Amiga Thiết lập điều khiển" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-controllers-en.png" alt="Amiga Thiết lập điều khiển" width="72%"></p>
 
 Phát hiện bộ điều khiển kết nối, thiết bị và kiểu điều khiển để Amiga Cổng, và cấu hình bản đồ điều khiển và thiết lập phóng đại. Tùy chọn sẵn sàng phụ thuộc vào phần cứng được phát hiện và máy được chọn.
 
@@ -585,15 +585,15 @@ Những hộp thoại này được mở từ **Công cụ ** Thẻ. Mỗi hộp
 
 ### Thông tin về Controller
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-controller-information-en.png" alt="Thông tin về Controller" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-controller-information-en.png" alt="Thông tin về Controller" width="62%"></p>
 
 Hiển thị thông tin được trình bày bởi bộ điều khiển đã chọn. Mở rộng **Kết xuất thô** Khi bạn cần đáp ứng toàn bộ lệnh.
 
-Dùng cái này làm lệnh chẩn đoán đầu tiên. Một phản ứng thành công xác nhận rằng GW GUI có thể khởi chạy thực hiện được Công cụ Máy đã cấu hình và liên lạc với thiết bị đã chọn. Ghi lại thông tin phần cứng và phần cứng trước khi cập nhật.
+Dùng cái này làm lệnh chẩn đoán đầu tiên. Một phản ứng thành công xác nhận rằng Retro Media Lab có thể khởi chạy thực hiện được Công cụ Máy đã cấu hình và liên lạc với thiết bị đã chọn. Ghi lại thông tin phần cứng và phần cứng trước khi cập nhật.
 
 ### USB băng thông
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-usb-bandwidth-en.png" alt="USB băng thông" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-usb-bandwidth-en.png" alt="USB băng thông" width="62%"></p>
 
 Đo lường sẵn sàng USB Băng thông liên lạc. Sử dụng nó để chẩn đoán không ổn định chuyển dịch hoặc không phù hợp USB kết nối.
 
@@ -601,7 +601,7 @@ Dùng cái này làm lệnh chẩn đoán đầu tiên. Một phản ứng thàn
 
 ### Tốc độ
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-drive-speed-en.png" alt="Tốc độ" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-drive-speed-en.png" alt="Tốc độ" width="62%"></p>
 
 Đo tốc độ quay. Hãy gia tăng số lượng đo khi bạn cần thêm một kết quả đại diện.
 
@@ -609,7 +609,7 @@ Một phép đo nhỏ là kiểm tra nhanh; một số phép đo cho thấy tố
 
 ### Tìm đầu
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-seek-head-en.png" alt="Tìm đầu" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-seek-head-en.png" alt="Tìm đầu" width="62%"></p>
 
 Chuyển đầu ổ đĩa tới một trụ đã chọn. **Cho phép hình trụ cực đoan ** Cho phép các vị trí thường bị hạn chế, và ** Giữ động cơ hoạt động** Để động cơ chạy trong lúc phẫu thuật. Chỉ sử dụng những vị trí cực đoan khi quy trình phần cứng rõ ràng yêu cầu chúng.
 
@@ -617,7 +617,7 @@ Tìm kiếm thông thường rất hữu ích để xác nhận chuyển động
 
 ### Name
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-drive-alignment-en.png" alt="Name" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-drive-alignment-en.png" alt="Name" width="62%"></p>
 
 Chạy liên tục đọc cho phân tích hành vi lái xe. Nó hỗ trợ theo dõi chọn lọc, cách mạng và đếm, định dạng giải mã, luồng nguyên, chỉ số, tốc độ, PLL, lực lưỡng, tập đoàn cứng, TG43và các lựa chọn ngược lại. Công việc sắp xếp đòi hỏi sự hiểu biết về phương tiện truyền thông và phần cứng thích hợp.
 
@@ -625,7 +625,7 @@ Bắt đầu với một đĩa tham khảo đã biết và một bộ ghi đè n
 
 ### ghim phần cứng
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-hardware-pins-en.png" alt="ghim phần cứng" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-hardware-pins-en.png" alt="ghim phần cứng" width="62%"></p>
 
 Đọc hay thay đổi nút điều khiển được hỗ trợ. Chọn chốt, bật **Thay đổi ** Chỉ khi ghi một giá trị và chọn ** Cấp cao** khi cần thiết bởi thao tác phần cứng đã định.
 
@@ -633,7 +633,7 @@ Với **Thay đổi** bị tắt, lệnh rút lui. Đây là cái mặc định 
 
 ### Đặt lại bộ điều khiển
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-reset-controller-en.png" alt="Đặt lại bộ điều khiển" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-reset-controller-en.png" alt="Đặt lại bộ điều khiển" width="62%"></p>
 
 Đặt lại Greaseweazle Điều khiển. Dùng cái này khi phát hiện bộ điều khiển, nhưng không còn đáp ứng bình thường.
 
@@ -641,7 +641,7 @@ Với **Thay đổi** bị tắt, lệnh rút lui. Đây là cái mặc định 
 
 ### Trễ
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-delays-en.png" alt="Comment" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-delays-en.png" alt="Comment" width="62%"></p>
 
 Đọc hoặc thay đổi điều khiển giờ giấc, bao gồm chọn lựa, bước đầu, ổn định, động cơ, tự động bỏ phiếu, ghi thời gian và mặt nạ bị trì hoãn. Chỉ hiệu lực giá trị mà bạn định sửa đổi.
 
@@ -649,7 +649,7 @@ Bỏ chọn các trường để lại giá trị điều khiển tương ứng 
 
 ### Phần cứng
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-firmware-en.png" alt="Cập nhật phần cứng" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-firmware-en.png" alt="Cập nhật phần cứng" width="62%"></p>
 
 Cập nhật phần mềm điều khiển. **Cập nhật nạp khởi động** được đánh dấu một cách rõ ràng là nguy hiểm và nên ở lại khiếm khuyết trừ khi thủ tục phần mềm chính thức đòi hỏi. Đừng ngắt kết nối bộ điều khiển trong khi cập nhật.
 
@@ -659,7 +659,7 @@ Trước khi cập nhật, hãy xác nhận bộ điều khiển kết nối v�
 
 Mở lịch sử thao tác để kiểm tra lưu bản ghi bằng thao tác.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/operation-history-en.png" alt="Hành động lịch sử" width="68%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/operation-history-en.png" alt="Hành động lịch sử" width="68%"></p>
 
 Chọn một bản ghi bên trái để hiển thị nội dung của nó. **Xuất** lưu một bản sao để chẩn đoán hoặc hỗ trợ. Đường dẫn và dòng lệnh có thể chứa tên thư mục cá nhân, vậy ôn lại bản ghi đã xuất trước khi chia sẻ.
 
@@ -673,7 +673,7 @@ Khi so sánh hai lần cố gắng, hãy kiểm tra xem các điều khiển, �
 
 ## Name
 
-GW GUI giữ dữ liệu người dùng riêng biệt với nhị phân ứng dụng. Tùy thuộc vào gói và chế độ đã chọn, thiết lập, bản ghi, công cụ tải về, thành phần giả lập, thu, trạng thái và cấu hình máy được cất giữ trong ứng dụng `Data` thư mục hoặc trong vị trí người dùng- dữ liệu đã cấu hình.
+Retro Media Lab giữ dữ liệu người dùng riêng biệt với nhị phân ứng dụng. Tùy thuộc vào gói và chế độ đã chọn, thiết lập, bản ghi, công cụ tải về, thành phần giả lập, thu, trạng thái và cấu hình máy được cất giữ trong ứng dụng `Data` thư mục hoặc trong vị trí người dùng- dữ liệu đã cấu hình.
 
 Trước khi thay thế hoặc di chuyển một cài đặt di động, giữ cho các thư mục toàn bộ ứng dụng kết hợp với nhau và sao lưu các `Data` Thư mục. Không di chuyển tập tin cá nhân từ `lib`Bởi vì ứng dụng này giải quyết các thư viện của riêng mình và bên thứ ba từ cấu trúc đó.
 
@@ -762,7 +762,7 @@ Trước khi một công cụ thay đổi phần cứng:
 4. Kiểm tra tình trạng điều khiển và lái cấu hình.
 5. Chạy **Thông tin về Controller** Nếu phát hiện thành công nhưng lệnh thất bại.
 
-Nếu nó vẫn không xuất hiện, hãy thử một trực tiếp khác USB Cổng và cáp, rồi quay lại. Kiểm tra quản lý thiết bị Windows tìm thiết bị nối tiếp mới phát hiện. Name GW GUI thường chỉ tới một cổng bận, cấu hình cũ, hoặc vấn đề Công cụ máy; một bộ điều khiển vắng mặt từ các điểm Windows USBhoặc phần cứng.
+Nếu nó vẫn không xuất hiện, hãy thử một trực tiếp khác USB Cổng và cáp, rồi quay lại. Kiểm tra quản lý thiết bị Windows tìm thiết bị nối tiếp mới phát hiện. Name Retro Media Lab thường chỉ tới một cổng bận, cấu hình cũ, hoặc vấn đề Công cụ máy; một bộ điều khiển vắng mặt từ các điểm Windows USBhoặc phần cứng.
 
 ### `gw.exe` không tìm thấy
 
@@ -772,7 +772,7 @@ Sau khi chọn nó, chạy **Thông tin về Controller** Nếu việc đó khô
 
 ### Name
 
-Mở **Tùy chọn > Máy** và kiểm tra động cơ được giao nhiệm vụ đó. GW GUI không lặng lẽ quay trở lại động cơ khác.
+Mở **Tùy chọn > Máy** và kiểm tra động cơ được giao nhiệm vụ đó. Retro Media Lab không lặng lẽ quay trở lại động cơ khác.
 
 Thiết lập máy riêng: Thay đổi động cơ chuyển đổi không thay đổi việc đọc, viết hay Disk ExplorerMở lại thao tác bị lỗi sau khi lưu tùy chọn và xác nhận lệnh tạo ra trong bảng điều khiển.
 
@@ -815,7 +815,7 @@ Lặp lại đoạn đọc cho tên tập tin mới, làm tăng các cuộc các
 
 ## Bản chú giải
 
-| Kì | Nghĩa là trong GW GUI |
+| Kì | Nghĩa là trong Retro Media Lab |
 |---|---|
 | Điều khiển | Hạt Greaseweazle Giao diện phần cứng kết nối qua USB |
 | Lái đi | Name |

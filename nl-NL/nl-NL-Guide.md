@@ -1,8 +1,8 @@
-[🌐 Languages / Langues](https://github.com/overthetop78/GW-GUI/wiki/Home)
+[🌐 Languages / Langues](https://github.com/overthetop78/Retro-Media-Lab/wiki/Home)
 
-# GW GUI Gebruikersgids
+# Retro Media Lab Gebruikersgids
 
-GW GUI is een Windows-applicatie voor het lezen, schrijven, converteren, inspecteren en emuleren van floppy-disk afbeeldingen. Het kan controleren Greaseweazle hardware, werken met disk-image bestanden via de interne motor, en draaien opgeslagen emulated-machine configuraties.
+Retro Media Lab is een Windows-applicatie voor het lezen, schrijven, converteren, inspecteren en emuleren van floppy-disk afbeeldingen. Het kan controleren Greaseweazle hardware, werken met disk-image bestanden via de interne motor, en draaien opgeslagen emulated-machine configuraties.
 
 Deze handleiding beschrijft de Engelse interface weergegeven in de huidige versie van de toepassing. Het is geschreven als de bron van de afdrukbare gebruikershandleiding: screenshots illustreren de controles, terwijl de omliggende tekst uitlegt wat te kiezen, waarom te kiezen, en hoe het resultaat te verifiëren.
 
@@ -10,7 +10,7 @@ Deze handleiding beschrijft de Engelse interface weergegeven in de huidige versi
 
 ### Hoe deze handleiding te gebruiken
 
-Als dit uw eerste gebruik is GW GUI, compleet [Aan de slag](#getting-started), volg dan [Een schijf lezen](#reading-a-disk). Als de toepassing al is geconfigureerd, ga dan direct naar het hoofdstuk voor de bewerking die u wilt uitvoeren. De opties hoofdstukken dienen als een referentie wanneer een procedure vraagt u een aandrijving, motor, profiel, of emuleerde-machine instelling te veranderen.
+Als dit uw eerste gebruik is Retro Media Lab, compleet [Aan de slag](#getting-started), volg dan [Een schijf lezen](#reading-a-disk). Als de toepassing al is geconfigureerd, ga dan direct naar het hoofdstuk voor de bewerking die u wilt uitvoeren. De opties hoofdstukken dienen als een referentie wanneer een procedure vraagt u een aandrijving, motor, profiel, of emuleerde-machine instelling te veranderen.
 
 Interface namen worden getoond in **vet**. Bestandsnamen, paden, commando's en letterlijke waarden worden weergegeven als `code`. Opmerkingen verklaren normaal gedrag; waarschuwingen identificeren handelingen die een schijf, controller of opgeslagen configuratie kunnen veranderen.
 
@@ -40,7 +40,7 @@ Interface namen worden getoond in **vet**. Bestandsnamen, paden, commando's en l
 
 ## De workflow begrijpen
 
-GW GUI scheidt fysieke-schijf bewerkingen van image-bestand bewerkingen:
+Retro Media Lab scheidt fysieke-schijf bewerkingen van image-bestand bewerkingen:
 
 | Doel | Invoer | Uitvoer | Aanbevolen pagina |
 |---|---|---|---|
@@ -63,7 +63,7 @@ Voor het behoud, maak eerst een ruwe vangst en houd het onveranderd als een mees
 - Een ingesteld pad naar `gw.exe` bij gebruik van de Greaseweazle Host Tools motor.
 - Juridisch verkregen ROM bestanden wanneer een emuleerde machine ze nodig heeft.
 
-De toepassing controleert de vereiste .NET runtime bij het opstarten. Als het ontbreekt, volg dan de installatieprompt en herstart GW GUI.
+De toepassing controleert de vereiste .NET runtime bij het opstarten. Als het ontbreekt, volg dan de installatieprompt en herstart Retro Media Lab.
 
 ### Voor het verbinden van hardware
 
@@ -75,11 +75,11 @@ Controleer het volgende voordat u een fysieke schijfoperatie uitvoert:
 4. Bevestig dat de schijfgrootte en dichtheid overeenkomen met de schijf.
 5. Schrijf-bescherm de bronschijf indien mogelijk.
 
-GW GUI kan schade veroorzaakt door verkeerde bekabeling, ongeschikt vermogen of een mechanisch onveilige aandrijving niet voorkomen. Test onbekende hardware eerst met een vervangbare schijf.
+Retro Media Lab kan schade veroorzaakt door verkeerde bekabeling, ongeschikt vermogen of een mechanisch onveilige aandrijving niet voorkomen. Test onbekende hardware eerst met een vervangbare schijf.
 
 ### Eerste lancering
 
-1. Open `gwgui.exe`.
+1. Open `retromedialab.exe`.
 2. Open **Opties**.
 3. In **Controllers en aandrijvingen**, scannen op de controller en configureren van de drive.
 4. Verifiëren of selecteren van pad `gw.exe`.
@@ -92,7 +92,7 @@ Een werkende setup moet de controller tonen en rijden in de statusbalk, bijvoorb
 
 ### Een motor kiezen
 
-GW GUI kan meer dan één implementatie voor sommige operaties blootleggen. De **Greaseweazle Host Tools** motor roept de geconfigureerde `gw.exe`; de interne GW GUI motor behandelt ondersteunde handelingen binnen de toepassing. Motor selectie is expliciet en onafhankelijk voor het lezen, schrijven, conversie, en Disk Explorer. Als een bewerking niet wordt ondersteund door de geselecteerde motor, GW GUI meldt die toestand in plaats van automatisch van motor te veranderen.
+Retro Media Lab kan meer dan één implementatie voor sommige operaties blootleggen. De **Greaseweazle Host Tools** motor roept de geconfigureerde `gw.exe`; de interne Retro Media Lab motor behandelt ondersteunde handelingen binnen de toepassing. Motor selectie is expliciet en onafhankelijk voor het lezen, schrijven, conversie, en Disk Explorer. Als een bewerking niet wordt ondersteund door de geselecteerde motor, Retro Media Lab meldt die toestand in plaats van automatisch van motor te veranderen.
 
 ## Hoofdvenster
 
@@ -129,7 +129,7 @@ De linkerkant van de statusbalk identificeert de actieve fysieke aandrijving. He
 
 Open de **Gelezen** tabblad om een fysieke diskette als afbeelding vast te leggen.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-read-en.png" alt="Tabblad lezen" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-read-en.png" alt="Tabblad lezen" width="78%"></p>
 
 ### Basisprocedure
 
@@ -186,7 +186,7 @@ Als herhaalde lezingen verschillen, behoud elke ruwe vangst in plaats van het ov
 
 Open de **Schrijven** tabblad om een bestaande afbeelding naar een fysieke diskette te schrijven.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-write-en.png" alt="Tabblad schrijven" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-write-en.png" alt="Tabblad schrijven" width="78%"></p>
 
 ### Basisprocedure
 
@@ -225,7 +225,7 @@ Als schrijven mislukt op consistente tracks, controleer schijfconditie, dichthei
 
 De **Omrekening** tab converteert een bronafbeelding naar één of meerdere bestemmingsformaten.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-conversion-en.png" alt="Tabblad conversie" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-conversion-en.png" alt="Tabblad conversie" width="78%"></p>
 
 ### Basisprocedure
 
@@ -263,7 +263,7 @@ Een conversie kan worden voltooid tijdens het rapporteren van informatieverlies 
 
 De **Visualisatie** tabblad toont de structuur en gegevensverdeling van een afbeelding.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-visualization-en.png" alt="tabblad Visualisatie" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-visualization-en.png" alt="tabblad Visualisatie" width="78%"></p>
 
 1. Klik **Een schijfafbeelding openen**.
 2. Bewaar **Automatische detectie** ingeschakeld, of selecteer de machine en formatteer handmatig.
@@ -292,7 +292,7 @@ Begin met gekoppelde zoom ingeschakeld om beide zijden op dezelfde schaal te ver
 
 De **Disk Explorer** tabblad bladert ondersteunde schijfafbeeldingen als een bestandshiërarchie.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-disk-explorer-en.png" alt="Disk Explorer tab" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-disk-explorer-en.png" alt="Disk Explorer tab" width="78%"></p>
 
 1. Open een bestaande afbeelding of lees een schijf.
 2. Bewaar **Automatische detectie** ingeschakeld tenzij u een machine of formaat moet forceren.
@@ -316,7 +316,7 @@ Bevestig eerst dat het beeldpad correct is. Controleer dan de gedetecteerde mach
 
 De **Hulpmiddelen** tabgroepen Greaseweazle onderhoudswerkzaamheden.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-tools-en.png" alt="Tabblad Hulpmiddelen" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-tools-en.png" alt="Tabblad Hulpmiddelen" width="78%"></p>
 
 Selecteer een commando uit de lijst links, bekijk de parameters en klik vervolgens op **Uitvoeren**. Destructieve of hardware wisselende commando's mogen alleen worden gebruikt na verificatie van de geselecteerde controller en drive.
 
@@ -330,7 +330,7 @@ De individuele kenmerkende dialogen worden beschreven in [Hardware diagnostiek e
 
 De **Emulatie ** tabbladlijsten opgeslagen configuraties. Selecteer één en klik ** Open**. Elke draaiende machine verschijnt in zijn eigen tabblad.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-emulation-welcome-en.png" alt="Emulatie welkom scherm" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-emulation-welcome-en.png" alt="Emulatie welkom scherm" width="78%"></p>
 
 Machines aanmaken en bewerken in **Opties > Emulatie > Instellingen ** en ** Opties > Emulatie > Amiga**.
 
@@ -338,7 +338,7 @@ Als er geen configuratie verschijnt, maak dan eerst een in Opties. Een opgeslage
 
 ### Controles op de werking van de machine
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-emulation-running-en.png" alt="Geïmuleerde machine draaien" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-emulation-running-en.png" alt="Geïmuleerde machine draaien" width="78%"></p>
 
 De werkbalk van de loopmachine biedt stroom, pauze, reset, save-state, load-state, capture en display controls. Het toont ook:
 
@@ -379,7 +379,7 @@ Open **Opties** vanuit het hoofdvenster om de toepassing te configureren.
 
 ### Algemeen
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-general-en.png" alt="Algemene opties" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-general-en.png" alt="Algemene opties" width="72%"></p>
 
 De **Algemeen** tabblad bevat:
 
@@ -395,7 +395,7 @@ De bestandsnaam voorbeeld updates voordat bestanden worden gemaakt. Gebruik het 
 
 ### Logs
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-logs-en.png" alt="Logopties" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-logs-en.png" alt="Logopties" width="72%"></p>
 
 Loggen kan voor elke bewerking onafhankelijk worden geconfigureerd. Kies voor elke categorie of logs worden opgeslagen, stel een maximale bestandsgrootte in en bepaal of vorige logs moeten worden bewaard. Een grootte van `0` betekent onbeperkt. **Map openen** opent de huidige logmap.
 
@@ -403,7 +403,7 @@ Inschakelen **Vorige logs bewaren** voor conservering en diagnose werk waar de g
 
 ### Controllers en aandrijvingen
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-controllers-and-drives-en.png" alt="Controllers en aandrijvingen" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-controllers-and-drives-en.png" alt="Controllers en aandrijvingen" width="72%"></p>
 
 Gebruik dit tabblad om:
 
@@ -433,15 +433,15 @@ Gebruik de prullenbak om alleen de opgeslagen configuratie te verwijderen; de ha
 
 ### Motoren
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-engines-en.png" alt="Motorselectie" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-engines-en.png" alt="Motorselectie" width="72%"></p>
 
-Kies de motor onafhankelijk voor het lezen, schrijven, conversie, en Disk Explorer. De geselecteerde motor wordt strikt gebruikt: als hij de gevraagde werking niet kan uitvoeren, GW GUI meldt de beperking in plaats van stil schakelen van motoren.
+Kies de motor onafhankelijk voor het lezen, schrijven, conversie, en Disk Explorer. De geselecteerde motor wordt strikt gebruikt: als hij de gevraagde werking niet kan uitvoeren, Retro Media Lab meldt de beperking in plaats van stil schakelen van motoren.
 
 Deze onafhankelijkheid is opzettelijk. Bijvoorbeeld, fysieke lezingen kunnen gebruiken Greaseweazle Host Tools terwijl beeldconversie en exploratie gebruik maken van de interne motor. Registreer motorkeuzes in een profiel of projectnota wanneer reproduceerbaarheid van belang is.
 
 ### Profielen
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-profiles-en.png" alt="Profielen" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-profiles-en.png" alt="Profielen" width="72%"></p>
 
 Profielen slaan herbruikbare instellingen op voor lezen, schrijven en omzetten. Selecteer de relevante categorie om de profielen te beheren. Een geselecteerd profiel wordt getoond in de statusbalk van het hoofdvenster en in operatieschermen.
 
@@ -453,7 +453,7 @@ De **Emulatie** opties bevatten algemene opslaginstellingen, globale sneltoetsen
 
 ### Algemene emulatiemappen
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-general-en.png" alt="Algemene emulatieopties" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-general-en.png" alt="Algemene emulatieopties" width="72%"></p>
 
 Stel de gedeelde emulatie-opslagmap en de standaardmappen in voor het vastleggen en opslaan van toestanden. **Map openen** opent de gedeelde locatie in File Explorer.
 
@@ -461,7 +461,7 @@ Houd vangt en opgeslagen staten in aparte mappen. Een capture is een gewone afbe
 
 ### Wereldwijde sneltoetsen
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-shortcuts-en.png" alt="Sneltoetsen voor emulatie" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-shortcuts-en.png" alt="Sneltoetsen voor emulatie" width="72%"></p>
 
 Zoeken naar een actie of sleuteltoewijzing, sneltoetsen toewijzen of verwijderen, standaardinstellingen herstellen en conflicten wissen. De status kolom identificeert geldige en tegenstrijdige opdrachten.
 
@@ -469,7 +469,7 @@ Om een snelkoppeling te wijzigen, vindt u de actie, klik **Toewijzen **, en druk
 
 ### Opgeslagen configuraties
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-configurations-en.png" alt="Opgeslagen emulatieconfiguraties" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-configurations-en.png" alt="Opgeslagen emulatieconfiguraties" width="72%"></p>
 
 Deze pagina toont opgeslagen machines. Selecteer een configuratie om het te bewerken in de **Amiga** tab. U kunt de lijst vernieuwen of de geselecteerde configuratie verwijderen.
 
@@ -481,7 +481,7 @@ De huidige interface biedt gedetailleerde Amiga configuratiepagina's. Dezelfde i
 
 ### Algemeen
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-general-en.png" alt="Amiga algemene instellingen" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-general-en.png" alt="Amiga algemene instellingen" width="72%"></p>
 
 Kies de Amiga model, sla de configuratie op, installeer of vervang de emulatorversie, en definieer standaardmappen voor harde schijven en andere media. **Zoekversies** vraagt de officiële emulator-versie bron.
 
@@ -489,7 +489,7 @@ Begin met het model omdat het later pagina's beperkt. Het wijzigen kan de beschi
 
 ### CPU
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-cpu-en.png" alt="Amiga CPU instellingen" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-cpu-en.png" alt="Amiga CPU instellingen" width="72%"></p>
 
 De CPU pagina toont de processor geselecteerd door het machinemodel en biedt compatibele precisie, FPU, en snelheid keuzes. Opties die niet van toepassing zijn op het geselecteerde model blijven uitgeschakeld.
 
@@ -502,7 +502,7 @@ Voor een basisconfiguratie, het model afgeleid houden CPU en originele snelheid.
 
 ### RAM
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-ram-en.png" alt="Amiga RAM instellingen" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-ram-en.png" alt="Amiga RAM instellingen" width="72%"></p>
 
 Spaander instellen RAM, Langzaam RAM, Snel RAM, en ondersteund uitbreiding geheugen. Compatibiliteitsberichten verklaren beperkingen voor de geselecteerde machine, en het totale geconfigureerde geheugen wordt onderaan weergegeven.
 
@@ -510,17 +510,17 @@ Spaander instellen RAM, Langzaam RAM, Snel RAM, en ondersteund uitbreiding geheu
 
 ### ROM
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-rom-en.png" alt="Amiga ROM instellingen" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-rom-en.png" alt="Amiga ROM instellingen" width="72%"></p>
 
 Selecteer het systeem Kickstart ROM, facultatief verlengd ROMen ROM sleutel. De gedetecteerde-ROM lijst toont namen, herzieningen en compatibiliteit met het geselecteerde model. Een gedetecteerde selecteren ROM en klik **Gebruik**, of bladeren naar een bestand handmatig.
 
-ROM bestanden worden niet geleverd door GW GUIGebruik ROM's die je wettelijk mag gebruiken.
+ROM bestanden worden niet geleverd door Retro Media LabGebruik ROM's die je wettelijk mag gebruiken.
 
 De gedetecteerde lijst heeft de voorkeur boven het raden van een bestandsnaam: het rapporteert de ROM identiteit en herziening en evalueert de compatibiliteit met het geselecteerde model. **Compatibel ** de normale keuze is; ** Gedeeltelijk compatibel ** wijst erop dat de ROM kan opstarten maar komt niet precies overeen met de machine. ** Verversen ** herscant de geconfigureerde ROM locaties. ** Gebruik** wijst de geselecteerde gedetecteerde ROM naar de configuratie.
 
 ### Video
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-video-en.png" alt="Amiga video-instellingen" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-video-en.png" alt="Amiga video-instellingen" width="72%"></p>
 
 Configureren van video standaard, aspect ratio, resolutie, lijn modus, rand verzamelen, renderer, kleurdiepte, frame overslaan, gamma, en flicker vaststelling. Extra chipset instellingen zijn beschikbaar verderop de pagina wanneer ondersteund door het geselecteerde model.
 
@@ -541,7 +541,7 @@ Verander één weergave instelling tegelijk. Als het emulatievenster leeg of ins
 
 ### Geluid
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-audio-en.png" alt="Amiga audio-instellingen" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-audio-en.png" alt="Amiga audio-instellingen" width="72%"></p>
 
 Inschakelen of uitschakelen van audio, kies het uitvoerapparaat en latency, dan configureren interpolatie, Amiga filteren, filter type, stereo scheiding, floppy-drive geluid, en CD-audio volume.
 
@@ -549,7 +549,7 @@ Lagere latentie vermindert vertraging maar kan drop-outs veroorzaken op een druk
 
 ### Opslag
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-storage-en.png" alt="Amiga opslaginstellingen" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-storage-en.png" alt="Amiga opslaginstellingen" width="72%"></p>
 
 De opslagpagina bevat apparaatidentificaties, typen, modellen, bijbehorende media en beschikbare acties. Toevoegen, configureren of verwijderen van apparaten hier. Floppy disks en CD's kunnen direct van een draaiende machine worden geplaatst of vervangen.
 
@@ -557,7 +557,7 @@ De **apparaatidentificatie ** is hoe het emuleerde systeem het apparaat benadert
 
 ### Toetsenbord
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-keyboard-en.png" alt="Amiga toetsenbordinstellingen" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-keyboard-en.png" alt="Amiga toetsenbordinstellingen" width="72%"></p>
 
 Zoeken Amiga sleutels en host opdrachten, toewijzen van nieuwe sleutels, verwijderen mappen, herstellen van defaults, of duidelijk conflicten. De statuskolom rapporteert of elke toewijzing geldig is.
 
@@ -565,7 +565,7 @@ De linker kolom noemt de emuleerde Amiga sleutel; **Associatie** toont de host s
 
 ### Muis
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-mouse-en.png" alt="Amiga muisinstellingen" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-mouse-en.png" alt="Amiga muisinstellingen" width="72%"></p>
 
 Stel fysieke muissnelheid in, kies welke analoge stick de muis bestuurt, pas de analoge dode zone en snelheid aan en configureer muis-actie mappings. Defaults herstellen of conflicten in kaart brengen indien nodig.
 
@@ -573,7 +573,7 @@ Verhoog de dode zone als een controller drift veroorzaakt. Stel de linkse en rec
 
 ### Controllers
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-controllers-en.png" alt="Amiga controllerinstellingen" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-controllers-en.png" alt="Amiga controllerinstellingen" width="72%"></p>
 
 Detecteer aangesloten controllers, wijs apparaten en controller types aan Amiga poorten, en configureren controller mappings en turbo-brand instellingen. De beschikbare keuzes zijn afhankelijk van gedetecteerde hardware en de geselecteerde machine.
 
@@ -585,15 +585,15 @@ Deze dialoogvensters worden geopend vanuit de **Hulpmiddelen ** tab. Elk dialoog
 
 ### Controllerinformatie
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-controller-information-en.png" alt="Controllerinformatie" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-controller-information-en.png" alt="Controllerinformatie" width="62%"></p>
 
 Toont de door de geselecteerde controller gerapporteerde informatie. Uitvouwen **Ruwe output** wanneer u het volledige commando antwoord nodig heeft.
 
-Gebruik dit als het eerste diagnostische commando. Een succesvol antwoord bevestigt dat GW GUI kan het geconfigureerde Host Tools uitvoerbaar starten en communiceren met het geselecteerde apparaat. Neem de firmware en hardware informatie op voordat u een update uitvoert.
+Gebruik dit als het eerste diagnostische commando. Een succesvol antwoord bevestigt dat Retro Media Lab kan het geconfigureerde Host Tools uitvoerbaar starten en communiceren met het geselecteerde apparaat. Neem de firmware en hardware informatie op voordat u een update uitvoert.
 
 ### USB bandbreedte
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-usb-bandwidth-en.png" alt="USB bandbreedte" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-usb-bandwidth-en.png" alt="USB bandbreedte" width="62%"></p>
 
 De beschikbare maatregelen USB communicatiebandbreedte. Gebruik het om instabiele overdrachten of een ongeschikte diagnose USB verbinding.
 
@@ -601,7 +601,7 @@ Sluit andere software met behulp van de controller voor het testen. Herhaal de m
 
 ### Rijsnelheid
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-drive-speed-en.png" alt="Rijsnelheid" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-drive-speed-en.png" alt="Rijsnelheid" width="62%"></p>
 
 Meet de draaisnelheid. Verhoog het aantal metingen wanneer u een representatiever resultaat nodig heeft.
 
@@ -609,7 +609,7 @@ Een enkele meting is een snelle controle; uit verschillende metingen blijkt of d
 
 ### Zoekkop
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-seek-head-en.png" alt="Zoekkop" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-seek-head-en.png" alt="Zoekkop" width="62%"></p>
 
 Verplaatst de aandrijfkop naar een geselecteerde cilinder. **Extreme cilinders toestaan ** normaal beperkte posities toestaat, en ** Motor actief houden** laat de motor draaien tijdens de operatie. Gebruik extreme posities alleen wanneer de hardware procedure ze expliciet vereist.
 
@@ -617,7 +617,7 @@ Normaal zoeken is nuttig voor het bevestigen van hoofdbeweging of positionering 
 
 ### Uitlijningsdiagnose van de aandrijving
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-drive-alignment-en.png" alt="Uitlijningsdiagnose van de aandrijving" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-drive-alignment-en.png" alt="Uitlijningsdiagnose van de aandrijving" width="62%"></p>
 
 Runs herhaalde leest voor drive-alignment analyse. Het ondersteunt track selectie, revolutie en lezen telt, decoderen formaat, ruwe flux, index, snelheid, PLL, dichtheid-pin, harde sector, TG43, en reverse-data opties. Voor aanpassingswerk is passende referentiemedia en hardwarekennis vereist.
 
@@ -625,7 +625,7 @@ Begin met een bekende referentieschijf en de kleinste set overrides. **Andere nu
 
 ### Hardwarepennen
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-hardware-pins-en.png" alt="Hardwarepennen" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-hardware-pins-en.png" alt="Hardwarepennen" width="62%"></p>
 
 Leest of wijzigt een ondersteunde controller pin. Selecteer de pin, inschakelen **Pin wijzigen ** alleen bij het schrijven van een waarde, en selecteer ** Hoog niveau** indien vereist door de beoogde hardwarebewerking.
 
@@ -633,7 +633,7 @@ Met **Pin wijzigen** uitgeschakeld, het commando vraagt de pin. Dit is de veilig
 
 ### Reset controller
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-reset-controller-en.png" alt="Reset controller" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-reset-controller-en.png" alt="Reset controller" width="62%"></p>
 
 Stelt de Greaseweazle controller. Gebruik dit wanneer de controller wordt gedetecteerd maar niet meer normaal reageert.
 
@@ -641,7 +641,7 @@ Wacht tot elke actieve schijfbewerking voltooid is voordat het opnieuw ingesteld
 
 ### Vertraging
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-delays-en.png" alt="Vertraging regelgever" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-delays-en.png" alt="Vertraging regelgever" width="62%"></p>
 
 Leest of verandert controller timing waarden, met inbegrip van selectie, kop stap, afwikkeling, motor, automatische deselectatie, schrijf timing, en index masker vertragingen. Activeer alleen de waarden die u wilt wijzigen.
 
@@ -649,7 +649,7 @@ Onaangevinkte velden laten de corresponderende controllerwaarde ongewijzigd. Nee
 
 ### Firmware
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-firmware-en.png" alt="Firmware-update" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-firmware-en.png" alt="Firmware-update" width="62%"></p>
 
 Updates controller firmware. **Opstartlader bijwerken** is uitdrukkelijk als riskant aangemerkt en moet uitgeschakeld blijven, tenzij de officiële firmwareprocedure dit vereist. De controller tijdens een update niet loskoppelen.
 
@@ -659,7 +659,7 @@ Voor het bijwerken, bevestig de verbonden controller met **Controllerinformatie*
 
 Open de operatiegeschiedenis om opgeslagen logs te inspecteren door operatie.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/operation-history-en.png" alt="Operatiegeschiedenis" width="68%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/operation-history-en.png" alt="Operatiegeschiedenis" width="68%"></p>
 
 Selecteer een log aan de linkerkant om de inhoud weer te geven. **Uitvoer** bewaart een kopie voor diagnostiek of ondersteuning. Paden en commandoregels kunnen persoonlijke mapnamen bevatten, dus controleer geëxporteerde logs voordat ze worden gedeeld.
 
@@ -673,7 +673,7 @@ Bij het vergelijken van twee pogingen, controleer of de controller, aandrijving,
 
 ## Toepassingsgegevens en draagbaar gebruik
 
-GW GUI houdt gebruikersgegevens gescheiden van programma binaire bestanden. Afhankelijk van het geselecteerde pakket en modus, worden instellingen, logs, gedownloade tools, emulatorcomponenten, captures, statuss en machineconfiguraties opgeslagen in de toepassing `Data` directory of in de geconfigureerde locatie van gebruikersgegevens.
+Retro Media Lab houdt gebruikersgegevens gescheiden van programma binaire bestanden. Afhankelijk van het geselecteerde pakket en modus, worden instellingen, logs, gedownloade tools, emulatorcomponenten, captures, statuss en machineconfiguraties opgeslagen in de toepassing `Data` directory of in de geconfigureerde locatie van gebruikersgegevens.
 
 Voor het vervangen of verplaatsen van een draagbare installatie, houd de volledige toepassingsmap samen en een back-up van de `Data` map. Individuele bestanden niet verplaatsen van `lib`, omdat de toepassing lost zijn eigen en derden bibliotheken uit die structuur.
 
@@ -762,7 +762,7 @@ Voor een hardware-veranderende tool:
 4. Controleer de controllerstatus en de schijfconfiguratie.
 5. Uitvoeren **Controllerinformatie** als detectie slaagt maar commando's falen.
 
-Als het nog steeds niet verschijnt, probeer een andere direct USB Poort en kabel, dan opnieuw scannen. Controleer Windows Device Manager voor een nieuw gedetecteerd seriële apparaat. Een controller zichtbaar voor Windows, maar afwezig van GW GUI meestal wijst naar een drukke poort, oude configuratie, of Host Tools probleem; een controller afwezig uit Windows wijst naar USB, power, driver, of hardware.
+Als het nog steeds niet verschijnt, probeer een andere direct USB Poort en kabel, dan opnieuw scannen. Controleer Windows Device Manager voor een nieuw gedetecteerd seriële apparaat. Een controller zichtbaar voor Windows, maar afwezig van Retro Media Lab meestal wijst naar een drukke poort, oude configuratie, of Host Tools probleem; een controller afwezig uit Windows wijst naar USB, power, driver, of hardware.
 
 ### `gw.exe` kan niet gevonden worden
 
@@ -772,7 +772,7 @@ Na het selecteren, uitvoeren **Controllerinformatie**. Als dat niet lukt voordat
 
 ### Een bewerking gebruikt de verkeerde motor
 
-Open **Opties > Motoren** en controleer de aan die exacte werking toegewezen motor. GW GUI valt niet stil terug op de andere motor.
+Open **Opties > Motoren** en controleer de aan die exacte werking toegewezen motor. Retro Media Lab valt niet stil terug op de andere motor.
 
 Motorinstellingen zijn gescheiden: het veranderen van de conversiemotor verandert niet lezen, schrijven, of Disk Explorer. Open de mislukte bewerking na het opslaan van de optie en bevestig het gegenereerde commando in de console.
 
@@ -815,7 +815,7 @@ Herhaal de read naar een nieuwe bestandsnaam, verhoog revoluties waar nodig, en 
 
 ## Woordenlijst
 
-| Termijn | Betekenis GW GUI |
+| Termijn | Betekenis Retro Media Lab |
 |---|---|
 | Controller | De Greaseweazle hardware interface aangesloten over USB |
 | Rijden | De fysieke diskette aan de controller bevestigd |

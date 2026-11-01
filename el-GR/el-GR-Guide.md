@@ -1,8 +1,8 @@
-[🌐 Languages / Langues](https://github.com/overthetop78/GW-GUI/wiki/Home)
+[🌐 Languages / Langues](https://github.com/overthetop78/Retro-Media-Lab/wiki/Home)
 
-# GW GUI Οδηγός χρήστη
+# Retro Media Lab Οδηγός χρήστη
 
-GW GUI είναι μια εφαρμογή Windows για την ανάγνωση, γραφή, μετατροπή, επιθεώρηση, και την προσομοίωση των εικόνων δισκέτα-δίσκο. Μπορεί να ελέγξει. Greaseweazle υλικό, εργασία με αρχεία εικόνας δίσκων μέσω της εσωτερικής μηχανής του, και εκτελέστε αποθηκευμένες διαμορφώσεις μηχανής.
+Retro Media Lab είναι μια εφαρμογή Windows για την ανάγνωση, γραφή, μετατροπή, επιθεώρηση, και την προσομοίωση των εικόνων δισκέτα-δίσκο. Μπορεί να ελέγξει. Greaseweazle υλικό, εργασία με αρχεία εικόνας δίσκων μέσω της εσωτερικής μηχανής του, και εκτελέστε αποθηκευμένες διαμορφώσεις μηχανής.
 
 Αυτός ο οδηγός περιγράφει την αγγλική διεπαφή που εμφανίζεται στην τρέχουσα έκδοση της εφαρμογής. Γράφεται ως η πηγή του εκτυπώσιμου εγχειριδίου χρήστη: screenshots απεικονίζουν τα χειριστήρια, ενώ το περιβάλλον κείμενο εξηγεί τι να επιλέξετε, γιατί να το επιλέξετε, και πώς να επαληθεύσετε το αποτέλεσμα.
 
@@ -10,7 +10,7 @@ GW GUI είναι μια εφαρμογή Windows για την ανάγνωση
 
 ### Πώς να χρησιμοποιήσετε αυτόν τον οδηγό
 
-Εάν αυτή είναι η πρώτη φορά που χρησιμοποιείτε GW GUI, πλήρης [Ξεκινώντας](#getting-started), στη συνέχεια ακολουθήστε [Διαβάζοντας ένα δίσκο](#reading-a-disk). Αν η εφαρμογή έχει ήδη ρυθμιστεί, πηγαίνετε απευθείας στο κεφάλαιο για τη λειτουργία που θέλετε να εκτελέσετε. Τα κεφάλαια επιλογών χρησιμεύουν ως αναφορά όταν μια διαδικασία σας ζητά να αλλάξετε μια κίνηση, μηχανή, προφίλ, ή εικονιζόμενη ρύθμιση μηχανών.
+Εάν αυτή είναι η πρώτη φορά που χρησιμοποιείτε Retro Media Lab, πλήρης [Ξεκινώντας](#getting-started), στη συνέχεια ακολουθήστε [Διαβάζοντας ένα δίσκο](#reading-a-disk). Αν η εφαρμογή έχει ήδη ρυθμιστεί, πηγαίνετε απευθείας στο κεφάλαιο για τη λειτουργία που θέλετε να εκτελέσετε. Τα κεφάλαια επιλογών χρησιμεύουν ως αναφορά όταν μια διαδικασία σας ζητά να αλλάξετε μια κίνηση, μηχανή, προφίλ, ή εικονιζόμενη ρύθμιση μηχανών.
 
 Τα ονόματα διεπαφής εμφανίζονται σε **έντονη**. Τα ονόματα αρχείων, οι διαδρομές, οι εντολές και οι κυριολεκτικές τιμές εμφανίζονται ως `code`. Σημειώσεις εξηγούν τη φυσιολογική συμπεριφορά? προειδοποιήσεις προσδιορίζουν τις λειτουργίες που μπορεί να μεταβάλλουν ένα δίσκο, ελεγκτή, ή αποθηκευμένες ρυθμίσεις.
 
@@ -40,7 +40,7 @@ GW GUI είναι μια εφαρμογή Windows για την ανάγνωση
 
 ## Κατανόηση της ροής εργασίας
 
-GW GUI διαχωρίζει τις λειτουργίες φυσικού δίσκου από τις εργασίες αρχείου εικόνας:
+Retro Media Lab διαχωρίζει τις λειτουργίες φυσικού δίσκου από τις εργασίες αρχείου εικόνας:
 
 | Στόχος | Εισαγωγή | Έξοδος | Προτεινόμενη σελίδα |
 |---|---|---|---|
@@ -63,7 +63,7 @@ GW GUI διαχωρίζει τις λειτουργίες φυσικού δίσ�
 - Μια καθορισμένη διαδρομή προς `gw.exe` όταν χρησιμοποιείτε το Greaseweazle Host Tools Μηχανή.
 - Από νομική άποψη ROM αρχεία όταν τα απαιτεί μια μηχανή προσομοίωσης.
 
-Η εφαρμογή ελέγχει την απαιτούμενη ώρα λειτουργίας του .NET κατά την εκκίνηση. Εάν λείπει, ακολουθήστε την προτροπή εγκατάστασης, στη συνέχεια επανεκκινήστε GW GUI.
+Η εφαρμογή ελέγχει την απαιτούμενη ώρα λειτουργίας του .NET κατά την εκκίνηση. Εάν λείπει, ακολουθήστε την προτροπή εγκατάστασης, στη συνέχεια επανεκκινήστε Retro Media Lab.
 
 ### Πριν από τη σύνδεση υλικού
 
@@ -75,11 +75,11 @@ GW GUI διαχωρίζει τις λειτουργίες φυσικού δίσ�
 4. Επιβεβαιώστε ότι το μέγεθος και η πυκνότητα της κίνησης ταιριάζουν με το δίσκο.
 5. Εγγραφή-προστατέψτε το δίσκο πηγή όταν είναι δυνατόν.
 
-GW GUI δεν μπορούν να αποτρέψουν ζημιές που προκαλούνται από λανθασμένη καλωδίωση, ακατάλληλη ισχύ ή μηχανικά μη ασφαλή οδήγηση. Δοκιμάστε το άγνωστο υλικό με ένα αναλώσιμο δίσκο πρώτα.
+Retro Media Lab δεν μπορούν να αποτρέψουν ζημιές που προκαλούνται από λανθασμένη καλωδίωση, ακατάλληλη ισχύ ή μηχανικά μη ασφαλή οδήγηση. Δοκιμάστε το άγνωστο υλικό με ένα αναλώσιμο δίσκο πρώτα.
 
 ### Πρώτη εκτόξευση
 
-1. Άνοιγμα `gwgui.exe`.
+1. Άνοιγμα `retromedialab.exe`.
 2. Άνοιγμα **Επιλογές**.
 3. Μέσα **Χειριστές και οδηγοί**, σαρώστε για το χειριστήριο και ρυθμίστε την κίνηση.
 4. Επαλήθευση ή επιλογή της διαδρομής `gw.exe`.
@@ -92,7 +92,7 @@ GW GUI δεν μπορούν να αποτρέψουν ζημιές που πρ�
 
 ### Επιλογή μηχανής
 
-GW GUI μπορούν να εκθέσουν περισσότερες από μία υλοποιήσεις για ορισμένες επιχειρήσεις. Η **Greaseweazle Host Tools** μηχανή επικαλείται το ρυθμισμένο `gw.exe`· το εσωτερικό GW GUI χειρολαβές κινητήρα που υποστηρίζονται λειτουργίες στο εσωτερικό της εφαρμογής. Η επιλογή του κινητήρα είναι σαφής και ανεξάρτητη για ανάγνωση, γραφή, μετατροπή, και Disk Explorer. Εάν μια λειτουργία δεν υποστηρίζεται από τον επιλεγμένο κινητήρα, GW GUI αναφέρει ότι η κατάσταση αντί να αλλάζει αυτόματα τους κινητήρες.
+Retro Media Lab μπορούν να εκθέσουν περισσότερες από μία υλοποιήσεις για ορισμένες επιχειρήσεις. Η **Greaseweazle Host Tools** μηχανή επικαλείται το ρυθμισμένο `gw.exe`· το εσωτερικό Retro Media Lab χειρολαβές κινητήρα που υποστηρίζονται λειτουργίες στο εσωτερικό της εφαρμογής. Η επιλογή του κινητήρα είναι σαφής και ανεξάρτητη για ανάγνωση, γραφή, μετατροπή, και Disk Explorer. Εάν μια λειτουργία δεν υποστηρίζεται από τον επιλεγμένο κινητήρα, Retro Media Lab αναφέρει ότι η κατάσταση αντί να αλλάζει αυτόματα τους κινητήρες.
 
 ## Κύριο παράθυρο
 
@@ -129,7 +129,7 @@ GW GUI μπορούν να εκθέσουν περισσότερες από μί
 
 Ανοίξτε το **Ανάγνωση** καρτέλα για να συλλάβει μια φυσική δισκέτα ως εικόνα.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-read-en.png" alt="Ανάγνωση καρτέλας" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-read-en.png" alt="Ανάγνωση καρτέλας" width="78%"></p>
 
 ### Βασική διαδικασία
 
@@ -186,7 +186,7 @@ GW GUI μπορούν να εκθέσουν περισσότερες από μί
 
 Ανοίξτε το **Εγγραφή** καρτέλα για να γράψετε μια υπάρχουσα εικόνα σε μια φυσική δισκέτα.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-write-en.png" alt="Εγγραφή καρτέλας" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-write-en.png" alt="Εγγραφή καρτέλας" width="78%"></p>
 
 ### Βασική διαδικασία
 
@@ -225,7 +225,7 @@ GW GUI μπορούν να εκθέσουν περισσότερες από μί
 
 Η **Μετατροπή** καρτέλα μετατρέπει μια εικόνα πηγής σε μία ή περισσότερες μορφές προορισμού.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-conversion-en.png" alt="καρτέλα μετατροπής" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-conversion-en.png" alt="καρτέλα μετατροπής" width="78%"></p>
 
 ### Βασική διαδικασία
 
@@ -263,7 +263,7 @@ GW GUI μπορούν να εκθέσουν περισσότερες από μί
 
 Η **Οπτικοποίηση** Η καρτέλα εμφανίζει τη δομή και την κατανομή δεδομένων μιας εικόνας.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-visualization-en.png" alt="καρτέλα οπτικοποίησης" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-visualization-en.png" alt="καρτέλα οπτικοποίησης" width="78%"></p>
 
 1. Κλικ **Άνοιγμα εικόνας δίσκου**.
 2. Διατήρηση **Αυτόματη ανίχνευση** ενεργοποιημένο, ή επιλέξτε το μηχάνημα και τη μορφή χειροκίνητα.
@@ -292,7 +292,7 @@ GW GUI μπορούν να εκθέσουν περισσότερες από μί
 
 Η **Disk Explorer** καρτέλα περιηγείται υποστηριζόμενες εικόνες δίσκων ως ιεραρχία αρχείων.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-disk-explorer-en.png" alt="Disk Explorer καρτέλα" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-disk-explorer-en.png" alt="Disk Explorer καρτέλα" width="78%"></p>
 
 1. Ανοίξτε μια υπάρχουσα εικόνα ή διαβάστε ένα δίσκο.
 2. Διατήρηση **Αυτόματη ανίχνευση** ενεργοποιημένο εκτός αν χρειαστεί να αναγκάσεις μια μηχανή ή μια μορφή.
@@ -316,7 +316,7 @@ Disk Explorer δεν υπονοεί ότι κάθε ακατέργαστο κο�
 
 Η **Εργαλεία** ομάδες καρτελών Greaseweazle εργασίες συντήρησης.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-tools-en.png" alt="Καρτέλα εργαλείων" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-tools-en.png" alt="Καρτέλα εργαλείων" width="78%"></p>
 
 Επιλέξτε μια εντολή από τη λίστα στα αριστερά, ελέγξτε τις παραμέτρους της και στη συνέχεια κάντε κλικ **Εκτέλεση**. Καταστροφικές ή εντολές αλλαγής υλικού θα πρέπει να χρησιμοποιούνται μόνο μετά την επαλήθευση του επιλεγμένου ελεγκτή και κίνησης.
 
@@ -330,7 +330,7 @@ Disk Explorer δεν υπονοεί ότι κάθε ακατέργαστο κο�
 
 Η **Εξομοίωση ** λίστες καρτελών αποθηκευμένες ρυθμίσεις. Επιλέξτε ένα και κάντε κλικ ** Άνοιγμα**Κάθε μηχανή που τρέχει εμφανίζεται στη δική του καρτέλα.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-emulation-welcome-en.png" alt="Εξομοίωση οθόνης καλωσορίσματος" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-emulation-welcome-en.png" alt="Εξομοίωση οθόνης καλωσορίσματος" width="78%"></p>
 
 Δημιουργία και επεξεργασία μηχανών **Επιλογές > Εξομοίωση > Configuration ** και ** Επιλογές > Εξομοίωση > Amiga**.
 
@@ -338,7 +338,7 @@ Disk Explorer δεν υπονοεί ότι κάθε ακατέργαστο κο�
 
 ### Χειριστήρια για μηχανές κίνησης
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-emulation-running-en.png" alt="Τροχαίο μιμούμενο μηχάνημα" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-emulation-running-en.png" alt="Τροχαίο μιμούμενο μηχάνημα" width="78%"></p>
 
 Η γραμμή εργαλείων τρεξίματος-μηχανής παρέχει ισχύ, παύση, επαναφορά, αποθήκευση-κατάσταση, κατάσταση φόρτωσης, σύλληψη, και ελέγχου οθόνης. Δείχνει επίσης:
 
@@ -379,7 +379,7 @@ Disk Explorer δεν υπονοεί ότι κάθε ακατέργαστο κο�
 
 ### Γενικά
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-general-en.png" alt="Γενικές επιλογές" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-general-en.png" alt="Γενικές επιλογές" width="72%"></p>
 
 Η **Γενικά** Η καρτέλα περιέχει:
 
@@ -395,7 +395,7 @@ Disk Explorer δεν υπονοεί ότι κάθε ακατέργαστο κο�
 
 ### Καταγραφές
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-logs-en.png" alt="Επιλογές καταγραφής" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-logs-en.png" alt="Επιλογές καταγραφής" width="72%"></p>
 
 Η καταγραφή μπορεί να ρυθμιστεί ανεξάρτητα για κάθε λειτουργία. Για κάθε κατηγορία, επιλέξτε αν πρέπει να αποθηκεύσετε αρχεία καταγραφής, να ορίσετε ένα μέγιστο μέγεθος αρχείου και να αποφασίσετε αν θα πρέπει να διατηρηθούν προηγούμενα αρχεία καταγραφής. Μέγεθος `0` σημαίνει απεριόριστη. **Άνοιγμα φακέλου** ανοίγει τον τρέχοντα κατάλογο καταγραφής.
 
@@ -403,7 +403,7 @@ Disk Explorer δεν υπονοεί ότι κάθε ακατέργαστο κο�
 
 ### Χειριστές και οδηγοί
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-controllers-and-drives-en.png" alt="Χειριστές και οδηγοί" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-controllers-and-drives-en.png" alt="Χειριστές και οδηγοί" width="72%"></p>
 
 Χρήση αυτής της καρτέλας σε:
 
@@ -433,15 +433,15 @@ Disk Explorer δεν υπονοεί ότι κάθε ακατέργαστο κο�
 
 ### Κινητήρες
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-engines-en.png" alt="Επιλογή κινητήρα" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-engines-en.png" alt="Επιλογή κινητήρα" width="72%"></p>
 
-Επιλέξτε τον κινητήρα ανεξάρτητα για ανάγνωση, γραφή, μετατροπή, και Disk Explorer. Ο επιλεγμένος κινητήρας χρησιμοποιείται αυστηρά: αν δεν μπορεί να εκτελέσει την ζητούμενη λειτουργία, GW GUI αναφέρει τον περιορισμό αντί για σιωπηλή εναλλαγή κινητήρων.
+Επιλέξτε τον κινητήρα ανεξάρτητα για ανάγνωση, γραφή, μετατροπή, και Disk Explorer. Ο επιλεγμένος κινητήρας χρησιμοποιείται αυστηρά: αν δεν μπορεί να εκτελέσει την ζητούμενη λειτουργία, Retro Media Lab αναφέρει τον περιορισμό αντί για σιωπηλή εναλλαγή κινητήρων.
 
 Αυτή η ανεξαρτησία είναι σκόπιμη. Για παράδειγμα, η σωματική ανάγνωση μπορεί να χρησιμοποιήσει Greaseweazle Host Tools ενώ η μετατροπή εικόνας και η εξερεύνηση χρησιμοποιούν τον εσωτερικό κινητήρα. Καταγράψτε τις επιλογές μηχανών σε ένα προφίλ ή ένα σημείωμα έργου όταν έχει σημασία η αναπαραγωγιμότητα.
 
 ### Προφίλ
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-profiles-en.png" alt="Προφίλ" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-profiles-en.png" alt="Προφίλ" width="72%"></p>
 
 Τα προφίλ αποθηκεύουν επαναχρησιμοποιήσιμες ρυθμίσεις για διαβασμένες, γράψτε και μετατροπές. Επιλέξτε τη σχετική κατηγορία για τη διαχείριση των προφίλ της. Ένα επιλεγμένο προφίλ εμφανίζεται στη γραμμή κατάστασης κύριου παραθύρου και σε οθόνες λειτουργίας.
 
@@ -453,7 +453,7 @@ Disk Explorer δεν υπονοεί ότι κάθε ακατέργαστο κο�
 
 ### Γενικοί φάκελοι προσομοίωσης
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-general-en.png" alt="Γενικές επιλογές προσομοίωσης" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-general-en.png" alt="Γενικές επιλογές προσομοίωσης" width="72%"></p>
 
 Ορισμός του κοινόχρηστου φακέλου αποθήκευσης εξομοίωσης και των προκαθορισμένων φακέλων για τις λήψεις και τις αποθηκευμένες καταστάσεις. **Άνοιγμα φακέλου** ανοίγει την κοινή τοποθεσία στο File Explorer.
 
@@ -461,7 +461,7 @@ Disk Explorer δεν υπονοεί ότι κάθε ακατέργαστο κο�
 
 ### Γενικές συντομεύσεις
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-shortcuts-en.png" alt="Συντομεύσεις εξομοίωσης" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-shortcuts-en.png" alt="Συντομεύσεις εξομοίωσης" width="72%"></p>
 
 Αναζητήστε μια ενέργεια ή μια βασική ανάθεση, εκχωρήστε ή αφαιρέστε συντομεύσεις, αποκαταστήστε τις προεπιλογές, και σαφείς συγκρούσεις. Η στήλη κατάστασης προσδιορίζει έγκυρες και αντικρουόμενες αναθέσεις.
 
@@ -469,7 +469,7 @@ Disk Explorer δεν υπονοεί ότι κάθε ακατέργαστο κο�
 
 ### Αποθηκευμένες ρυθμίσεις
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-configurations-en.png" alt="Αποθηκευμένες ρυθμίσεις προσομοίωσης" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-configurations-en.png" alt="Αποθηκευμένες ρυθμίσεις προσομοίωσης" width="72%"></p>
 
 Αυτή η σελίδα περιλαμβάνει αποθηκευμένες μηχανές. Επιλέξτε μια ρύθμιση για την επεξεργασία του στο **Amiga** καρτέλα. Μπορείτε να ανανεώσετε τη λίστα ή να διαγράψετε τις επιλεγμένες ρυθμίσεις.
 
@@ -481,7 +481,7 @@ Disk Explorer δεν υπονοεί ότι κάθε ακατέργαστο κο�
 
 ### Γενικά
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-general-en.png" alt="Amiga γενικές ρυθμίσεις" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-general-en.png" alt="Amiga γενικές ρυθμίσεις" width="72%"></p>
 
 Επιλέξτε το Amiga μοντέλο, αποθηκεύστε τις ρυθμίσεις, εγκαταστήστε ή αντικαταστήστε την έκδοση εξομοιωτή, και καθορίστε προκαθορισμένους φακέλους για τους σκληρούς δίσκους και άλλα μέσα. **Αναζήτηση εκδόσεων** διερωτάται η επίσημη πηγή εξομοιωτή-έκδοση.
 
@@ -489,7 +489,7 @@ Disk Explorer δεν υπονοεί ότι κάθε ακατέργαστο κο�
 
 ### CPU
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-cpu-en.png" alt="Amiga CPU settings" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-cpu-en.png" alt="Amiga CPU settings" width="72%"></p>
 
 Η CPU σελίδα δείχνει τον επεξεργαστή που επιλέχθηκε από το μοντέλο μηχανής και παρέχει συμβατή ακρίβεια, FPU, και επιλογές ταχύτητας. Οι επιλογές που δεν ισχύουν για το επιλεγμένο μοντέλο παραμένουν απενεργοποιημένες.
 
@@ -502,7 +502,7 @@ Disk Explorer δεν υπονοεί ότι κάθε ακατέργαστο κο�
 
 ### RAM
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-ram-en.png" alt="Amiga RAM settings" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-ram-en.png" alt="Amiga RAM settings" width="72%"></p>
 
 Configure τσιπ RAM, Αργά RAM, Γρήγορα RAM, και υποστήριξε τη μνήμη επέκτασης. Τα μηνύματα συμβατότητας εξηγούν τους περιορισμούς για την επιλεγμένη μηχανή, και η συνολική ρυθμισμένη μνήμη εμφανίζεται στο κάτω μέρος.
 
@@ -510,17 +510,17 @@ Configure τσιπ RAM, Αργά RAM, Γρήγορα RAM, και υποστήρ�
 
 ### ROM
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-rom-en.png" alt="Amiga ROM settings" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-rom-en.png" alt="Amiga ROM settings" width="72%"></p>
 
 Επιλέξτε το σύστημα Kickstart ROM, προαιρετική παράταση ROM, και ROM Κλειδί. Το ανιχνευμένο...ROM λίστα εμφανίζει ονόματα, αναθεωρήσεις και συμβατότητα με το επιλεγμένο μοντέλο. Επιλέξτε ένα ανιχνευμένο ROM και κλικ **Χρήση**, ή περιηγηθείτε σε ένα αρχείο χειροκίνητα.
 
-ROM αρχεία δεν παρέχονται από GW GUI. Χρησιμοποιήστε τα ROM που επιτρέπεται νόμιμα να χρησιμοποιήσετε.
+ROM αρχεία δεν παρέχονται από Retro Media Lab. Χρησιμοποιήστε τα ROM που επιτρέπεται νόμιμα να χρησιμοποιήσετε.
 
 Η λίστα ανίχνευσης είναι προτιμότερη από την εικασία από ένα όνομα αρχείου: αναφέρει το ROM ταυτότητα και αναθεώρηση και αξιολογεί τη συμβατότητα με το επιλεγμένο μοντέλο. **Συμβατό ** είναι η κανονική επιλογή· ** Μερικώς συμβατό ** δείχνει ότι η ROM μπορεί να εκκινήσει αλλά δεν ταιριάζει ακριβώς με το μηχάνημα. ** Ανανέωση ** rescans το ρυθμισμένο ROM τοποθεσίες. ** Χρήση** ορίζει το επιλεγμένο ανιχνευμένο ROM στη διαμόρφωση.
 
 ### Βίντεο
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-video-en.png" alt="Amiga settings βίντεο" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-video-en.png" alt="Amiga settings βίντεο" width="72%"></p>
 
 Ρυθμίστε το πρότυπο βίντεο, αναλογία διαστάσεων, ανάλυση, λειτουργία γραμμής, συνοριακή καλλιέργεια, απόδοση, βάθος χρώματος, skipping καρέ, γάμμα, και flicker στερέωση. Επιπλέον ρυθμίσεις chipset είναι διαθέσιμες περαιτέρω κάτω από τη σελίδα, όταν υποστηρίζεται από το επιλεγμένο μοντέλο.
 
@@ -541,7 +541,7 @@ ROM αρχεία δεν παρέχονται από GW GUI. Χρησιμοποι
 
 ### Ήχος
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-audio-en.png" alt="Amiga settings ήχου" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-audio-en.png" alt="Amiga settings ήχου" width="72%"></p>
 
 Ενεργοποίηση ή απενεργοποίηση ήχου, επιλέξτε τη συσκευή εξόδου και λανθάνουσας λειτουργίας, και στη συνέχεια ρυθμίστε παρεμβολή, Amiga φιλτράρισμα, τύπος φίλτρου, στερεοφωνικός διαχωρισμός, δισκέτα-drive ήχο, και CD-audio ένταση.
 
@@ -549,7 +549,7 @@ ROM αρχεία δεν παρέχονται από GW GUI. Χρησιμοποι
 
 ### Αποθήκευση
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-storage-en.png" alt="Amiga settings αποθήκευσης" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-storage-en.png" alt="Amiga settings αποθήκευσης" width="72%"></p>
 
 Στη σελίδα αποθήκευσης παρατίθενται τα αναγνωριστικά συσκευών, οι τύποι, τα μοντέλα, τα σχετικά μέσα και οι διαθέσιμες ενέργειες. Προσθήκη, ρύθμιση ή αφαίρεση συσκευών εδώ. Οι δισκέτες και τα CD μπορούν να εισαχθούν ή να αντικατασταθούν απευθείας από μια μηχανή που τρέχει.
 
@@ -557,7 +557,7 @@ ROM αρχεία δεν παρέχονται από GW GUI. Χρησιμοποι
 
 ### Πληκτρολόγιο
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-keyboard-en.png" alt="Amiga settings πληκτρολογίου" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-keyboard-en.png" alt="Amiga settings πληκτρολογίου" width="72%"></p>
 
 Αναζήτηση Amiga κλειδιά και αναθέσεις host, εκχώρηση νέων κλειδιών, αφαίρεση χαρτογραφήσεων, αποκατάσταση προεπιλεγμένων, ή σαφείς συγκρούσεις. Η στήλη κατάστασης αναφέρει αν κάθε ανάθεση είναι έγκυρη.
 
@@ -565,7 +565,7 @@ ROM αρχεία δεν παρέχονται από GW GUI. Χρησιμοποι
 
 ### Ποντίκι
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-mouse-en.png" alt="Amiga settings ποντικιού" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-mouse-en.png" alt="Amiga settings ποντικιού" width="72%"></p>
 
 Ορισμός φυσικής ταχύτητας του ποντικιού, επιλέξτε ποιο αναλογικό ραβδί ελέγχει το ποντίκι, ρυθμίστε την αναλογική νεκρή ζώνη και την ταχύτητα, και ρυθμίστε τις αντιστοιχίες δράσης του ποντικιού. Επαναφορά προεπιλογών ή σαφείς συγκρούσεις χαρτογράφησης όταν είναι απαραίτητο.
 
@@ -573,7 +573,7 @@ ROM αρχεία δεν παρέχονται από GW GUI. Χρησιμοποι
 
 ### Ελεγκτές
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-controllers-en.png" alt="Amiga settings ελεγκτή" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-controllers-en.png" alt="Amiga settings ελεγκτή" width="72%"></p>
 
 Ανίχνευση συνδεδεμένων ελεγκτών, ανάθεση συσκευών και τύπων ελεγκτών σε Amiga θύρες, και να ρυθμίσετε χαρτογραφήσεις ελεγκτή και turbo-fire ρυθμίσεις. Οι διαθέσιμες επιλογές εξαρτώνται από το ανιχνευμένο υλικό και το επιλεγμένο μηχάνημα.
 
@@ -585,15 +585,15 @@ ROM αρχεία δεν παρέχονται από GW GUI. Χρησιμοποι
 
 ### Πληροφορίες ελεγκτή
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-controller-information-en.png" alt="Πληροφορίες ελεγκτή" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-controller-information-en.png" alt="Πληροφορίες ελεγκτή" width="62%"></p>
 
 Εμφανίζει πληροφορίες που αναφέρονται από τον επιλεγμένο ελεγκτή. Επέκταση **Ακατέργαστη παραγωγή** όταν χρειάζεστε την πλήρη απόκριση εντολής.
 
-Χρησιμοποιήστε αυτό ως την πρώτη διαγνωστική εντολή. Μια επιτυχής απάντηση επιβεβαιώνει ότι GW GUI μπορεί να ξεκινήσει το ρυθμισμένο εκτελέσιμο εργαλείων Host και να επικοινωνήσει με την επιλεγμένη συσκευή. Καταγράψτε το firmware και τις πληροφορίες υλικού πριν από την εκτέλεση μιας ενημέρωσης.
+Χρησιμοποιήστε αυτό ως την πρώτη διαγνωστική εντολή. Μια επιτυχής απάντηση επιβεβαιώνει ότι Retro Media Lab μπορεί να ξεκινήσει το ρυθμισμένο εκτελέσιμο εργαλείων Host και να επικοινωνήσει με την επιλεγμένη συσκευή. Καταγράψτε το firmware και τις πληροφορίες υλικού πριν από την εκτέλεση μιας ενημέρωσης.
 
 ### USB Εύρος ζώνης
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-usb-bandwidth-en.png" alt="USB Εύρος ζώνης" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-usb-bandwidth-en.png" alt="USB Εύρος ζώνης" width="62%"></p>
 
 Μέτρα τα διαθέσιμα USB εύρος ζώνης επικοινωνίας. Χρησιμοποιήστε το για τη διάγνωση ασταθών μεταφορών ή μια ακατάλληλη USB σύνδεση.
 
@@ -601,7 +601,7 @@ ROM αρχεία δεν παρέχονται από GW GUI. Χρησιμοποι
 
 ### Ταχύτητα κίνησης
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-drive-speed-en.png" alt="Ταχύτητα κίνησης" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-drive-speed-en.png" alt="Ταχύτητα κίνησης" width="62%"></p>
 
 Μετράει την ταχύτητα περιστροφής κίνησης. Αύξηση του αριθμού των μετρήσεων όταν χρειάζεστε ένα πιο αντιπροσωπευτικό αποτέλεσμα.
 
@@ -609,7 +609,7 @@ ROM αρχεία δεν παρέχονται από GW GUI. Χρησιμοποι
 
 ### Αναζήτηση κεφαλιού
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-seek-head-en.png" alt="Αναζήτηση κεφαλιού" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-seek-head-en.png" alt="Αναζήτηση κεφαλιού" width="62%"></p>
 
 Μετακινεί την κεφαλή κίνησης σε επιλεγμένο κύλινδρο. **Επίτρεψε ακραίους κυλίνδρους ** επιτρέπει κανονικά περιορισμένες θέσεις, και ** Διατήρηση ενεργού κινητήρα** αφήνει τον κινητήρα σε λειτουργία κατά τη διάρκεια της λειτουργίας. Χρησιμοποιήστε ακραίες θέσεις μόνο όταν η διαδικασία υλικού τις απαιτεί ρητά.
 
@@ -617,7 +617,7 @@ ROM αρχεία δεν παρέχονται από GW GUI. Χρησιμοποι
 
 ### Διαγνωστική ευθυγράμμιση κίνησης
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-drive-alignment-en.png" alt="Διαγνωστική ευθυγράμμιση κίνησης" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-drive-alignment-en.png" alt="Διαγνωστική ευθυγράμμιση κίνησης" width="62%"></p>
 
 Εκτελείται επαναλαμβανόμενη ανάγνωση για ανάλυση ευθυγράμμισης κίνησης. Υποστηρίζει την επιλογή κομματιών, την επανάσταση και τους αριθμούς ανάγνωσης, την αποκωδικοποίηση μορφή, την ακατέργαστη ροή, τον δείκτη, την ταχύτητα, PLL, pensity-pin, σκληρό τομέα, TG43, και επιλογές ανάστροφων δεδομένων. Η εργασία ευθυγράμμισης απαιτεί κατάλληλη γνώση των μέσων αναφοράς και του υλικού.
 
@@ -625,7 +625,7 @@ ROM αρχεία δεν παρέχονται από GW GUI. Χρησιμοποι
 
 ### Καρφίτσες υλικού
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-hardware-pins-en.png" alt="Καρφίτσες υλικού" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-hardware-pins-en.png" alt="Καρφίτσες υλικού" width="62%"></p>
 
 Διαβάζει ή αλλάζει μια υποστηριζόμενη καρφίτσα ελεγκτή. Επιλέξτε την καρφίτσα, ενεργοποιήστε **Αλλαγή καρφίτσας ** μόνο κατά την εγγραφή μιας τιμής, και επιλέξτε ** Υψηλό επίπεδο** όταν απαιτείται από την προβλεπόμενη λειτουργία υλικού.
 
@@ -633,7 +633,7 @@ ROM αρχεία δεν παρέχονται από GW GUI. Χρησιμοποι
 
 ### Επαναφορά ελεγκτή
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-reset-controller-en.png" alt="Επαναφορά ελεγκτή" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-reset-controller-en.png" alt="Επαναφορά ελεγκτή" width="62%"></p>
 
 Επαναφορά Greaseweazle Ελεγκτής. Χρησιμοποιήστε αυτό όταν ο ελεγκτής ανιχνεύεται αλλά δεν ανταποκρίνεται πλέον κανονικά.
 
@@ -641,7 +641,7 @@ ROM αρχεία δεν παρέχονται από GW GUI. Χρησιμοποι
 
 ### Καθυστέρηση
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-delays-en.png" alt="Καθυστερήσεις ελεγκτή" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-delays-en.png" alt="Καθυστερήσεις ελεγκτή" width="62%"></p>
 
 Διαβάζει ή αλλάζει τις τιμές χρονισμού ελεγκτή, συμπεριλαμβανομένης της επιλογής, το κεφάλι βήμα, διακανονισμός, κινητήρα, αυτόματη επιλογή, εγγραφή χρονισμού, και τις καθυστερήσεις μάσκα δείκτη. Ενεργοποίηση μόνο των τιμών που σκοπεύετε να τροποποιήσετε.
 
@@ -649,7 +649,7 @@ ROM αρχεία δεν παρέχονται από GW GUI. Χρησιμοποι
 
 ### Υφασμάτινα είδη
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-firmware-en.png" alt="Ενημέρωση firmware" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-firmware-en.png" alt="Ενημέρωση firmware" width="62%"></p>
 
 Ενημέρωση firmware ελεγκτή. **Ενημέρωση φορτωτή εκκίνησης** χαρακτηρίζεται ρητά ως επικίνδυνη και θα πρέπει να παραμείνει εκτός λειτουργίας εκτός εάν το απαιτεί η επίσημη διαδικασία firmware. Μην αποσυνδέετε το χειριστήριο κατά τη διάρκεια μιας ενημέρωσης.
 
@@ -659,7 +659,7 @@ ROM αρχεία δεν παρέχονται από GW GUI. Χρησιμοποι
 
 Ανοίξτε το ιστορικό λειτουργίας για να επιθεωρήσετε αποθηκευμένα αρχεία καταγραφής από τη λειτουργία.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/operation-history-en.png" alt="Ιστορικό λειτουργίας" width="68%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/operation-history-en.png" alt="Ιστορικό λειτουργίας" width="68%"></p>
 
 Επιλέξτε μια καταγραφή στα αριστερά για την εμφάνιση των περιεχομένων της. **Εξαγωγή** αποθηκεύει ένα αντίγραφο για διαγνωστικά ή υποστήριξη. Οι διαδρομές και οι γραμμές εντολών μπορεί να περιέχουν ονόματα προσωπικών φακέλων, έτσι ώστε να αναθεωρήσετε τα εξαγόμενα αρχεία καταγραφής πριν τα μοιραστείτε.
 
@@ -673,7 +673,7 @@ ROM αρχεία δεν παρέχονται από GW GUI. Χρησιμοποι
 
 ## Δεδομένα εφαρμογής και φορητή χρήση
 
-GW GUI διατηρεί τα δεδομένα του χρήστη χωριστά από τα δυαδικά της εφαρμογής. Ανάλογα με το επιλεγμένο πακέτο και τη λειτουργία, οι ρυθμίσεις, τα αρχεία καταγραφής, τα μεταφορτωμένα εργαλεία, τα εξαρτήματα εξομοιωτών, οι λήψεις, οι καταστάσεις και οι διαμορφώσεις μηχανών αποθηκεύονται είτε στην εφαρμογή `Data` κατάλογος ή στις ρυθμισμένες τοποθεσίες δεδομένων χρήστη.
+Retro Media Lab διατηρεί τα δεδομένα του χρήστη χωριστά από τα δυαδικά της εφαρμογής. Ανάλογα με το επιλεγμένο πακέτο και τη λειτουργία, οι ρυθμίσεις, τα αρχεία καταγραφής, τα μεταφορτωμένα εργαλεία, τα εξαρτήματα εξομοιωτών, οι λήψεις, οι καταστάσεις και οι διαμορφώσεις μηχανών αποθηκεύονται είτε στην εφαρμογή `Data` κατάλογος ή στις ρυθμισμένες τοποθεσίες δεδομένων χρήστη.
 
 Πριν αντικαταστήσετε ή μετακινήσετε μια φορητή εγκατάσταση, κρατήστε το πλήρες φάκελο εφαρμογής μαζί και back up το `Data` φάκελος. Μην μετακινείτε μεμονωμένα αρχεία από `lib`, διότι η εφαρμογή επιλύει τις δικές της βιβλιοθήκες και τις βιβλιοθήκες τρίτων μερών από αυτή τη δομή.
 
@@ -762,7 +762,7 @@ GW GUI διατηρεί τα δεδομένα του χρήστη χωριστά
 4. Επαλήθευση της κατάστασης του ελεγκτή και της ρύθμισης κίνησης.
 5. Εκτέλεση **Πληροφορίες ελεγκτή** αν η ανίχνευση πετύχει αλλά οι εντολές αποτύχουν.
 
-Αν εξακολουθεί να μην εμφανίζεται, δοκιμάστε μια άλλη ευθεία USB Αριστερά και καλωδιακή, μετά επανασάρωσε. Ελέγξτε το Windows Device Manager για μια πρόσφατα ανιχνεύσιμη σειριακή συσκευή. Ένας ελεγκτής ορατός στα Windows αλλά απουσία από GW GUI συνήθως δείχνει μια πολυσύχναστη θύρα, μπαγιάτικη διαμόρφωση, ή το πρόβλημα Host Tools; ένας ελεγκτής που απουσιάζει από τα Windows δείχνει σε USB, δύναμη, οδηγός, ή υλικό.
+Αν εξακολουθεί να μην εμφανίζεται, δοκιμάστε μια άλλη ευθεία USB Αριστερά και καλωδιακή, μετά επανασάρωσε. Ελέγξτε το Windows Device Manager για μια πρόσφατα ανιχνεύσιμη σειριακή συσκευή. Ένας ελεγκτής ορατός στα Windows αλλά απουσία από Retro Media Lab συνήθως δείχνει μια πολυσύχναστη θύρα, μπαγιάτικη διαμόρφωση, ή το πρόβλημα Host Tools; ένας ελεγκτής που απουσιάζει από τα Windows δείχνει σε USB, δύναμη, οδηγός, ή υλικό.
 
 ### `gw.exe` δεν βρέθηκε
 
@@ -772,7 +772,7 @@ GW GUI διατηρεί τα δεδομένα του χρήστη χωριστά
 
 ### Μια λειτουργία χρησιμοποιεί λάθος κινητήρα
 
-Άνοιγμα **Επιλογές > Κινητήρες** και ελέγξτε τον κινητήρα που έχει οριστεί για την ακριβή λειτουργία. GW GUI δεν υποχωρεί σιωπηρά στον άλλο κινητήρα.
+Άνοιγμα **Επιλογές > Κινητήρες** και ελέγξτε τον κινητήρα που έχει οριστεί για την ακριβή λειτουργία. Retro Media Lab δεν υποχωρεί σιωπηρά στον άλλο κινητήρα.
 
 Οι ρυθμίσεις του κινητήρα είναι ξεχωριστές: η αλλαγή του κινητήρα μετατροπής δεν αλλάζει ανάγνωση, γραφή, ή Disk Explorer. Επαναλειτουργία της λειτουργίας αποτυχίας μετά την αποθήκευση της επιλογής και επιβεβαίωση της παραγόμενης εντολής στην κονσόλα.
 
@@ -815,7 +815,7 @@ GW GUI διατηρεί τα δεδομένα του χρήστη χωριστά
 
 ## Γλωσσάριο
 
-| Όρος | Σημασία GW GUI |
+| Όρος | Σημασία Retro Media Lab |
 |---|---|
 | Ελεγκτής | Η Greaseweazle διασύνδεση υλικού συνδεδεμένο πάνω USB |
 | Οδήγα | Η φυσική δισκέτα που συνδέεται με το χειριστήριο |

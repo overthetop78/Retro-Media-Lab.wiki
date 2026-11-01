@@ -1,8 +1,8 @@
-[🌐 Languages / Langues](https://github.com/overthetop78/GW-GUI/wiki/Home)
+[🌐 Languages / Langues](https://github.com/overthetop78/Retro-Media-Lab/wiki/Home)
 
-# GW GUI Guía del usuario
+# Retro Media Lab Guía del usuario
 
-GW GUI es una aplicación de Windows para leer, escribir, convertir, inspeccionar y emular imágenes de disquete-disk. Puede controlar Greaseweazle hardware, trabajar con archivos de imagen de disco a través de su motor interno, y ejecutar configuraciones de emulado-máquina guardadas.
+Retro Media Lab es una aplicación de Windows para leer, escribir, convertir, inspeccionar y emular imágenes de disquete-disk. Puede controlar Greaseweazle hardware, trabajar con archivos de imagen de disco a través de su motor interno, y ejecutar configuraciones de emulado-máquina guardadas.
 
 Esta guía describe la interfaz de Inglés mostrada en la versión actual de la aplicación. Está escrito como la fuente del manual de usuario imprimible: capturas de pantalla ilustran los controles, mientras que el texto circundante explica qué elegir, por qué elegir, y cómo verificar el resultado.
 
@@ -10,7 +10,7 @@ Esta guía describe la interfaz de Inglés mostrada en la versión actual de la 
 
 ### Cómo utilizar esta guía
 
-Si esta es tu primera vez GW GUI, complete [Getting started](#getting-started), luego seguir [Leer un disco](#reading-a-disk). Si la aplicación ya está configurada, vaya directamente al capítulo para la operación que desee realizar. Los capítulos de opciones sirven como referencia cuando un procedimiento le pide que cambie una unidad, motor, perfil o ajuste de máquina emulada.
+Si esta es tu primera vez Retro Media Lab, complete [Getting started](#getting-started), luego seguir [Leer un disco](#reading-a-disk). Si la aplicación ya está configurada, vaya directamente al capítulo para la operación que desee realizar. Los capítulos de opciones sirven como referencia cuando un procedimiento le pide que cambie una unidad, motor, perfil o ajuste de máquina emulada.
 
 Los nombres de la interfaz se muestran en **negrita**. Los nombres de archivos, caminos, comandos y valores literales se muestran como `code`. Las notas explican el comportamiento normal; las advertencias identifican las operaciones que pueden alterar un disco, un controlador o una configuración almacenada.
 
@@ -40,7 +40,7 @@ Los nombres de la interfaz se muestran en **negrita**. Los nombres de archivos, 
 
 ## Comprender el flujo de trabajo
 
-GW GUI separa las operaciones de disco físico de las operaciones de archivo de imagen:
+Retro Media Lab separa las operaciones de disco físico de las operaciones de archivo de imagen:
 
 | Objetivo | Input | Producto | Página recomendada |
 |---|---|---|---|
@@ -63,7 +63,7 @@ Para la preservación, primero haz una captura cruda y mantenla inalterada como 
 - Un camino configurado `gw.exe` cuando utiliza el Greaseweazle Host Tools motor.
 - Legalmente obtenido ROM archivos cuando una máquina emulada los requiere.
 
-La aplicación revisa su tiempo de ejecución .NET requerido al inicio. Si falta, siga el impulso de instalación y reinicie GW GUI.
+La aplicación revisa su tiempo de ejecución .NET requerido al inicio. Si falta, siga el impulso de instalación y reinicie Retro Media Lab.
 
 ### Antes de conectar hardware
 
@@ -75,11 +75,11 @@ Compruebe lo siguiente antes de ejecutar una operación de disco físico:
 4. Confirme que el tamaño de la unidad y la densidad coinciden con el disco.
 5. Protege el disco fuente cuando sea posible.
 
-GW GUI no puede evitar daños causados por cableado incorrecto, poder inadecuado, o una unidad mecánicamente insegura. Prueba el hardware desconocido con un disco fungible primero.
+Retro Media Lab no puede evitar daños causados por cableado incorrecto, poder inadecuado, o una unidad mecánicamente insegura. Prueba el hardware desconocido con un disco fungible primero.
 
 ### Primer lanzamiento
 
-1. Abierto `gwgui.exe`.
+1. Abierto `retromedialab.exe`.
 2. Abierto **Opciones**.
 3. In **Controladores y unidades**, escanear para el controlador y configurar la unidad.
 4. Verificar o seleccionar el camino a `gw.exe`.
@@ -92,7 +92,7 @@ Una configuración de trabajo debe mostrar el controlador y la unidad en la barr
 
 ### Elegir un motor
 
-GW GUI puede exponer más de una implementación para algunas operaciones. El **Greaseweazle Host Tools** motor invoca el configurado `gw.exe`; el interior GW GUI motor maneja operaciones compatibles dentro de la aplicación. La selección del motor es explícita e independiente para la lectura, escritura, conversión y Disk Explorer. Si una operación no es compatible con el motor seleccionado, GW GUI informa que la condición en lugar de cambiar motores automáticamente.
+Retro Media Lab puede exponer más de una implementación para algunas operaciones. El **Greaseweazle Host Tools** motor invoca el configurado `gw.exe`; el interior Retro Media Lab motor maneja operaciones compatibles dentro de la aplicación. La selección del motor es explícita e independiente para la lectura, escritura, conversión y Disk Explorer. Si una operación no es compatible con el motor seleccionado, Retro Media Lab informa que la condición en lugar de cambiar motores automáticamente.
 
 ## Ventana principal
 
@@ -129,7 +129,7 @@ El lado izquierdo de la barra de estado identifica la unidad física activa. El 
 
 Abrir el **Leer** pestaña para capturar un disquete físico como imagen.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-read-en.png" alt="Leer ficha" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-read-en.png" alt="Leer ficha" width="78%"></p>
 
 ### Procedimiento básico
 
@@ -186,7 +186,7 @@ Si repetidas lecturas difieren, preservar cada captura cruda en lugar de sobrees
 
 Abrir el **Escriba** ficha para escribir una imagen existente a un disco de disquete físico.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-write-en.png" alt="Escribe la ficha" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-write-en.png" alt="Escribe la ficha" width="78%"></p>
 
 ### Procedimiento básico
 
@@ -225,7 +225,7 @@ Si la escritura falla en pistas consistentes, comprobar la condición del disco,
 
 El **Conversión** pestaña convierte una imagen fuente en uno o varios formatos de destino.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-conversion-en.png" alt="Ficha de conversión" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-conversion-en.png" alt="Ficha de conversión" width="78%"></p>
 
 ### Procedimiento básico
 
@@ -263,7 +263,7 @@ Una conversión puede completar mientras se informa de la pérdida de informaci�
 
 El **Visualización** pestaña muestra la estructura y distribución de datos de una imagen.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-visualization-en.png" alt="Ficha de visualización" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-visualization-en.png" alt="Ficha de visualización" width="78%"></p>
 
 1. Haga clic **Abra una imagen de disco**.
 2. Manténganse. **Detección automática** activado, o selecciona manualmente la máquina y el formato.
@@ -292,7 +292,7 @@ Comience con zoom conectado habilitado para comparar ambos lados a la misma esca
 
 El **Disk Explorer** pestaña navega imágenes de disco compatibles como una jerarquía de archivos.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-disk-explorer-en.png" alt="Disk Explorer pestaña" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-disk-explorer-en.png" alt="Disk Explorer pestaña" width="78%"></p>
 
 1. Abra una imagen existente o lea un disco.
 2. Manténganse. **Detección automática** habilitado a menos que necesite forzar una máquina o formato.
@@ -316,7 +316,7 @@ Primero confirma que el camino de la imagen es correcto. Luego revise la máquin
 
 El **Herramientas** grupos Greaseweazle operaciones de mantenimiento.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-tools-en.png" alt="Ficha de herramientas" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-tools-en.png" alt="Ficha de herramientas" width="78%"></p>
 
 Seleccione un comando de la lista de la izquierda, revise sus parámetros y haga clic en **Ejecutar**. Los comandos destructivos o intercambiadores de hardware sólo deben utilizarse después de verificar el controlador y la unidad seleccionados.
 
@@ -330,7 +330,7 @@ Los diálogos de diagnóstico individual se describen en [Hardware diagnóstico 
 
 El **Emulación ** listas de fichas guardadas configuraciones. Seleccione uno y haga clic ** Abierto**Cada máquina de correr aparece en su propia pestaña.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-emulation-welcome-en.png" alt="Pantalla de bienvenida Emulation" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-emulation-welcome-en.png" alt="Pantalla de bienvenida Emulation" width="78%"></p>
 
 Crear y editar máquinas en **Opciones &quot; Emulación Configuraciones ** y ** Opciones &quot; Emulation &quot; Amiga**.
 
@@ -338,7 +338,7 @@ Si no aparece ninguna configuración, cree uno en Opciones primero. Una configur
 
 ### Controles de máquina de correr
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-emulation-running-en.png" alt="Máquina emulada" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-emulation-running-en.png" alt="Máquina emulada" width="78%"></p>
 
 La barra de herramientas de máquina de correr proporciona potencia, pausa, restablecimiento, estado de ahorro, estado de carga, captura y controles de visualización. También muestra:
 
@@ -379,7 +379,7 @@ Abierto **Opciones** desde la ventana principal para configurar la aplicación.
 
 ### General
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-general-en.png" alt="Opciones generales" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-general-en.png" alt="Opciones generales" width="72%"></p>
 
 El **General** La pestaña contiene:
 
@@ -395,7 +395,7 @@ El nombre de archivo previsualiza actualizaciones antes de crear cualquier archi
 
 ### Logs
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-logs-en.png" alt="Opciones de registro" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-logs-en.png" alt="Opciones de registro" width="72%"></p>
 
 El registro se puede configurar independientemente para cada operación. Para cada categoría, elija si guardar registros, establecer un tamaño máximo de archivo, y decidir si los registros anteriores deben ser retenidos. Un tamaño de `0` significa ilimitado. **Carpeta abierta** abre el directorio de registro actual.
 
@@ -403,7 +403,7 @@ Habilitación **Mantener registros anteriores** para la conservación y el traba
 
 ### Controladores y unidades
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-controllers-and-drives-en.png" alt="Controladores y unidades" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-controllers-and-drives-en.png" alt="Controladores y unidades" width="72%"></p>
 
 Utilice esta pestaña para:
 
@@ -433,15 +433,15 @@ Utilice el control de basura sólo para eliminar la configuración guardada; no 
 
 ### Motores
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-engines-en.png" alt="Selección de motores" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-engines-en.png" alt="Selección de motores" width="72%"></p>
 
-Elija el motor independientemente para la lectura, escritura, conversión y Disk Explorer. El motor seleccionado se utiliza estrictamente: si no puede realizar la operación solicitada, GW GUI reporta la limitación en lugar de los motores de conmutación silenciosa.
+Elija el motor independientemente para la lectura, escritura, conversión y Disk Explorer. El motor seleccionado se utiliza estrictamente: si no puede realizar la operación solicitada, Retro Media Lab reporta la limitación en lugar de los motores de conmutación silenciosa.
 
 Esta independencia es intencional. Por ejemplo, las lecturas físicas pueden usar Greaseweazle Host Tools mientras la conversión de imagen y exploración utilizan el motor interno. Grabar las opciones del motor en una nota de perfil o proyecto cuando importa la reproducibilidad.
 
 ### Perfiles
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-profiles-en.png" alt="Perfiles" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-profiles-en.png" alt="Perfiles" width="72%"></p>
 
 Los perfiles almacenan ajustes reutilizables para operaciones de lectura, escritura y conversión. Seleccione la categoría relevante para gestionar sus perfiles. Un perfil seleccionado se muestra en la barra de estado de la ventana principal y en las pantallas de operación.
 
@@ -453,7 +453,7 @@ El **Emulación** opciones contienen configuraciones de almacenamiento general, 
 
 ### Carpetas de emulación general
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-general-en.png" alt="Opciones de emulación general" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-general-en.png" alt="Opciones de emulación general" width="72%"></p>
 
 Establecer la carpeta de almacenamiento de emulación compartida y las carpetas predeterminadas para capturas y estados guardados. **Carpeta abierta** abre la ubicación compartida en File Explorer.
 
@@ -461,7 +461,7 @@ Mantenga capturas y estados guardados en carpetas separadas. Una captura es una 
 
 ### Atajos mundiales
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-shortcuts-en.png" alt="Atajos de emulación" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-shortcuts-en.png" alt="Atajos de emulación" width="72%"></p>
 
 Busque una acción o asignación clave, asigne o elimine atajos, restablezca los defectos y conflictos claros. La columna identifica asignaciones válidas y conflictivas.
 
@@ -469,7 +469,7 @@ Para cambiar un atajo, encontrar la acción, haga clic **Assign **, y presionar 
 
 ### Configuraciones guardadas
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-configurations-en.png" alt="Configuraciones de emulación guardadas" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-configurations-en.png" alt="Configuraciones de emulación guardadas" width="72%"></p>
 
 Esta página enumera máquinas guardadas. Seleccione una configuración para editarla en el **Amiga** tab. Puede actualizar la lista o eliminar la configuración seleccionada.
 
@@ -481,7 +481,7 @@ La interfaz actual proporciona detalles Amiga páginas de configuración. La mis
 
 ### General
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-general-en.png" alt="Amiga Ajustes generales" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-general-en.png" alt="Amiga Ajustes generales" width="72%"></p>
 
 Elija el Amiga modelo, guardar la configuración, instalar o reemplazar la versión del emulador, y definir carpetas predeterminadas para discos duros y otros medios. **Versiones de búsqueda** consulta la fuente oficial de emulador-versión.
 
@@ -489,7 +489,7 @@ Empieza con el modelo porque limita páginas posteriores. Cambiarlo puede altera
 
 ### CPU
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-cpu-en.png" alt="Amiga CPU Ajustes" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-cpu-en.png" alt="Amiga CPU Ajustes" width="72%"></p>
 
 El CPU página muestra el procesador seleccionado por el modelo de máquina y proporciona precisión compatible, FPU, y opciones de velocidad. Las opciones que no se aplican al modelo seleccionado siguen siendo deshabilitadas.
 
@@ -502,7 +502,7 @@ Para una configuración de referencia, mantenga el modelo-derived CPU y velocida
 
 ### RAM
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-ram-en.png" alt="Amiga RAM Ajustes" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-ram-en.png" alt="Amiga RAM Ajustes" width="72%"></p>
 
 Configurar Chip RAM, Despacio RAM, rápido RAM, y soporte la memoria de expansión. Los mensajes de compatibilidad explican restricciones para la máquina seleccionada, y la memoria configurada total se muestra en la parte inferior.
 
@@ -510,17 +510,17 @@ Configurar Chip RAM, Despacio RAM, rápido RAM, y soporte la memoria de expansi�
 
 ### ROM
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-rom-en.png" alt="Amiga ROM Ajustes" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-rom-en.png" alt="Amiga ROM Ajustes" width="72%"></p>
 
 Seleccione el sistema Kickstart ROM, ampliación opcional ROM, y ROM llave. El detectado...ROM lista muestra nombres, revisiones y compatibilidad con el modelo seleccionado. Seleccione una detectada ROM y haga clic **Uso**, o busque un archivo manualmente.
 
-ROM Los archivos no son suministrados por GW GUI. Utilice ROMs que está legalmente permitido utilizar.
+ROM Los archivos no son suministrados por Retro Media Lab. Utilice ROMs que está legalmente permitido utilizar.
 
 La lista detectada es preferible a adivinar desde un nombre de archivo: reporta la ROM identidad y revisión y evaluación de compatibilidad con el modelo seleccionado. **Compatible ** es la elección normal; ** Parcialmente compatible ** indica que ROM puede arrancar pero no coincide precisamente con la máquina. ** Refresh ** reescanda el configurado ROM localizaciones. ** Uso** asigna el seleccionado detectado ROM a la configuración.
 
 ### Video
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-video-en.png" alt="Amiga configuración de vídeo" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-video-en.png" alt="Amiga configuración de vídeo" width="72%"></p>
 
 Configurar estándar de vídeo, relación de aspecto, resolución, modo de línea, corte de frontera, renderizado, profundidad de color, corte de marco, gamma y fijación de flicker. Los ajustes adicionales de chipset están disponibles más abajo en la página cuando están soportados por el modelo seleccionado.
 
@@ -541,7 +541,7 @@ Cambie un ajuste de pantalla a la vez. Si la ventana de emulación se vuelve en 
 
 ### Audio
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-audio-en.png" alt="Amiga Ajustes de audio" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-audio-en.png" alt="Amiga Ajustes de audio" width="72%"></p>
 
 Activar o deshabilitar el audio, elegir el dispositivo de salida y latencia, luego configurar la interpolación, Amiga filtrado, tipo de filtro, separación estéreo, sonido de disquete y volumen de CD-audio.
 
@@ -549,7 +549,7 @@ La menor latencia reduce el retraso, pero puede causar deserciones en un equipo 
 
 ### Almacenamiento
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-storage-en.png" alt="Amiga configuración de almacenamiento" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-storage-en.png" alt="Amiga configuración de almacenamiento" width="72%"></p>
 
 La página de almacenamiento lista identificadores de dispositivos, tipos, modelos, medios asociados y acciones disponibles. Añadir, configurar o eliminar los dispositivos aquí. Los discos y los CDs pueden ser insertados o reemplazados directamente de una máquina de funcionamiento.
 
@@ -557,7 +557,7 @@ El **identificador de dispositivo ** es cómo el sistema emulado dirige el dispo
 
 ### Teclado
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-keyboard-en.png" alt="Amiga Ajustes del teclado" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-keyboard-en.png" alt="Amiga Ajustes del teclado" width="72%"></p>
 
 Búsqueda Amiga claves y asignaciones de host, asignar nuevas claves, eliminar mapas, restaurar defectos o conflictos claros. La columna de estado informa si cada asignación es válida.
 
@@ -565,7 +565,7 @@ La columna izquierda nombra la emulación Amiga clave; **Association** muestra l
 
 ### Mouse
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-mouse-en.png" alt="Amiga configuración del ratón" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-mouse-en.png" alt="Amiga configuración del ratón" width="72%"></p>
 
 Establecer la velocidad del ratón físico, elegir qué palo analógico controla el ratón, ajustar la zona muerta analógica y la velocidad, y configurar mapas de acción del ratón. Restaurar defectos o conflictos de mapeo claros cuando sea necesario.
 
@@ -573,7 +573,7 @@ Aumente la zona muerta si un controlador causa deriva puntero. Ajustar la veloci
 
 ### Controladores
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-controllers-en.png" alt="Amiga Ajustes del controlador" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-controllers-en.png" alt="Amiga Ajustes del controlador" width="72%"></p>
 
 Detectar controladores conectados, asignar dispositivos y tipos de controladores a Amiga puertos, y configurar mapas de controladores y ajustes de turbo-fire. Las opciones disponibles dependen del hardware detectado y de la máquina seleccionada.
 
@@ -585,15 +585,15 @@ Estos diálogos se abren desde el **Herramientas ** tab. Cada diálogo preve el 
 
 ### Información de control
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-controller-information-en.png" alt="Información de control" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-controller-information-en.png" alt="Información de control" width="62%"></p>
 
 Muestra información reportada por el controlador seleccionado. Ampliación **Producción bruta** cuando usted necesita la respuesta completa del comando.
 
-Use esto como el primer comando de diagnóstico. Una respuesta exitosa confirma que GW GUI puede iniciar el ejecutable de Host Tools configurado y comunicarse con el dispositivo seleccionado. Grabar el firmware y la información de hardware antes de realizar una actualización.
+Use esto como el primer comando de diagnóstico. Una respuesta exitosa confirma que Retro Media Lab puede iniciar el ejecutable de Host Tools configurado y comunicarse con el dispositivo seleccionado. Grabar el firmware y la información de hardware antes de realizar una actualización.
 
 ### USB ancho de banda
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-usb-bandwidth-en.png" alt="USB ancho de banda" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-usb-bandwidth-en.png" alt="USB ancho de banda" width="62%"></p>
 
 Medidas disponibles USB ancho de banda de comunicación. Úsalo para diagnosticar transferencias inestables o inadecuadas USB Conexión.
 
@@ -601,7 +601,7 @@ Cerrar otro software usando el controlador antes de probar. Repita la medición 
 
 ### Velocidad de conducción
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-drive-speed-en.png" alt="Velocidad de conducción" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-drive-speed-en.png" alt="Velocidad de conducción" width="62%"></p>
 
 Mide la velocidad de rotación de la unidad. Aumente el número de mediciones cuando necesite un resultado más representativo.
 
@@ -609,7 +609,7 @@ Una única medición es un cheque rápido; varias mediciones revelan si la veloc
 
 ### Busca la cabeza.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-seek-head-en.png" alt="Busca la cabeza." width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-seek-head-en.png" alt="Busca la cabeza." width="62%"></p>
 
 Mueva la cabeza de la unidad a un cilindro seleccionado. **Permitir cilindros extremos ** permisos normalmente restringidos, y ** Mantenga el motor activo** deja el motor funcionando durante la operación. Use posiciones extremas sólo cuando el procedimiento de hardware los requiera explícitamente.
 
@@ -617,7 +617,7 @@ La búsqueda normal es útil para confirmar el movimiento de cabeza o posicionam
 
 ### Diagnóstico de alineación
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-drive-alignment-en.png" alt="Diagnóstico de alineación" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-drive-alignment-en.png" alt="Diagnóstico de alineación" width="62%"></p>
 
 Ejecuta repetidas lecturas para el análisis de la alineación de la unidad. Apoya la selección de pistas, la revolución y los recuentos de lectura, el formato de decodificación, el flujo bruto, el índice, la velocidad, PLL, densidad-pin, sector duro, TG43, y opciones de datos inversos. La labor de alineación requiere medios de referencia adecuados y conocimientos de hardware.
 
@@ -625,7 +625,7 @@ Comience con un disco de referencia conocido y el conjunto más pequeño de over
 
 ### Pernos de hardware
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-hardware-pins-en.png" alt="Pernos de hardware" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-hardware-pins-en.png" alt="Pernos de hardware" width="62%"></p>
 
 Lee o cambia un pin de controlador compatible. Seleccione el pin, active **Cambio de pin ** sólo cuando escriba un valor, y seleccione ** Alto nivel** cuando sea requerido por la operación de hardware prevista.
 
@@ -633,7 +633,7 @@ Con **Cambio de pin** Desactivado, el comando pide el pin. Este es el defecto m�
 
 ### Reiniciar el controlador
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-reset-controller-en.png" alt="Reiniciar el controlador" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-reset-controller-en.png" alt="Reiniciar el controlador" width="62%"></p>
 
 Resetea el Greaseweazle Controlador. Utilice esto cuando se detecta el controlador pero ya no responde normalmente.
 
@@ -641,7 +641,7 @@ Espere a que cualquier operación de disco activo termine antes de reiniciar. De
 
 ### Delays
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-delays-en.png" alt="Retrasos del controlador" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-delays-en.png" alt="Retrasos del controlador" width="62%"></p>
 
 Lee o cambia los valores de tiempo del controlador, incluyendo selección, paso de cabeza, ajuste, motor, deselección automática, tiempo de escritura, y retrasos de máscara de índice. Permite sólo los valores que pretende modificar.
 
@@ -649,7 +649,7 @@ Los campos no comprobados dejan sin cambios el valor correspondiente del control
 
 ### Firmware
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-firmware-en.png" alt="Actualización de firmware" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-firmware-en.png" alt="Actualización de firmware" width="62%"></p>
 
 Actualizaciones del firmware del controlador. **Actualizar descargas de arranque** está explícitamente marcado como arriesgado y debe permanecer incapacitado a menos que el procedimiento oficial de firmware lo requiera. No desconecte el controlador durante una actualización.
 
@@ -659,7 +659,7 @@ Antes de actualizar, confirme el controlador conectado con **Información de con
 
 Abra el historial de operaciones para inspeccionar registros guardados por operación.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/operation-history-en.png" alt="Historia de la operación" width="68%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/operation-history-en.png" alt="Historia de la operación" width="68%"></p>
 
 Seleccione un registro en la izquierda para mostrar su contenido. **Exportación** guarda una copia para diagnóstico o soporte. Los caminos y las líneas de comando pueden contener nombres de carpeta personal, así que revise los registros exportados antes de compartirlos.
 
@@ -673,7 +673,7 @@ Al comparar dos intentos, compruebe que el controlador, unidad, motor, perfil, r
 
 ## Datos de aplicación y uso portátil
 
-GW GUI mantiene los datos de usuario separados de los binarios de aplicaciones. Dependiendo del paquete y modo seleccionados, configuraciones, registros, herramientas descargadas, componentes emuladores, capturas, estados y configuraciones de máquinas se almacenan ya sea en la aplicación `Data` directorio o en las ubicaciones configuradas de datos de usuario.
+Retro Media Lab mantiene los datos de usuario separados de los binarios de aplicaciones. Dependiendo del paquete y modo seleccionados, configuraciones, registros, herramientas descargadas, componentes emuladores, capturas, estados y configuraciones de máquinas se almacenan ya sea en la aplicación `Data` directorio o en las ubicaciones configuradas de datos de usuario.
 
 Antes de reemplazar o mover una instalación portátil, mantén la carpeta completa de la aplicación junto y copia de seguridad `Data` carpeta. No mueva archivos individuales de `lib`, porque la aplicación resuelve sus propias y de terceros bibliotecas de esa estructura.
 
@@ -762,7 +762,7 @@ Antes de una herramienta de cambio de hardware:
 4. Verifique el estado del controlador y la configuración de la unidad.
 5. Corre **Información de control** si la detección tiene éxito pero los comandos fallan.
 
-Si todavía no aparece, prueba otro directo USB puerto y cable, y luego recan. Revise Windows Device Manager para un dispositivo serie recién detectado. Un controlador visible a Windows pero ausente GW GUI usualmente apunta a un puerto ocupado, configuración de establos o problema de Herramientas anfitrionas; un controlador ausente de puntos de Windows a USB, potencia, controlador o hardware.
+Si todavía no aparece, prueba otro directo USB puerto y cable, y luego recan. Revise Windows Device Manager para un dispositivo serie recién detectado. Un controlador visible a Windows pero ausente Retro Media Lab usualmente apunta a un puerto ocupado, configuración de establos o problema de Herramientas anfitrionas; un controlador ausente de puntos de Windows a USB, potencia, controlador o hardware.
 
 ### `gw.exe` no se puede encontrar
 
@@ -772,7 +772,7 @@ Después de seleccionarlo, ejecutar **Información de control**. Si eso falla an
 
 ### Una operación utiliza el motor equivocado
 
-Abierto **Opciones &quot; Motores** y comprobar el motor asignado a esa operación exacta. GW GUI no cae silenciosamente al otro motor.
+Abierto **Opciones &quot; Motores** y comprobar el motor asignado a esa operación exacta. Retro Media Lab no cae silenciosamente al otro motor.
 
 Los ajustes del motor son separados: cambiar el motor de conversión no cambia la lectura, escritura o Disk Explorer. Reabrir la operación de falla después de guardar la opción y confirmar el comando generado en la consola.
 
@@ -815,7 +815,7 @@ Repetir la lectura a un nuevo nombre de archivo, aumentar las revoluciones cuand
 
 ## Glosario
 
-| Mandato | Significado GW GUI |
+| Mandato | Significado Retro Media Lab |
 |---|---|
 | Controlador | El Greaseweazle interfaz de hardware conectado USB |
 | Drive | La unidad de disquete físico adjunta al controlador |

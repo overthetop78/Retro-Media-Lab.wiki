@@ -1,8 +1,8 @@
-[🌐 Languages / Langues](https://github.com/overthetop78/GW-GUI/wiki/Home)
+[🌐 Languages / Langues](https://github.com/overthetop78/Retro-Media-Lab/wiki/Home)
 
-# GW GUI Brugervejledning
+# Retro Media Lab Brugervejledning
 
-GW GUI er et Windows-program til at læse, skrive, konvertere, inspicere og efterligne floppy- disk billeder. Det kan styre Greaseweazle hardware, arbejde med diskbilledfiler gennem sin interne motor, og køre gemt emuleret maskine konfigurationer.
+Retro Media Lab er et Windows-program til at læse, skrive, konvertere, inspicere og efterligne floppy- disk billeder. Det kan styre Greaseweazle hardware, arbejde med diskbilledfiler gennem sin interne motor, og køre gemt emuleret maskine konfigurationer.
 
 Denne vejledning beskriver den engelske grænseflade, der vises i den aktuelle version af programmet. Det er skrevet som kilden til den printbare brugermanual: screenshots illustrerer kontrollerne, mens den omgivende tekst forklarer, hvad man skal vælge, hvorfor man skal vælge det, og hvordan man kontrollerer resultatet.
 
@@ -10,7 +10,7 @@ Denne vejledning beskriver den engelske grænseflade, der vises i den aktuelle v
 
 ### Hvordan denne vejledning anvendes
 
-Hvis dette er din første gang ved hjælp af GW GUI, komplet [Kom i gang ](#getting-started), så følg [Læsning af en disk ](#reading-a-disk). Hvis programmet allerede er konfigureret, gå direkte til kapitlet for den operation, du ønsker at udføre. De muligheder kapitler tjener som reference, når en procedure beder dig om at ændre et drev, motor, profil, eller emuleret-maskine indstilling.
+Hvis dette er din første gang ved hjælp af Retro Media Lab, komplet [Kom i gang ](#getting-started), så følg [Læsning af en disk ](#reading-a-disk). Hvis programmet allerede er konfigureret, gå direkte til kapitlet for den operation, du ønsker at udføre. De muligheder kapitler tjener som reference, når en procedure beder dig om at ændre et drev, motor, profil, eller emuleret-maskine indstilling.
 
 Interface navne vises i **fed**. Filnavne, stier, kommandoer og bogstavelige værdier vises som `code`. Noter forklarer normal adfærd; advarsler identificerer operationer, der kan ændre en disk, controller eller lagret konfiguration.
 
@@ -40,7 +40,7 @@ Interface navne vises i **fed**. Filnavne, stier, kommandoer og bogstavelige væ
 
 ## Forståelse af arbejdsgangen
 
-GW GUI adskiller fysisk-disk operationer fra image- file operationer:
+Retro Media Lab adskiller fysisk-disk operationer fra image- file operationer:
 
 | Målsætning | Input | Output | Anbefalet side |
 |---|---|---|---|
@@ -63,7 +63,7 @@ For konservering, først gøre en rå fangst og holde det uændret som en mester
 - En konfigureret sti til `gw.exe`, når du bruger Greaseweazle Host Tools-motoren.
 - Juridisk opnåede ROM filer, når en emuleret maskine kræver dem.
 
-Ansøgningen kontrollerer sin krævede .NET runtime ved opstart. Hvis det mangler, skal du følge installationsprompten og derefter genstarte GW GUI.
+Ansøgningen kontrollerer sin krævede .NET runtime ved opstart. Hvis det mangler, skal du følge installationsprompten og derefter genstarte Retro Media Lab.
 
 ### Før tilslutning af hardware
 
@@ -75,11 +75,11 @@ Kontroller følgende, før du kører en fysisk-disk operation:
 4. Bekræft, at drevet størrelse og tæthed matcher disken.
 5. Skriv-beskytte kildedisken, når det er muligt.
 
-GW GUI kan ikke forhindre skader forårsaget af ukorrekt kabelføring, uhensigtsmæssig kraft eller en mekanisk usikker drev. Test ukendt hardware med en mulig disk først.
+Retro Media Lab kan ikke forhindre skader forårsaget af ukorrekt kabelføring, uhensigtsmæssig kraft eller en mekanisk usikker drev. Test ukendt hardware med en mulig disk først.
 
 ### Første lancering
 
-1. Åbn `gwgui.exe`.
+1. Åbn `retromedialab.exe`.
 2. Åbn **muligheder**.
 3. I **Controllers og drev**, scanne for controlleren og konfigurere drevet.
 4. Verificer eller vælg stien til `gw.exe`.
@@ -92,7 +92,7 @@ En arbejdsopsætning skal vise controlleren og køre i statuslinjen, for eksempe
 
 ### Valg af motor
 
-GW GUI kan afsløre mere end én implementering for nogle operationer. **Greaseweazle Host Tools** motoren påkalder den konfigurerede `gw.exe`; den interne GW GUI motor håndterer understøttede operationer inde i programmet. Motorvalg er eksplicit og uafhængig til læsning, skrivning, konvertering og Disk Explorer. Hvis en operation ikke understøttes af den valgte motor, indberetter GW GUI denne tilstand i stedet for automatisk at skifte motor.
+Retro Media Lab kan afsløre mere end én implementering for nogle operationer. **Greaseweazle Host Tools** motoren påkalder den konfigurerede `gw.exe`; den interne Retro Media Lab motor håndterer understøttede operationer inde i programmet. Motorvalg er eksplicit og uafhængig til læsning, skrivning, konvertering og Disk Explorer. Hvis en operation ikke understøttes af den valgte motor, indberetter Retro Media Lab denne tilstand i stedet for automatisk at skifte motor.
 
 ## Hovedvindue
 
@@ -129,7 +129,7 @@ Venstre side af statuslinjen identificerer det aktive fysiske drev. Centret vise
 
 Åbn **Læs** fanen for at fange en fysisk diskette som et billede.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-read-en.png" alt="Læs faneblad" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-read-en.png" alt="Læs faneblad" width="78%"></p>
 
 ### Grundlæggende procedure
 
@@ -186,7 +186,7 @@ Hvis gentagne læsning er forskellige, bevare hver rå fangst snarere end at ove
 
 Åbn **Skriv** fanebladet for at skrive et eksisterende billede til en fysisk diskette.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-write-en.png" alt="Skriv faneblad" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-write-en.png" alt="Skriv faneblad" width="78%"></p>
 
 ### Grundlæggende procedure
 
@@ -225,7 +225,7 @@ Hvis skrivning mislykkes på konsekvent spor, kontrollere disk tilstand, tæthed
 
 **Konvertering** fanen konverterer en kilde billede til en eller flere destination formater.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-conversion-en.png" alt="Konverteringsfaneblad" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-conversion-en.png" alt="Konverteringsfaneblad" width="78%"></p>
 
 ### Grundlæggende procedure
 
@@ -263,7 +263,7 @@ En konvertering kan fuldføre, mens rapportering af tab af oplysninger, der er i
 
 Fanebladet **Visualisering** viser strukturen og datafordelingen af et billede.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-visualization-en.png" alt="Fanebladet Visualisering" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-visualization-en.png" alt="Fanebladet Visualisering" width="78%"></p>
 
 1. Klik **Åbn et disk billede**.
 2. Behold **Automatisk detektering** aktiveret, eller vælg maskinen og format manuelt.
@@ -292,7 +292,7 @@ Start med forbundet zoom aktiveret til at sammenligne begge sider på samme skal
 
 **Disk Explorer** fanen gennemser understøttede disk-billeder som et filhierarki.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-disk-explorer-en.png" alt="Fanebladet Disk Explorer" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-disk-explorer-en.png" alt="Fanebladet Disk Explorer" width="78%"></p>
 
 1. Åbn et eksisterende billede eller læs en disk.
 2. Behold **Automatisk detektering** aktiveret, medmindre du har brug for at tvinge en maskine eller format.
@@ -316,7 +316,7 @@ Bekræft først, at billedstien er korrekt. Tjek derefter den detekterede maskin
 
 **Værktøjer** fanen grupper Greaseweazle vedligeholdelse operationer.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-tools-en.png" alt="Værktøjstabel" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-tools-en.png" alt="Værktøjstabel" width="78%"></p>
 
 Vælg en kommando fra listen til venstre, gennemse dens parametre, og klik derefter på **Kør**. Destruktive eller hardware- skiftende kommandoer bør kun bruges efter kontrol af den valgte controller og drev.
 
@@ -330,7 +330,7 @@ De individuelle diagnostiske dialoger er beskrevet i [Hardware diagnostik og ved
 
 **Emulation ** fanen lister gemte konfigurationer. Vælg en og klik ** Åbn**. Hver kørende maskine vises i sin egen fane.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-emulation-welcome-en.png" alt="Emulationsvelkomstskærm" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-emulation-welcome-en.png" alt="Emulationsvelkomstskærm" width="78%"></p>
 
 Opret og rediger maskiner i **muligheder > Emulation > Konfigurationer ** og ** tilvalg > emulering > Amiga**.
 
@@ -338,7 +338,7 @@ Hvis ingen konfiguration vises, skal du oprette en i Indstillinger først. En ge
 
 ### Styring af køremaskine
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-emulation-running-en.png" alt="Kører emuleret maskine" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-emulation-running-en.png" alt="Kører emuleret maskine" width="78%"></p>
 
 Værktøjslinjen for running- machine giver power, pause, nulstilling, save- state, load- state, capture og display-styring. Det viser også:
 
@@ -379,7 +379,7 @@ Drev striben identificerer hver emuleret drev, såsom `DF0:`. Brug mediekontroll
 
 ### Generelt
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-general-en.png" alt="Generelle valgmuligheder" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-general-en.png" alt="Generelle valgmuligheder" width="72%"></p>
 
 Fanebladet **General** indeholder:
 
@@ -395,7 +395,7 @@ Filnavnet forhåndsvisning opdateringer, før nogen filer er oprettet. Brug det 
 
 ### Logge
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-logs-en.png" alt="Logtilvalg" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-logs-en.png" alt="Logtilvalg" width="72%"></p>
 
 Logning kan konfigureres uafhængigt for hver operation. For hver kategori, skal du vælge, om du skal gemme logfiler, indstille en maksimal filstørrelse, og beslutte, om tidligere logfiler skal opbevares. En størrelse `0` betyder ubegrænset. **Åbn mappe** åbner den aktuelle logmappe.
 
@@ -403,7 +403,7 @@ Aktivér **Hold tidligere logs** for bevarelse og diagnostisk arbejde, hvor hist
 
 ### Styremaskiner og -apparater
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-controllers-and-drives-en.png" alt="Styremaskiner og -apparater" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-controllers-and-drives-en.png" alt="Styremaskiner og -apparater" width="72%"></p>
 
 Brug dette faneblad til:
 
@@ -433,15 +433,15 @@ Brug kun affaldsstyringen til at fjerne den gemte konfiguration; den afbryder ik
 
 ### Motorer
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-engines-en.png" alt="Motorvalg" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-engines-en.png" alt="Motorvalg" width="72%"></p>
 
-Vælg motoren uafhængigt til læsning, skrivning, konvertering og Disk Explorer. Den valgte motor anvendes strengt: Hvis den ikke kan udføre den ønskede operation, indberetter GW GUI begrænsningen i stedet for stille at skifte motor.
+Vælg motoren uafhængigt til læsning, skrivning, konvertering og Disk Explorer. Den valgte motor anvendes strengt: Hvis den ikke kan udføre den ønskede operation, indberetter Retro Media Lab begrænsningen i stedet for stille at skifte motor.
 
 Denne uafhængighed er bevidst. For eksempel kan fysiske læsning bruge Greaseweazle Host Tools, mens billede konvertering og efterforskning bruge den interne motor. Registrer motorvalg i en profil eller projektnote, når reproducerbarhed er vigtig.
 
 ### Profiler
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-profiles-en.png" alt="Profiler" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-profiles-en.png" alt="Profiler" width="72%"></p>
 
 Profiler gemme genanvendelige indstillinger til læse, skrive og konvertering operationer. Vælg den relevante kategori til at administrere sine profiler. En valgt profil vises i statuslinjen for hovedvinduet og i arbejdsskærme.
 
@@ -453,7 +453,7 @@ Brug profiler til gentagelige arbejdsgange i stedet for som uforklarlige samling
 
 ### Generelle emuleringsmapper
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-general-en.png" alt="Generelle emuleringsmuligheder" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-general-en.png" alt="Generelle emuleringsmuligheder" width="72%"></p>
 
 Indstil den delte emulering lagermappe og standardmapper til indfangning og gemte tilstande. **Åbn mappe** åbner den delte placering i File Explorer.
 
@@ -461,7 +461,7 @@ Hold fanger og gemte tilstande i separate mapper. En optagelse er et almindeligt
 
 ### Globale genveje
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-shortcuts-en.png" alt="Emulationsgenveje" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-shortcuts-en.png" alt="Emulationsgenveje" width="72%"></p>
 
 Søg efter en handling eller nøgletildeling, tildele eller fjerne genveje, gendanne standardværdier, og klare konflikter. Status kolonne identificerer gyldige og modstridende opgaver.
 
@@ -469,7 +469,7 @@ For at ændre en genvej, skal du finde handlingen, klikke på **Tildel **, og tr
 
 ### Gemte konfigurationer
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-configurations-en.png" alt="Gemte emuleringskonfigurationer" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-configurations-en.png" alt="Gemte emuleringskonfigurationer" width="72%"></p>
 
 Denne side viser gemte maskiner. Vælg en indstilling til at redigere den i fanebladet **Amiga**. Du kan opdatere listen eller slette den valgte indstilling.
 
@@ -481,7 +481,7 @@ Den aktuelle grænseflade indeholder detaljerede Amiga konfigurationssider. Den 
 
 ### Generelt
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-general-en.png" alt="Amiga generelle indstillinger" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-general-en.png" alt="Amiga generelle indstillinger" width="72%"></p>
 
 Vælg Amiga model, gemme konfigurationen, installere eller erstatte emulator version, og definere standard mapper til harddiske og andre medier. **Søg versioner** spørger den officielle emulator- version kilde.
 
@@ -489,7 +489,7 @@ Start med modellen, fordi den begrænser senere sider. Ændring af det kan ændr
 
 ### CPU
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-cpu-en.png" alt="Amiga CPU indstillinger" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-cpu-en.png" alt="Amiga CPU indstillinger" width="72%"></p>
 
 CPU-siden viser den processor, der er valgt af maskinmodellen, og giver kompatibel præcision, FPU og hastighedsvalg. Indstillinger, der ikke gælder for den valgte model, forbliver deaktiverede.
 
@@ -502,7 +502,7 @@ For en basiskonfiguration, holde den modelafledte CPU og oprindelige hastighed. 
 
 ### RAM
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-ram-en.png" alt="Amiga RAM indstillinger" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-ram-en.png" alt="Amiga RAM indstillinger" width="72%"></p>
 
 Indstil Chip RAM, Slow RAM, Fast RAM, og understøttet ekspansionshukommelse. Kompatibilitetsmeddelelser forklarer begrænsninger for den valgte maskine, og den samlede konfigurerede hukommelse vises nederst.
 
@@ -510,17 +510,17 @@ Indstil Chip RAM, Slow RAM, Fast RAM, og understøttet ekspansionshukommelse. Ko
 
 ### ROM
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-rom-en.png" alt="Amiga ROM indstillinger" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-rom-en.png" alt="Amiga ROM indstillinger" width="72%"></p>
 
 Vælg systemet Kickstart ROM, valgfri udvidet ROM, og ROM nøgle. Listen detekteret - ROM viser navne, revisioner og kompatibilitet med den valgte model. Vælg en opdaget ROM og klik **Brug**, eller gennemse til en fil manuelt.
 
-ROM filer leveres ikke af GW GUI. Brug ringmekanismer, du er lovligt tilladt at bruge.
+ROM filer leveres ikke af Retro Media Lab. Brug ringmekanismer, du er lovligt tilladt at bruge.
 
 Den opfangede liste er at foretrække frem for at gætte på et filnavn: Den rapporterer ROM-identiteten og reviderer og vurderer kompatibiliteten med den valgte model. **Kompatibel ** er det normale valg; ** Delvis kompatibel ** indikerer, at ROM kan starte, men ikke præcist matcher maskinen. ** Genopfrisk ** genopretter de konfigurerede ROM steder. ** Brug** tildeler den valgte detekterede ROM til konfigurationen.
 
 ### Video
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-video-en.png" alt="Amiga videoindstillinger" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-video-en.png" alt="Amiga videoindstillinger" width="72%"></p>
 
 Indstil videostandard, aspektforhold, opløsning, linjetilstand, grænsebeskæring, renderer, farvedybde, frame skipping, gamma og flicker fastsættelse. Yderligere chipset indstillinger er tilgængelige længere nede på siden, når understøttet af den valgte model.
 
@@ -541,7 +541,7 @@ Indstil videostandard, aspektforhold, opløsning, linjetilstand, grænsebeskæri
 
 ### Lyd
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-audio-en.png" alt="Amiga lydindstillinger" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-audio-en.png" alt="Amiga lydindstillinger" width="72%"></p>
 
 Aktivér eller deaktivér lyd, vælg output- enheden og latency, og indstil interpolation, Amiga filtrering, filtertype, stereo separation, floppy- drev lyd og CD- lydstyrke.
 
@@ -549,7 +549,7 @@ Lavere latency reducerer forsinkelse, men kan forårsage drop- outs på en travl
 
 ### Opbevaring
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-storage-en.png" alt="Amiga lagerindstillinger" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-storage-en.png" alt="Amiga lagerindstillinger" width="72%"></p>
 
 Lagringssiden viser enhedsidentifikatorer, typer, modeller, tilknyttede medier og tilgængelige handlinger. Tilføj, konfigurér eller fjern enheder her. Disketter og cd 'er kan indsættes eller udskiftes direkte fra en løbemaskine.
 
@@ -557,7 +557,7 @@ Lagringssiden viser enhedsidentifikatorer, typer, modeller, tilknyttede medier o
 
 ### Tastatur
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-keyboard-en.png" alt="Amiga tastaturindstillinger" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-keyboard-en.png" alt="Amiga tastaturindstillinger" width="72%"></p>
 
 Søg Amiga nøgler og vært opgaver, tildele nye nøgler, fjerne tilknytninger, gendanne standard, eller klare konflikter. Status kolonne rapporterer, om hver overdragelse er gyldig.
 
@@ -565,7 +565,7 @@ Den venstre kolonne navngiver den emulerede Amiga nøgle; **Association** viser 
 
 ### mus
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-mouse-en.png" alt="Amiga museindstillinger" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-mouse-en.png" alt="Amiga museindstillinger" width="72%"></p>
 
 Indstil fysisk musehastighed, vælg hvilken analog stick styrer musen, juster den analog døde zone og hastighed, og konfigurér muse- action tilknytninger. Gendanne standardværdier eller klare kortlægningskonflikter, når det er nødvendigt.
 
@@ -573,7 +573,7 @@ Forøg den døde zone, hvis en controller forårsager pointrør drift. Justere v
 
 ### Kontrollører
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-controllers-en.png" alt="Amiga controllerindstillinger" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-controllers-en.png" alt="Amiga controllerindstillinger" width="72%"></p>
 
 Detektere tilsluttede controllere, tildele enheder og controller typer til Amiga porte, og konfigurere controller tilknytninger og turbo- brand indstillinger. Tilgængelige valg afhænger af detekteret hardware og den valgte maskine.
 
@@ -585,15 +585,15 @@ Disse dialoger åbnes fra fanebladet **Tools **. Hver dialog viser den generered
 
 ### Kontrollørens oplysninger
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-controller-information-en.png" alt="Kontrollørens oplysninger" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-controller-information-en.png" alt="Kontrollørens oplysninger" width="62%"></p>
 
 Viser information rapporteret af den valgte controller. Udvid **Raw output** når du har brug for den komplette kommando respons.
 
-Brug dette som den første diagnostiske kommando. En vellykket respons bekræfter, at GW GUI kan starte den konfigurerede Værtsværktøjer eksekverbar og kommunikere med den valgte enhed. Registrer firmware- og hardwareinformation, før du udfører en opdatering.
+Brug dette som den første diagnostiske kommando. En vellykket respons bekræfter, at Retro Media Lab kan starte den konfigurerede Værtsværktøjer eksekverbar og kommunikere med den valgte enhed. Registrer firmware- og hardwareinformation, før du udfører en opdatering.
 
 ### USB båndbredde
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-usb-bandwidth-en.png" alt="USB båndbredde" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-usb-bandwidth-en.png" alt="USB båndbredde" width="62%"></p>
 
 Måler den tilgængelige USB kommunikationsbåndbredde. Brug det til at diagnosticere ustabile overførsler eller en uegnet USB forbindelse.
 
@@ -601,7 +601,7 @@ Luk anden software ved hjælp af controlleren før test. Gentag målingen efter 
 
 ### Kørselshastighed
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-drive-speed-en.png" alt="Kørselshastighed" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-drive-speed-en.png" alt="Kørselshastighed" width="62%"></p>
 
 Måler drejningshastigheden. Øg antallet af målinger, når du har brug for et mere repræsentativt resultat.
 
@@ -609,7 +609,7 @@ En enkelt måling er en hurtig kontrol; flere målinger viser, om hastigheden er
 
 ### Søgehoved
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-seek-head-en.png" alt="Søgehoved" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-seek-head-en.png" alt="Søgehoved" width="62%"></p>
 
 Flytter drevhovedet til en valgt cylinder. **Tillad ekstreme flasker ** tillader normalt begrænsede positioner, og ** Hold motoren aktiv** forlader motoren kører under operationen. Brug kun ekstreme positioner, når hardwareproceduren udtrykkeligt kræver dem.
 
@@ -617,7 +617,7 @@ Normal søgning er nyttig til bekræftelse af hoved bevægelse eller positioneri
 
 ### Diagnosticering af køreindstilling
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-drive-alignment-en.png" alt="Diagnosticering af køreindstilling" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-drive-alignment-en.png" alt="Diagnosticering af køreindstilling" width="62%"></p>
 
 Kører gentagne læser til drive- justering analyse. Det understøtter spor valg, revolution og læse tællinger, afkodning format, rå flux, indeks, hastighed, PLL, densitypin, hard- sektor, TG43, og returdata muligheder. Justeringsarbejde kræver passende referencemedier og hardware viden.
 
@@ -625,7 +625,7 @@ Begynd med en kendt reference disk og det mindste sæt af overrides. **Alternere
 
 ### Hardware-stifter
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-hardware-pins-en.png" alt="Hardware-stifter" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-hardware-pins-en.png" alt="Hardware-stifter" width="62%"></p>
 
 Læser eller ændrer en understøttet controller pin. Vælg den nål, aktivere **Skift pin ** kun, når du skriver en værdi, og vælg ** Højt niveau**, når det kræves af den planlagte hardware operation.
 
@@ -633,7 +633,7 @@ MED **Skift pin** deaktiveret, kommandoen spørger stiften. Dette er den sikrere
 
 ### Nulstil controller
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-reset-controller-en.png" alt="Nulstil controller" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-reset-controller-en.png" alt="Nulstil controller" width="62%"></p>
 
 Nulstiller Greaseweazle controller. Brug dette, når controlleren detekteres, men ikke længere reagerer normalt.
 
@@ -641,7 +641,7 @@ Vent på en aktiv disk operation til at afslutte før nulstilling. Derefter scan
 
 ### Forsinkelser
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-delays-en.png" alt="Kontrollør-forsinkelser" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-delays-en.png" alt="Kontrollør-forsinkelser" width="62%"></p>
 
 Læser eller ændrer controller timing værdier, herunder valg, hoved trin, bundfald, motor, automatisk fravalg, skrive timing, og indeks maske forsinkelser. Aktivér kun de værdier som du agter at ændre.
 
@@ -649,7 +649,7 @@ Ukontrollerede felter efterlader den tilsvarende controllerværdi uændret. Før
 
 ### Firmware
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-firmware-en.png" alt="Firmware opdatering" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-firmware-en.png" alt="Firmware opdatering" width="62%"></p>
 
 Opdaterer controller firmware. **Opdater bootloader** er udtrykkeligt markeret som risikabel og bør forblive deaktiveret, medmindre den officielle firmware procedure kræver det. Afbryd ikke forbindelsen til controlleren under en opdatering.
 
@@ -659,7 +659,7 @@ Før opdatering, skal du bekræfte den tilsluttede controller med **Controller o
 
 Åbn operationens historik for at inspicere gemte logfiler ved operation.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/operation-history-en.png" alt="Operationshistorik" width="68%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/operation-history-en.png" alt="Operationshistorik" width="68%"></p>
 
 Vælg en log til venstre for at vise indholdet. **Export** gemmer en kopi til diagnostik eller support. Stier og kommandolinjer kan indeholde personlige mappenavne, så gennemgå eksporterede logs, før de deles.
 
@@ -673,7 +673,7 @@ Ved sammenligning af to forsøg, kontrollere, at controller, drev, motor, profil
 
 ## Ansøgningsdata og bærbar anvendelse
 
-GW GUI holder brugerdata adskilt fra applikationsbinære filer. Afhængig af den valgte pakke og tilstand gemmes indstillinger, logs, downloadede værktøjer, emulatorkomponenter, indfangning, tilstande og maskinkonfigurationer enten i applikationen `Data` eller i de konfigurerede brugerdataplaceringer.
+Retro Media Lab holder brugerdata adskilt fra applikationsbinære filer. Afhængig af den valgte pakke og tilstand gemmes indstillinger, logs, downloadede værktøjer, emulatorkomponenter, indfangning, tilstande og maskinkonfigurationer enten i applikationen `Data` eller i de konfigurerede brugerdataplaceringer.
 
 Før du erstatter eller flytter en bærbar installation, holde den komplette programmappe sammen og sikkerhedskopiere `Data` mappe. Flyt ikke individuelle filer fra `lib`, fordi programmet løser sine egne og tredjeparts biblioteker fra denne struktur.
 
@@ -762,7 +762,7 @@ Før et hardware- skiftende værktøj:
 4. Verificer controllerens status og drevkonfiguration.
 5. Kør **Kontrollør information**, hvis detektering lykkes, men kommandoer mislykkes.
 
-Hvis det stadig ikke vises, prøv en anden direkte USB port og kabel, derefter rescan. Tjek Windows Enhedshåndtering for en nyligt opdaget serieenhed. En controller synlig for Windows, men fraværende fra GW GUI normalt peger på en travl port, gammel konfiguration, eller Værtsværktøjer problem; en controller fraværende fra Windows punkter til USB, magt, driver, eller hardware.
+Hvis det stadig ikke vises, prøv en anden direkte USB port og kabel, derefter rescan. Tjek Windows Enhedshåndtering for en nyligt opdaget serieenhed. En controller synlig for Windows, men fraværende fra Retro Media Lab normalt peger på en travl port, gammel konfiguration, eller Værtsværktøjer problem; en controller fraværende fra Windows punkter til USB, magt, driver, eller hardware.
 
 ### `gw.exe` kan ikke findes
 
@@ -772,7 +772,7 @@ Efter valg, køre **Controller oplysninger**. Hvis det mislykkes, før du kontak
 
 ### En operation bruger den forkerte motor
 
-Åbn **Indstillinger > Motorer** og kontrollere den motor, der er tildelt den pågældende operation. GW GUI falder ikke stille tilbage til den anden motor.
+Åbn **Indstillinger > Motorer** og kontrollere den motor, der er tildelt den pågældende operation. Retro Media Lab falder ikke stille tilbage til den anden motor.
 
 Motorens indstillinger er separate: Ændring af konverteringsmotoren ændrer ikke læsning, skrivning eller Disk Explorer. Åbn den svigtende operation igen efter at have gemt indstillingen og bekræft den genererede kommando i konsollen.
 
@@ -815,7 +815,7 @@ Gentag aflæsningen til et nyt filnavn, øge revolutioner, hvor det er relevant,
 
 ## Ordliste
 
-| Betegnelse | Betydning i GW GUI |
+| Betegnelse | Betydning i Retro Media Lab |
 |---|---|
 | Kontrollør | Greaseweazle hardware interface forbundet over USB |
 | Kør | Den fysiske diskette drev knyttet til controlleren |

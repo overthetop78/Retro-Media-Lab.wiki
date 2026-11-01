@@ -1,8 +1,8 @@
-[🌐 Languages / Langues](https://github.com/overthetop78/GW-GUI/wiki/Home)
+[🌐 Languages / Langues](https://github.com/overthetop78/Retro-Media-Lab/wiki/Home)
 
-# GW GUI Kullanıcı Kılavuzu
+# Retro Media Lab Kullanıcı Kılavuzu
 
-GW GUI Okumak, yazmak, dönüştürmek, denetlemek ve floppy-disk görüntüleri taklit etmek için bir Windows uygulamasıdır. Kontrol edebilir Greaseweazle Donanım, iç motoru aracılığıyla disk görüntü dosyaları ile çalışır ve emated-makine konfigürasyonları çalıştırın.
+Retro Media Lab Okumak, yazmak, dönüştürmek, denetlemek ve floppy-disk görüntüleri taklit etmek için bir Windows uygulamasıdır. Kontrol edebilir Greaseweazle Donanım, iç motoru aracılığıyla disk görüntü dosyaları ile çalışır ve emated-makine konfigürasyonları çalıştırın.
 
 Bu kılavuz, uygulamanın mevcut sürümünde gösterilen İngilizce arayüzü açıklar. Baskılanabilir kullanıcı kılavuzunun kaynağı olarak yazılır: ekran görüntüleri kontrolleri gösterirken, çevreleyen metin neyi seçeceğini, neden seçmeyi ve sonucu nasıl doğrulamayı önerir.
 
@@ -10,7 +10,7 @@ Bu kılavuz, uygulamanın mevcut sürümünde gösterilen İngilizce arayüzü a
 
 ### Bu kılavuzu nasıl kullanılır
 
-Eğer bu ilk kez kullanımınız GW GUITamam, tamam [Başlanmaya başladı](#getting-started)Sonra takip et [Bir disk okuma](#reading-a-disk). Uygulama zaten yapılandırılmışsa, gerçekleştirmek istediğiniz operasyon için doğrudan bölüme gidin. Seçeneklerin bölümleri, bir prosedür bir sürücü, motor, profil veya emated-makine ayarını değiştirmenizi istediğinizde referans olarak hizmet eder.
+Eğer bu ilk kez kullanımınız Retro Media LabTamam, tamam [Başlanmaya başladı](#getting-started)Sonra takip et [Bir disk okuma](#reading-a-disk). Uygulama zaten yapılandırılmışsa, gerçekleştirmek istediğiniz operasyon için doğrudan bölüme gidin. Seçeneklerin bölümleri, bir prosedür bir sürücü, motor, profil veya emated-makine ayarını değiştirmenizi istediğinizde referans olarak hizmet eder.
 
 Interface isimleri gösterilir **cesur cesur cesur cesur** Dosya isimleri, yollar, komutlar ve gerçek değerler olarak gösterilir `code`Notlar normal davranışları açıklar; bir disk, kontrolör veya depolama yapılandırmasını değiştirebilecek işlemleri tanımlar.
 
@@ -40,7 +40,7 @@ Interface isimleri gösterilir **cesur cesur cesur cesur** Dosya isimleri, yolla
 
 ## İş akışını anlamak
 
-GW GUI Görüntü-file operasyonlarının fiziksel-disk işlemleri:
+Retro Media Lab Görüntü-file operasyonlarının fiziksel-disk işlemleri:
 
 | Goal | Giriş giriş | Çıktı Çıktı Çıktı | Önerilen sayfa |
 |---|---|---|---|
@@ -63,7 +63,7 @@ Koruma için, önce bir ham yakalama yapın ve bir usta olarak değişmesini sa�
 - yapılandırılmış bir yol için `gw.exe` Ne zaman kullanırken Greaseweazle Host Tools Motor.
 - Yasal olarak elde edildi ROM Bir emated makine onları gerektirdiğinde dosyalar.
 
-Uygulama, başlangıçta gerekli .NET runtime kontrol eder. Eğer eksikse, yüklemeyi takip edin, sonra yeniden başlayın GW GUI.
+Uygulama, başlangıçta gerekli .NET runtime kontrol eder. Eğer eksikse, yüklemeyi takip edin, sonra yeniden başlayın Retro Media Lab.
 
 ### Donanımı bağlamadan önce
 
@@ -75,11 +75,11 @@ Bir fiziksel-disk operasyonu çalıştırmadan önce aşağıdakileri kontrol ed
 4. Sürücü boyutunu ve yoğunluk diski eşleştirdiğini onaylayın.
 5. Mümkün olduğunda kaynak diskini yazın.
 
-GW GUI Yanlış taksileme, uygun olmayan güç veya mekanik olarak güvenli olmayan bir sürücü tarafından kaynaklanan zararları engelleyebilir. İlk önce gerçekleştirilmiş bir diskle yabancı donanım test edin.
+Retro Media Lab Yanlış taksileme, uygun olmayan güç veya mekanik olarak güvenli olmayan bir sürücü tarafından kaynaklanan zararları engelleyebilir. İlk önce gerçekleştirilmiş bir diskle yabancı donanım test edin.
 
 ### İlk başlangıç
 
-1. Open Open Open Open `gwgui.exe`.
+1. Open Open Open Open `retromedialab.exe`.
 2. Open Open Open Open **Seçenekleri**.
 3. İçinde In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In In **kontrolörler ve sürücüler** Kontrol için tarama ve sürücüyü yapılandırın.
 4. Verify veya yolu seçin `gw.exe`.
@@ -92,7 +92,7 @@ Bir çalışma kurulumu, örneğin bir sürücü numarası, büyüklüğü, yoğ
 
 ### Bir motor seçmek
 
-GW GUI Bazı operasyonlar için birden fazla uygulama ortaya çıkabilir. The The The The The The The The **Greaseweazle Host Tools** Motorlar, yapılandırılan çağrıyı çağıran motorlar `gw.exe`; iç GW GUI Motor uygulama içindeki işlemleri destekledi. Motor seçimi okuma, yazma, dönüşüm ve yazma için açık ve bağımsızdır. Disk ExplorerBir operasyon seçilmiş motor tarafından desteklenmezse, GW GUI Motorları otomatik olarak değiştirmek yerine bu durumu bildiriyor.
+Retro Media Lab Bazı operasyonlar için birden fazla uygulama ortaya çıkabilir. The The The The The The The The **Greaseweazle Host Tools** Motorlar, yapılandırılan çağrıyı çağıran motorlar `gw.exe`; iç Retro Media Lab Motor uygulama içindeki işlemleri destekledi. Motor seçimi okuma, yazma, dönüşüm ve yazma için açık ve bağımsızdır. Disk ExplorerBir operasyon seçilmiş motor tarafından desteklenmezse, Retro Media Lab Motorları otomatik olarak değiştirmek yerine bu durumu bildiriyor.
 
 ## Ana pencere
 
@@ -129,7 +129,7 @@ Durum çubuğunun sol tarafında aktif fiziksel sürücüyü tanımlar. Merkez, 
 
 Açıklayın **Read Oku** Bir görüntü olarak fiziksel bir floppy disk yakalamak için sekme.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-read-en.png" alt="Read sekmesi" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-read-en.png" alt="Read sekmesi" width="78%"></p>
 
 ### Temel prosedür
 
@@ -186,7 +186,7 @@ Tekrarlanan okursa, her bir ham yakalamayı ilki yazmak yerine korur. Farklılı
 
 Açıklayın **Write Write Write Write** Mevcut bir görüntüyü fiziksel bir diske yazmak için sekme.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-write-en.png" alt="Yaz" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-write-en.png" alt="Yaz" width="78%"></p>
 
 ### Temel prosedür
 
@@ -225,7 +225,7 @@ Eğer yazı tutarlı parçalarda başarısız olursa, disk durumunu kontrol edin
 
 The The The The The The The The **Dönüşüm Dönüşüm Dönüşümü** sekme bir kaynak görüntüyü bir veya birkaç hedef biçimine dönüştürür.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-conversion-en.png" alt="Dönüşüm sekmesi" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-conversion-en.png" alt="Dönüşüm sekmesi" width="78%"></p>
 
 ### Temel prosedür
 
@@ -263,7 +263,7 @@ Bir dönüşüm, varış formatına ait olan bilgi kaybı rapor ederken tamamlan
 
 The The The The The The The The **Görselleştirme** sekme, bir görüntünün yapısını ve veri dağıtımını gösterir.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-visualization-en.png" alt="Görselleştirme sekmesi" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-visualization-en.png" alt="Görselleştirme sekmesi" width="78%"></p>
 
 1. Click Click Click Click Click **Açık bir disk görüntüsü**.
 2. Keep Keep Keep Keep **Otomatik algılama** etkinleştirin veya makineyi ve formatı manuel olarak seçin.
@@ -292,7 +292,7 @@ Bağlantılı zoom ile başlayın, her iki tarafını da aynı boyutta karşıla
 
 The The The The The The The The **Disk Explorer** sekmesi disk görüntüleri bir dosya hiyerarşisi olarak destekledi.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-disk-explorer-en.png" alt="Disk Explorer sekmesi" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-disk-explorer-en.png" alt="Disk Explorer sekmesi" width="78%"></p>
 
 1. Mevcut bir görüntü açın veya bir disk okuyun.
 2. Keep Keep Keep Keep **Otomatik algılama** Bir makine veya format zorlamanız gerektiğinde etkinleştirin.
@@ -316,7 +316,7 @@ Disk Explorer Her ham pistin mükemmel bir şekilde kodlandığını ima etmez. 
 
 The The The The The The The The **Araçlar** sekme grupları Greaseweazle bakım işlemleri.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-tools-en.png" alt="Araçlar sekmesi" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-tools-en.png" alt="Araçlar sekmesi" width="78%"></p>
 
 Soldaki listeden bir komut seçin, parametrelerini gözden geçirin, sonra tıklayın **Execute** İmkansız veya donanım değiştirici komutları sadece seçilmiş kontrol ve sürücüyü doğrulamadan sonra kullanılmalıdır.
 
@@ -330,7 +330,7 @@ Bireysel tanı diyalogları tarif edilir [Donanım tanı ve bakım](#hardware-di
 
 The The The The The The The The **Emulation ** sekme listeleri kaydedilen konfigürasyonlar. Bir tane seçin ve tıklayın ** Open Open Open Open**Her çalışan makine kendi sekmesinde görünür.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-emulation-welcome-en.png" alt="Emulation welcome screen" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-emulation-welcome-en.png" alt="Emulation welcome screen" width="78%"></p>
 
 Create and edit makineleri in **Seçenekler > Emulation > Yapılar ** ve ** Seçenekler > Emulation > Amiga**.
 
@@ -338,7 +338,7 @@ Bir yapılandırma ortaya çıkarsa, önce Seçeneklerde bir tane oluşturun. Ku
 
 ### Run-makine kontrolleri
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-emulation-running-en.png" alt="Koşu emated makinesi" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-emulation-running-en.png" alt="Koşu emated makinesi" width="78%"></p>
 
 Koşu makineli araç çubuğu, güç, duraklama, sıfır, kurtarma-devlet, yük-devlet, yakalama ve görüntü kontrolleri sağlar. Ayrıca gösteriyor:
 
@@ -379,7 +379,7 @@ Open Open Open Open **Seçenekleri** Uygulamayı yapılandırmak için ana pence
 
 ### General General General General General General General General General General General General
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-general-en.png" alt="Genel seçenekler" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-general-en.png" alt="Genel seçenekler" width="72%"></p>
 
 The The The The The The The The **General General General General General General General General General General General General** sekme içerir:
 
@@ -395,7 +395,7 @@ Dosya adı herhangi bir dosya oluşturulmadan önce güncellemeleri gösterir. T
 
 ### Logs Logs
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-logs-en.png" alt="Log seçenekleri" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-logs-en.png" alt="Log seçenekleri" width="72%"></p>
 
 Logging her operasyon için bağımsız olarak yapılandırılabilir. Her kategori için, logları kurtarmak, maksimum bir dosya boyutunu belirlemek ve önceki logların korunması gerektiğine karar verin. Bir büyüklüğü `0` sınırsız anlamına gelir. **Açık klasör** Mevcut log dizisini açın.
 
@@ -403,7 +403,7 @@ Enable **Önceki logları tutun** Koruma ve teşhis işleri için çeşitli giri
 
 ### kontrolörler ve sürücüler
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-controllers-and-drives-en.png" alt="kontrolörler ve sürücüler" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-controllers-and-drives-en.png" alt="kontrolörler ve sürücüler" width="72%"></p>
 
 Bu sekmeyi kullanın:
 
@@ -433,15 +433,15 @@ Kaydetilen donanım ayarları, bir sürücü geçici olarak kapandığında kull
 
 ### Motorlar
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-engines-en.png" alt="Motor seçimi" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-engines-en.png" alt="Motor seçimi" width="72%"></p>
 
-Motoru okuma, yazma, dönüştürme ve yazma için bağımsız olarak seçin Disk Explorer. Seçilmiş motor kesinlikle kullanılır: talep edilen operasyonu yapamıyorsa, GW GUI Sessiz geçiş motorları yerine sınırlamayı rapor edin.
+Motoru okuma, yazma, dönüştürme ve yazma için bağımsız olarak seçin Disk Explorer. Seçilmiş motor kesinlikle kullanılır: talep edilen operasyonu yapamıyorsa, Retro Media Lab Sessiz geçiş motorları yerine sınırlamayı rapor edin.
 
 Bu bağımsızlık kasıtlıdır. Örneğin, fiziksel okumalar kullanabilir Greaseweazle Host Tools Görüntü dönüşümü ve keşif iç motoru kullanırken. Bir profilde veya proje notunda yedeklenebilirlik önemlidir.
 
 ### Profiller
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-profiles-en.png" alt="Profiller" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-profiles-en.png" alt="Profiller" width="72%"></p>
 
 Profiller okumak, yazmak ve dönüşüm işlemleri için yeniden kullanılabilir ayarlar. İlgili kategoriyi profillerini yönetmek için seçin. Seçilen bir profil ana-window durumunda ve işlem ekranlarında gösterilir.
 
@@ -453,7 +453,7 @@ The The The The The The The The **Emulation** Seçenekler genel depolama ayarlar
 
 ### Genel emulation klasörleri
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-general-en.png" alt="Genel emulation seçenekleri" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-general-en.png" alt="Genel emulation seçenekleri" width="72%"></p>
 
 Paylaşılan emulation depolama klasörü ve yakalamak ve kurtarmak için varsayılan klasörleri ayarlayın. **Açık klasör** File Explorer'daki paylaşılan yeri açar.
 
@@ -461,7 +461,7 @@ Limitleri tut ve ülkeleri ayrı klasörlerde kurtarın. Bir yakalama sıradan b
 
 ### Global kısayollar
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-shortcuts-en.png" alt="Emulation kısayolları" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-shortcuts-en.png" alt="Emulation kısayolları" width="72%"></p>
 
 Bir eylem veya anahtar atama için arayın veya kısayolları, geri yükleme varsayılanları ve açık çatışmaları ortadan kaldırır. Durum sütunu geçerli ve çatışma atamalarını tanımlar.
 
@@ -469,7 +469,7 @@ Bir kısayol değiştirmek için, eylemi bulmak, tıklayın **Assign **, ve iste
 
 ### Kurtarılan yapılandırmalar
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-configurations-en.png" alt="Saved Emulations" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-configurations-en.png" alt="Saved Emulations" width="72%"></p>
 
 Bu sayfa listeler makineleri kurtardı. Bunu düzenlemek için bir yapılandırma seçin **Amiga** sekme. Listeyi yenileyebilir veya seçilmiş yapılandırmayı silebilirsiniz.
 
@@ -481,7 +481,7 @@ Mevcut arayüz ayrıntılı sağlar Amiga konfigürasyon sayfaları. Aynı ayarl
 
 ### General General General General General General General General General General General General
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-general-en.png" alt="Amiga Genel ayarlar" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-general-en.png" alt="Amiga Genel ayarlar" width="72%"></p>
 
 seçin the Select the Amiga Model, yapılandırmayı kurtarın veya emülatör versiyonunu değiştirin ve zor diskler ve diğer medya için varsayılan klasörler tanımlayın. **Arama versiyonları** Resmi telif hakkı kaynağı sorgular.
 
@@ -489,7 +489,7 @@ Modeli ile başlayın çünkü daha sonraki sayfaları kısıtlar. Değiştirin,
 
 ### CPU
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-cpu-en.png" alt="Amiga CPU ayarlar" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-cpu-en.png" alt="Amiga CPU ayarlar" width="72%"></p>
 
 The The The The The The The The CPU Sayfa, makine modeli tarafından seçilen işlemciyi gösterir ve uyumlu hassas sağlar, FPU, ve hız seçenekleri. Seçilen modele uygulanmayan seçenekler devre dışı kalır.
 
@@ -502,7 +502,7 @@ Bir temel yapılandırma için, model-derived CPU ve orijinal hız. Sadece makin
 
 ### RAM
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-ram-en.png" alt="Amiga RAM ayarlar" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-ram-en.png" alt="Amiga RAM ayarlar" width="72%"></p>
 
 Configure Chip RAMSlow, RAMHızlı, RAMVe genişleme hafızasını destekledi. Uyumluluk mesajları seçilmiş makine için kısıtlamalar açıklar ve toplam yapılandırılmış hafıza altta gösterilir.
 
@@ -510,17 +510,17 @@ Configure Chip RAMSlow, RAMHızlı, RAMVe genişleme hafızasını destekledi. U
 
 ### ROM
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-rom-en.png" alt="Amiga ROM ayarlar" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-rom-en.png" alt="Amiga ROM ayarlar" width="72%"></p>
 
 Sistemi seçin Kickstart ROM, Seçmeli genişletilmiş genişletilmiş ROMVe ROM anahtar. tespit edilen -ROM Liste isimleri, revizyonları ve seçilen modelle uyumluluk gösterir. Bir tespit edilen ROM ve tıklayın **Use Use Use Use Use**, veya bir dosyaya manuel olarak göz atın.
 
-ROM dosyalar tarafından temin edilmez GW GUIROM'ları kullanmak yasal olarak izin verilir.
+ROM dosyalar tarafından temin edilmez Retro Media LabROM'ları kullanmak yasal olarak izin verilir.
 
 Tespit edilen liste bir dosya adından tahmin etmek için tercih edilir: rapor eder ROM Kimlik ve revizyon ve seçilen modelle uyumluluğu değerlendirin. **Uyumlu Uyumlu Uyumlu ** Normal seçimdir; ** Kısmen uyumlu ** Belirtildiğine göre, ROM boot olabilir ama tam olarak makineyle eşleşmez. ** Yenileme ** Yeniden yapılandırılabilir ROM yerler. ** Use Use Use Use Use** Seçilen tespit edilen atamaları düzenler ROM yapılandırmaya.
 
 ### Video Video Video
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-video-en.png" alt="Amiga Video ayarları" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-video-en.png" alt="Amiga Video ayarları" width="72%"></p>
 
 Video standardını yapılandırın, yön oranı, karar, çizgi modu, sınır ekleme, turner, renkli derinlik, çerçeve atlama, gamma ve flicker düzeltme. Ek cips ayarları, seçilen model tarafından desteklenen sayfayı daha da aşağıda bulunmaktadır.
 
@@ -541,7 +541,7 @@ Bir görüntüyü bir seferde değiştirin. Emülasyon penceresi boş veya karar
 
 ### Audio Audio Audio
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-audio-en.png" alt="Amiga Ses ayarları" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-audio-en.png" alt="Amiga Ses ayarları" width="72%"></p>
 
 Enable veya devre dışı ses, çıktı cihazı ve gecikmeyi seçin, sonra interpolasyon yapılandırın, Amiga filtreleme, filtre türü, stereo ayrılık, floppy-drive ses ve CD-audio hacmi.
 
@@ -549,7 +549,7 @@ Alt latency gecikmeyi azaltır, ancak yoğun bir bilgisayarda düşüşe neden o
 
 ### Depolama
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-storage-en.png" alt="Amiga depolama ayarları" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-storage-en.png" alt="Amiga depolama ayarları" width="72%"></p>
 
 Depolama sayfası cihazı tanımlayıcıları, türleri, modeller, ilişkili medyaları ve mevcut eylemleri listeler. Ekle, yapılandırın veya buradaki cihazları kaldırın. Floppy diskler ve CDler doğrudan çalışan bir makineden alınabilir veya değiştirebilir.
 
@@ -557,7 +557,7 @@ The The The The The The The The **aygıt tanımlayıcısı ** Emated sistem ciha
 
 ### Klavye
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-keyboard-en.png" alt="Amiga klavye ayarları" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-keyboard-en.png" alt="Amiga klavye ayarları" width="72%"></p>
 
 Arama Arama Amiga Anahtarlar ve ev sahibi atamalar, yeni anahtarlar atamalar, geri yükleme varsayılanleri veya açık çatışmaları. Durum sütunu her atamanın geçerli olup olmadığını bildiriyor.
 
@@ -565,7 +565,7 @@ Sol sütunu emated Amiga Anahtar; **Association Association Association** Ev sah
 
 ### Mouse
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-mouse-en.png" alt="Amiga fare ayarları" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-mouse-en.png" alt="Amiga fare ayarları" width="72%"></p>
 
 Fiziksel fare hızını ayarlayın, hangi analog çubuğun fareyi kontrol ettiğini seçin, analog ölü bölgeyi ve hızını ayarlar ve fare-action haritalarını yapılandırın. Gerekli olduğunda varsayılan veya net haritalama çatışmalarını geri yükleyin.
 
@@ -573,7 +573,7 @@ Bir kontrolör noktası sürüklerse ölü bölgeyi artırın. Her iki çubuğun
 
 ### Controllers
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-controllers-en.png" alt="Amiga kontrolör ayarları" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-controllers-en.png" alt="Amiga kontrolör ayarları" width="72%"></p>
 
 Bağlantılı kontrolörler, cihazları ve kontrol türlerini tespit etmek için tayin eder Amiga limanlar ve yapılandırma kontrol haritaları ve turbo-fire ayarları. Mevcut seçimler tespit edilen donanıma ve seçilmiş makineye bağlıdır.
 
@@ -585,15 +585,15 @@ Bu diyaloglar açılır **Araçlar ** sekme. Her dialog, üretilenleri gösterir
 
 ### Controller bilgi
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-controller-information-en.png" alt="Controller bilgi" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-controller-information-en.png" alt="Controller bilgi" width="62%"></p>
 
 Seçilen kontrolör tarafından bildirilen görüntüler. Genişletilmiş Genişleme **Raw çıktı** Tam komut cevabına ihtiyacınız olduğunda.
 
-Bunu ilk tanı emri olarak kullanın. Başarılı bir cevap, doğruları doğruluyor GW GUI yapılandırılmış Host Toolsları kapatılabilir ve seçilen cihazla iletişim kurabilir. Bir güncelleme yapmadan önce bilgisayar ve donanım bilgilerini kayıt edin.
+Bunu ilk tanı emri olarak kullanın. Başarılı bir cevap, doğruları doğruluyor Retro Media Lab yapılandırılmış Host Toolsları kapatılabilir ve seçilen cihazla iletişim kurabilir. Bir güncelleme yapmadan önce bilgisayar ve donanım bilgilerini kayıt edin.
 
 ### USB bant genişliği
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-usb-bandwidth-en.png" alt="USB bant genişliği" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-usb-bandwidth-en.png" alt="USB bant genişliği" width="62%"></p>
 
 Mevcut ölçümler USB İletişim bant genişliği. istikrarsız transferleri veya uygun olmayan bir şekilde teşhis etmek için kullanın USB bağlantı.
 
@@ -601,7 +601,7 @@ Testten önce kontrolör kullanarak diğer yazılımları kapatın. Ölçümü d
 
 ### Drive hız
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-drive-speed-en.png" alt="Drive hız" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-drive-speed-en.png" alt="Drive hız" width="62%"></p>
 
 Sürücü rotasyon hızını ölçer. Daha fazla temsilci sonuca ihtiyacınız olduğunda ölçüm sayısını artırın.
 
@@ -609,7 +609,7 @@ Tek bir ölçüm hızlı bir kontroldür; birkaç ölçüm hızın stabil olup o
 
 ### Seek kafa
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-seek-head-en.png" alt="Seek kafa" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-seek-head-en.png" alt="Seek kafa" width="62%"></p>
 
 Sürücü kafasını seçilmiş bir silindire taşır. **Aşırı silindirlere izin verin ** Normalde sınırlı pozisyonları sınırlandırır ve ** Motor aktif olarak tutun** Operasyon sırasında çalışan motordan ayrılır. Yalnızca donanım prosedürü açıkça onları gerektirdiğinde aşırı pozisyonları kullanın.
 
@@ -617,7 +617,7 @@ Normal arama, bir tanıdan önce baş hareketini veya konumlandırmayı doğrula
 
 ### Ağlama tanı teşhis
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-drive-alignment-en.png" alt="Ağlama tanı teşhis" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-drive-alignment-en.png" alt="Ağlama tanı teşhis" width="62%"></p>
 
 Runs tekrar sürüş-ment analizi için okur. İzleme seçimi, devrim ve sayıları, kodlama formatı, ham flux, indeks, hız, PLL, yoğunluk-pin, sert-sector, TG43, ve ters-data seçenekleri. Uygun referans medya ve donanım bilgisi gerektirir.
 
@@ -625,7 +625,7 @@ Bilinen bir referans diski ve en küçük overrides seti ile başlayın. **Yaşl
 
 ### Donanım pimleri
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-hardware-pins-en.png" alt="Donanım pimleri" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-hardware-pins-en.png" alt="Donanım pimleri" width="62%"></p>
 
 Destekleyici bir kontrol pimini okuyun veya değiştirir. pin seçin, etkinleştirin **Değişim pin ** Sadece bir değer yazarken ve seçin ** Yüksek seviye** Amaçlı donanım işlemi gerektiğinde.
 
@@ -633,7 +633,7 @@ With With With With With With With With With With With With With With With With 
 
 ### Sıfır kontrolör
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-reset-controller-en.png" alt="Sıfır kontrolör" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-reset-controller-en.png" alt="Sıfır kontrolör" width="62%"></p>
 
 Tamamlayın Greaseweazle kontrolör. Kontrolör tespit edildiğinde bunu kullanın, ancak artık normal olarak yanıt vermez.
 
@@ -641,7 +641,7 @@ Yeniden tanımlamadan önce bitirmek için herhangi bir aktif disk operasyonu be
 
 ### Gecikmeler
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-delays-en.png" alt="Controller gecikme gecikme gecikmeleri" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-delays-en.png" alt="Controller gecikme gecikme gecikmeleri" width="62%"></p>
 
 Seçme, baş adım, yerleşme, motor, otomatik deseleksiyon, zamanlaması ve indeks maske gecikmeleri dahil olmak üzere kontrolör zamanlama değerlerini okuyun. Enable sadece değiştirme niyetinde olduğunuz değerler.
 
@@ -649,7 +649,7 @@ Kontrolsüz alanlar, ilgili kontrolör değerini değişmeden bırakır. Düzenl
 
 ### Şirketware
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-firmware-en.png" alt="Firmware update update update" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-firmware-en.png" alt="Firmware update update update" width="62%"></p>
 
 Updates kontrolörü. **Update bootloader** Açıkça riskli olarak işaretlenir ve resmi bilgisayar prosedürü gerektirdiği sürece devre dışı kalmalıdır. Bir güncelleme sırasında kontrolörü kapatmayın.
 
@@ -659,7 +659,7 @@ Güncellemeden önce, bağlantılı kontrolörü onaylayın **Controller bilgi**
 
 Operasyon tarihini operasyon tarafından kaydedilen logları incelemek için açın.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/operation-history-en.png" alt="Tarih" width="68%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/operation-history-en.png" alt="Tarih" width="68%"></p>
 
 İçeriğini görüntülemek için solda bir log seçin. **İhracat İhracatı** Tanık veya destek için bir kopyasını kurtarır. Yollar ve komut hatları kişisel klasör isimleri içerebilir, bu yüzden onları paylaşmadan önce ihraç edilen loglar.
 
@@ -673,7 +673,7 @@ Yararlı bir teşhis kaydı, üretilen komut, zamantamps, motor çıktısını v
 
 ## Uygulama verileri ve portatif kullanım
 
-GW GUI Kullanıcı verileri başvuru binerlerinden ayrı tutar. Seçilen paket ve moda bağlı olarak, ayarlar, loglar, indirilen araçlar, emülatör bileşenleri, yakalamalar, devletler ve makine yapılandırmaları uygulamada da depolanır. `Data` Rehber veya yapılandırılmış kullanıcı konumlarında.
+Retro Media Lab Kullanıcı verileri başvuru binerlerinden ayrı tutar. Seçilen paket ve moda bağlı olarak, ayarlar, loglar, indirilen araçlar, emülatör bileşenleri, yakalamalar, devletler ve makine yapılandırmaları uygulamada da depolanır. `Data` Rehber veya yapılandırılmış kullanıcı konumlarında.
 
 Bir portatif yükleme değiştirme veya taşımadan önce, tüm uygulama klasörü birlikte tut ve geri dön `Data` klasörü. Bireysel dosyaları hareket etmeyin `lib`Çünkü uygulama kendi ve üçüncü taraf kütüphanelerini bu yapıdan çözer.
 
@@ -762,7 +762,7 @@ Donanım değişen bir araçtan önce:
 4. Kontrol durumunu onaylayın ve konfigürasyonu kontrol edin.
 5. Run Run Run **Controller bilgi** Eğer tespit başarılı olursa ancak komutlar başarısız olur.
 
-Hala görünmüyorsa, başka bir doğrudan deneyin USB port ve kablo, sonra yeniden kullanılabilir. Yeni tespit edilmiş bir seri cihazı için Windows Device Manager'ı kontrol edin. Windows'a görünür bir kontrol cihazı, ancak mevcut değil GW GUI Genellikle yoğun bir limana, sabit yapılandırmaya veya Host Tools problemine işaret eder; Windows puanlarından olmayan bir kontrol USBgüç, sürücü veya donanım.
+Hala görünmüyorsa, başka bir doğrudan deneyin USB port ve kablo, sonra yeniden kullanılabilir. Yeni tespit edilmiş bir seri cihazı için Windows Device Manager'ı kontrol edin. Windows'a görünür bir kontrol cihazı, ancak mevcut değil Retro Media Lab Genellikle yoğun bir limana, sabit yapılandırmaya veya Host Tools problemine işaret eder; Windows puanlarından olmayan bir kontrol USBgüç, sürücü veya donanım.
 
 ### `gw.exe` bulunamadı
 
@@ -772,7 +772,7 @@ Onu seçtikten sonra, koşmak **Controller bilgi**. Donanımla iletişim kurmada
 
 ### Bir operasyon yanlış motoru kullanır
 
-Open Open Open Open **Seçenekler > Motorlar** Ve motoru bu tam operasyona atanan kontrol edin. GW GUI Sessizce diğer motora geri düşmez.
+Open Open Open Open **Seçenekler > Motorlar** Ve motoru bu tam operasyona atanan kontrol edin. Retro Media Lab Sessizce diğer motora geri düşmez.
 
 Motor ayarları ayrıdır: dönüşüm motorunu değiştirmek okuma, yazma veya yazmaz veya Disk Explorerseçeneği tasarruf ettikten sonra başarısız işlemi yeniden açın ve konsolda üretilen komutu onaylayın.
 
@@ -815,7 +815,7 @@ Okumayı yeni bir dosya adına tekrarlayın, uygun olan devrimleri arttırır ve
 
 ## Parlak
 
-| Term Term Term Term | Anlam içinde GW GUI |
+| Term Term Term Term | Anlam içinde Retro Media Lab |
 |---|---|
 | Controller | The The The The The The The The Greaseweazle Donanım arayüzü birbirine bağlı USB |
 | Drive Drive Drive | Kontrolücüye bağlı fiziksel floppy sürücü |

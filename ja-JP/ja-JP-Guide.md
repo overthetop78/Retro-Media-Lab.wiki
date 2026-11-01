@@ -1,8 +1,8 @@
-[🌐 Languages / Langues](https://github.com/overthetop78/GW-GUI/wiki/Home)
+[🌐 Languages / Langues](https://github.com/overthetop78/Retro-Media-Lab/wiki/Home)
 
-# GW GUI ユーザーガイド
+# Retro Media Lab ユーザーガイド
 
-GW GUI floppy-disk 画像を読み込み、書き込み、変換、検査、および乳化するための Windows アプリケーションです。 それは制御できます Greaseweazle ハードウェアは、内部エンジンを介してディスクイメージファイルと連携し、保存されたエミュレートマシン構成を実行します。
+Retro Media Lab floppy-disk 画像を読み込み、書き込み、変換、検査、および乳化するための Windows アプリケーションです。 それは制御できます Greaseweazle ハードウェアは、内部エンジンを介してディスクイメージファイルと連携し、保存されたエミュレートマシン構成を実行します。
 
 このガイドでは、現在のバージョンのアプリケーションで示されている英語インターフェイスについて説明します。 印刷可能なユーザーマニュアルのソースとして書かれています:スクリーンショットは、コントロールを説明します, 周囲のテキストは、選択するものを説明しながら, 理由, 結果を確認する方法.
 
@@ -10,7 +10,7 @@ GW GUI floppy-disk 画像を読み込み、書き込み、変換、検査、お�
 
 ### このガイドの使い方
 
-初めてご利用の場合 GW GUI, 完了 [はじめる](#getting-started)[ディスクの読み込み](#reading-a-disk). アプリケーションが既に設定されている場合は、実行したい操作の章に直接移動します。 オプションの章は、手順がドライブ、エンジン、プロファイル、またはエミュレートされたマシンの設定を変更するかどうかを尋ねるときに参照として機能します。
+初めてご利用の場合 Retro Media Lab, 完了 [はじめる](#getting-started)[ディスクの読み込み](#reading-a-disk). アプリケーションが既に設定されている場合は、実行したい操作の章に直接移動します。 オプションの章は、手順がドライブ、エンジン、プロファイル、またはエミュレートされたマシンの設定を変更するかどうかを尋ねるときに参照として機能します。
 
 インターフェイス名が表示されます。 **ログイン**. ファイル名、パス、コマンド、およびリテラル値が示す `code`. ノートは正常な行動を記述します;警告はディスク、コントローラー、または保存された構成を変えるかもしれない操作を識別します。
 
@@ -40,7 +40,7 @@ GW GUI floppy-disk 画像を読み込み、書き込み、変換、検査、お�
 
 ## ワークフローを理解する
 
-GW GUI 物理的なディスク操作をイメージファイル操作から分離します。
+Retro Media Lab 物理的なディスク操作をイメージファイル操作から分離します。
 
 | ゴール | パスワード | ソリューション | おすすめページ |
 |---|---|---|---|
@@ -63,7 +63,7 @@ GW GUI 物理的なディスク操作をイメージファイル操作から分�
 - 設定されたパス `gw.exe` 使用時 Greaseweazle Host Tools エンジン。
 - 法的取得 ROM エミュレートされた機械がそれらを必要とするときファイル。
 
-アプリケーションは、起動時に必要な .NET のランタイムを確認します。 それが欠落している場合, インストールプロンプトに従ってください, その後、再起動します GW GUI.
+アプリケーションは、起動時に必要な .NET のランタイムを確認します。 それが欠落している場合, インストールプロンプトに従ってください, その後、再起動します Retro Media Lab.
 
 ### ハードウェアを接続する前に
 
@@ -75,11 +75,11 @@ GW GUI 物理的なディスク操作をイメージファイル操作から分�
 4. ドライブサイズと密度がディスクにマッチすることを確認します。
 5. 可能であれば、ソースディスクを書き込み保護します。
 
-GW GUI 不適切なケーブル配線、不適切な電力、または機械的に安全なドライブによる損傷を防ぐことはできません。 最初に拡張可能なディスクが付いているunfamiliarのハードウェアをテストして下さい。
+Retro Media Lab 不適切なケーブル配線、不適切な電力、または機械的に安全なドライブによる損傷を防ぐことはできません。 最初に拡張可能なディスクが付いているunfamiliarのハードウェアをテストして下さい。
 
 ### 初回起動
 
-1. オープン `gwgui.exe`.
+1. オープン `retromedialab.exe`.
 2. オープン **オプション**.
 3. インスタグラム **コントローラーおよびドライブ**、コントローラーのためにスキャンし、ドライブを構成して下さい。
 4. パスを検証または選択する `gw.exe`.
@@ -92,7 +92,7 @@ GW GUI 不適切なケーブル配線、不適切な電力、または機械的�
 
 ### エンジンを選ぶ
 
-GW GUI いくつかの操作で複数の実装を調べることができます。 ふりがな **Greaseweazle Host Tools** エンジンは構成されたを呼びます `gw.exe`;内部 GW GUI エンジンは、アプリケーション内のサポートされた操作を処理します。 エンジンの選択は読書、執筆、転換および独立したexplicitであり、 Disk Explorer. 選択したエンジンで動作がサポートされていない場合、 GW GUI エンジンを自動変更するのではなく、その条件を報告します。
+Retro Media Lab いくつかの操作で複数の実装を調べることができます。 ふりがな **Greaseweazle Host Tools** エンジンは構成されたを呼びます `gw.exe`;内部 Retro Media Lab エンジンは、アプリケーション内のサポートされた操作を処理します。 エンジンの選択は読書、執筆、転換および独立したexplicitであり、 Disk Explorer. 選択したエンジンで動作がサポートされていない場合、 Retro Media Lab エンジンを自動変更するのではなく、その条件を報告します。
 
 ## メインウィンドウ
 
@@ -129,7 +129,7 @@ GW GUI いくつかの操作で複数の実装を調べることができます�
 
 開く **採用情報** 物理的なフロッピー ディスクをイメージとして捕獲するタブ。
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-read-en.png" alt="タブを読む" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-read-en.png" alt="タブを読む" width="78%"></p>
 
 ### 基本手順
 
@@ -186,7 +186,7 @@ GW GUI いくつかの操作で複数の実装を調べることができます�
 
 開く **ログイン** 既存のイメージを物理的なフロッピー ディスクに書き込むタブ。
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-write-en.png" alt="タブを書く" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-write-en.png" alt="タブを書く" width="78%"></p>
 
 ### 基本手順
 
@@ -225,7 +225,7 @@ GW GUI いくつかの操作で複数の実装を調べることができます�
 
 ザ・オブ・ザ・ **コンバージョン** タブは、ソースイメージを1つまたは複数の宛先形式に変換します。
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-conversion-en.png" alt="変換タブ" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-conversion-en.png" alt="変換タブ" width="78%"></p>
 
 ### 基本手順
 
@@ -263,7 +263,7 @@ GW GUI いくつかの操作で複数の実装を調べることができます�
 
 ザ・オブ・ザ・ **可視化** タブは画像の構造とデータ分布を表示します。
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-visualization-en.png" alt="可視化タブ" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-visualization-en.png" alt="可視化タブ" width="78%"></p>
 
 1. クリック **ディスクイメージを開く**.
 2. お問い合わせ **自動検出** 有効、または手動で機械およびフォーマットを選ぶか。
@@ -292,7 +292,7 @@ GW GUI いくつかの操作で複数の実装を調べることができます�
 
 ザ・オブ・ザ・ **Disk Explorer** タブは、サポートされているディスクイメージをファイル階層として参照します。
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-disk-explorer-en.png" alt="Disk Explorer タブ" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-disk-explorer-en.png" alt="Disk Explorer タブ" width="78%"></p>
 
 1. 既存のイメージを開くか、ディスクを読み込みます。
 2. お問い合わせ **自動検出** 機械やフォーマットを強制する必要がある場合は有効です。
@@ -316,7 +316,7 @@ Disk Explorer すべての生のトラックが完全に解読されたことを
 
 ザ・オブ・ザ・ **ツール** タブグループ Greaseweazle メンテナンス業務
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-tools-en.png" alt="ツールタブ" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-tools-en.png" alt="ツールタブ" width="78%"></p>
 
 左のリストからコマンドを選択し、そのパラメータを確認します。 **実行する**. 破壊的またはハードウェア変更コマンドは、選択したコントローラーとドライブを確認した後にのみ使用する必要があります。
 
@@ -330,7 +330,7 @@ Disk Explorer すべての生のトラックが完全に解読されたことを
 
 ザ・オブ・ザ・ **エミュレーション ** タブリスト保存された構成。 1 つを選択し、クリック ** オープン**. 各連続した機械は自身のタブで現れます。
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-emulation-welcome-en.png" alt="エミュレーション歓迎画面" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-emulation-welcome-en.png" alt="エミュレーション歓迎画面" width="78%"></p>
 
 マシンの作成と編集 **オプション > エミュレーション > 構成 ** そして、 ** オプション > エミュレーション > Amiga**.
 
@@ -338,7 +338,7 @@ Disk Explorer すべての生のトラックが完全に解読されたことを
 
 ### 連続機械制御
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-emulation-running-en.png" alt="ランニングエミュレートマシン" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-emulation-running-en.png" alt="ランニングエミュレートマシン" width="78%"></p>
 
 実行中の機械のツールバーは、電力、一時停止、リセット、保存状態、負荷状態、キャプチャ、および表示制御を提供します。 それはまた示します:
 
@@ -379,7 +379,7 @@ Disk Explorer すべての生のトラックが完全に解読されたことを
 
 ### インフォメーション
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-general-en.png" alt="一般的なオプション" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-general-en.png" alt="一般的なオプション" width="72%"></p>
 
 ザ・オブ・ザ・ **インフォメーション** タブに含まれるもの:
 
@@ -395,7 +395,7 @@ Disk Explorer すべての生のトラックが完全に解読されたことを
 
 ### ログイン
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-logs-en.png" alt="ログオプション" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-logs-en.png" alt="ログオプション" width="72%"></p>
 
 ログは、各操作ごとに独立して設定できます。 すべてのカテゴリで、ログを保存するかどうかを選択し、ファイルサイズを最大に設定し、以前のログが保持されるかどうかを決定します。 サイズ `0` 無制限を意味します。 **フォルダを開く** 現在のログディレクトリを開きます。
 
@@ -403,7 +403,7 @@ Disk Explorer すべての生のトラックが完全に解読されたことを
 
 ### コントローラーおよびドライブ
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-controllers-and-drives-en.png" alt="コントローラーおよびドライブ" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-controllers-and-drives-en.png" alt="コントローラーおよびドライブ" width="72%"></p>
 
 このタブを使用して:
 
@@ -433,15 +433,15 @@ Disk Explorer すべての生のトラックが完全に解読されたことを
 
 ### エンジン
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-engines-en.png" alt="エンジン選定" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-engines-en.png" alt="エンジン選定" width="72%"></p>
 
-読み取り、書き込み、変換、および Disk Explorer. 選択されたエンジンは厳しく使用されます:要求された操作を実行しなかったら、 GW GUI サイレントスイッチエンジンの代わりに制限を報告します。
+読み取り、書き込み、変換、および Disk Explorer. 選択されたエンジンは厳しく使用されます:要求された操作を実行しなかったら、 Retro Media Lab サイレントスイッチエンジンの代わりに制限を報告します。
 
 この独立性は意図的です。 たとえば、物理的な読み込みは、 Greaseweazle Host Tools 画像変換と探査は内部エンジンを使用します。 再現性が重要である場合、プロファイルまたはプロジェクトノートでエンジンの選択を録音します。
 
 ### プロフィール
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-profiles-en.png" alt="プロフィール" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-profiles-en.png" alt="プロフィール" width="72%"></p>
 
 プロファイルは、読み取り、書き込み、変換操作のための再利用可能な設定を保存します。 プロファイルを管理するために関連するカテゴリを選択します。 選択されたプロファイルは、メインウィンドウの状態バーと操作画面に表示されます。
 
@@ -453,7 +453,7 @@ Disk Explorer すべての生のトラックが完全に解読されたことを
 
 ### 一般的なエミュレーションフォルダ
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-general-en.png" alt="一般的なエミュレーションオプション" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-general-en.png" alt="一般的なエミュレーションオプション" width="72%"></p>
 
 共有エミュレーションストレージフォルダと、キャプチャと保存状態のデフォルトフォルダを設定します。 **フォルダを開く** ファイルエクスプローラーの共有場所を開きます。
 
@@ -461,7 +461,7 @@ Disk Explorer すべての生のトラックが完全に解読されたことを
 
 ### グローバルショートカット
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-shortcuts-en.png" alt="エミュレーションショートカット" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-shortcuts-en.png" alt="エミュレーションショートカット" width="72%"></p>
 
 アクションやキーの割り当て、ショートカットを割り当てたり削除したり、デフォルトを復元したり、競合をクリアしたりします。 ステータス列は、有効で競合する割り当てを識別します。
 
@@ -469,7 +469,7 @@ Disk Explorer すべての生のトラックが完全に解読されたことを
 
 ### 保存された構成
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-configurations-en.png" alt="保存されたエミュレーションの設定" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-configurations-en.png" alt="保存されたエミュレーションの設定" width="72%"></p>
 
 このページでは、保存されたマシンを一覧表示しています。 設定を選択して編集します。 **Amiga** タブ。 リストを更新するか、選択した設定を削除できます。
 
@@ -481,7 +481,7 @@ Disk Explorer すべての生のトラックが完全に解読されたことを
 
 ### インフォメーション
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-general-en.png" alt="Amiga 一般的な設定" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-general-en.png" alt="Amiga 一般的な設定" width="72%"></p>
 
 選択する Amiga モデル, 設定を保存します。, エミュレータバージョンをインストールまたは置き換えます, ハードディスクや他のメディアのデフォルトのフォルダを定義します. **バージョン検索** 公式エミュレータバージョンのソースを問い合わせます。
 
@@ -489,7 +489,7 @@ Disk Explorer すべての生のトラックが完全に解読されたことを
 
 ### CPU
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-cpu-en.png" alt="Amiga CPU アクセス" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-cpu-en.png" alt="Amiga CPU アクセス" width="72%"></p>
 
 ザ・オブ・ザ・ CPU ページは機械モデルによって選ぶプロセッサを示し、多用性がある精密を提供します、 FPU、および速度の選択。 選択したモデルに適用されないオプションは無効です。
 
@@ -502,7 +502,7 @@ Disk Explorer すべての生のトラックが完全に解読されたことを
 
 ### RAM
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-ram-en.png" alt="Amiga RAM アクセス" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-ram-en.png" alt="Amiga RAM アクセス" width="72%"></p>
 
 チップの設定 RAM, スロー RAM, 速い RAM拡張メモリをサポート 互換性メッセージは、選択したマシンの制限を記述し、設定されたメモリの合計が下部に表示されます。
 
@@ -510,17 +510,17 @@ Disk Explorer すべての生のトラックが完全に解読されたことを
 
 ### ROM
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-rom-en.png" alt="Amiga ROM アクセス" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-rom-en.png" alt="Amiga ROM アクセス" width="72%"></p>
 
 システムを選択 Kickstart ROM、任意延長 ROMと ROM キー。 検出された-ROM リストは、選択したモデルと名前、リビジョン、互換性を表示します。 検出された選択 ROM クリックして **使用条件** 手動でファイルを参照するか
 
-ROM ファイルが供給されていない GW GUI. 使用する法律で許可されているROMを使用してください。
+ROM ファイルが供給されていない Retro Media Lab. 使用する法律で許可されているROMを使用してください。
 
 検出されたリストはファイル名から推測する方が好ましい:それは報告します ROM アイデンティティとリビジョン、選択したモデルとの互換性の評価。 **対応可 ** 正常な選択です; ** 部分的に互換性がある ** は、 ROM 起動するが、正確に機械に一致しないかもしれない。 ** リフレッシュ ** 構成されたrescans ROM 場所。 ** 使用条件** 選択した検出を割り当てる ROM 設定へ。
 
 ### ビデオ
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-video-en.png" alt="Amiga ビデオ設定" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-video-en.png" alt="Amiga ビデオ設定" width="72%"></p>
 
 ビデオ標準、アスペクト比、解像度、ラインモード、ボーダークロッピング、レンダー、カラーディフュージョン、フレームスキッピング、ガンマ、フリッカー固定を設定します。 選択したモデルでサポートされている場合は、チップセットの設定をさらに下回すことができます。
 
@@ -541,7 +541,7 @@ ROM ファイルが供給されていない GW GUI. 使用する法律で許可�
 
 ### オーディオ
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-audio-en.png" alt="Amiga オーディオ設定" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-audio-en.png" alt="Amiga オーディオ設定" width="72%"></p>
 
 オーディオを有効にまたは無効にし、出力デバイスとレイテンシを選択し、インターポレーションを設定し、 Amiga フィルタリング、フィルタタイプ、ステレオ分離、フロッピードライブ音、CD-audioボリューム。
 
@@ -549,7 +549,7 @@ ROM ファイルが供給されていない GW GUI. 使用する法律で許可�
 
 ### ストレージ
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-storage-en.png" alt="Amiga ストレージ設定" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-storage-en.png" alt="Amiga ストレージ設定" width="72%"></p>
 
 ストレージページは、デバイス識別子、タイプ、モデル、関連メディア、および利用可能なアクションをリストします。 デバイスの追加、設定、削除 フロッピーディスクとCDは、ランニングマシンから直接インサートまたは交換できます。
 
@@ -557,7 +557,7 @@ ROM ファイルが供給されていない GW GUI. 使用する法律で許可�
 
 ### キーボード
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-keyboard-en.png" alt="Amiga キーボードの設定" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-keyboard-en.png" alt="Amiga キーボードの設定" width="72%"></p>
 
 インフォメーション Amiga キーとホストの割り当て、新しいキーを割り当て、マッピングを削除したり、デフォルトを復元したり、競合をクリアしたりします。 各割り当てが有効かどうかのステータス列レポート。
 
@@ -565,7 +565,7 @@ ROM ファイルが供給されていない GW GUI. 使用する法律で許可�
 
 ### マウス
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-mouse-en.png" alt="Amiga マウスの設定" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-mouse-en.png" alt="Amiga マウスの設定" width="72%"></p>
 
 物理的なマウス速度を設定し、アナログスティックがマウスを制御し、アナログデッドゾーンと速度を調整し、マウスアクションマッピングの設定を選択します。 必要に応じてデフォルトまたは明確なマッピングの競合を復元します。
 
@@ -573,7 +573,7 @@ ROM ファイルが供給されていない GW GUI. 使用する法律で許可�
 
 ### コントローラー
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-controllers-en.png" alt="Amiga コントローラーの設定" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-controllers-en.png" alt="Amiga コントローラーの設定" width="72%"></p>
 
 接続されたコントローラーを検出し、デバイスを割り当て、コントローラーのタイプを割り当てます Amiga ポート、コント ローラーのマッピングとターボファイアの設定を設定します。 利用可能な選択肢は、検出されたハードウェアと選択したマシンによって異なります。
 
@@ -585,15 +585,15 @@ ROM ファイルが供給されていない GW GUI. 使用する法律で許可�
 
 ### コントローラ情報
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-controller-information-en.png" alt="コントローラ情報" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-controller-information-en.png" alt="コントローラ情報" width="62%"></p>
 
 選択したコントローラーで報告された情報を表示します。 プロモーション **未加工出力** 完全なコマンド応答が必要な場合。
 
-最初の診断コマンドとして使用します。 成功した応答は、その GW GUI 設定されたホストツールが実行可能で、選択したデバイスと通信を開始できます。 ファームウェアやハードウェア情報を記録し、アップデートを実行します。
+最初の診断コマンドとして使用します。 成功した応答は、その Retro Media Lab 設定されたホストツールが実行可能で、選択したデバイスと通信を開始できます。 ファームウェアやハードウェア情報を記録し、アップデートを実行します。
 
 ### USB 帯域幅
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-usb-bandwidth-en.png" alt="USB 帯域幅" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-usb-bandwidth-en.png" alt="USB 帯域幅" width="62%"></p>
 
 利用可能な措置 USB 通信帯域幅。 不安定な転送や不適切な診断に使用します。 USB 接続。
 
@@ -601,7 +601,7 @@ ROM ファイルが供給されていない GW GUI. 使用する法律で許可�
 
 ### ドライブ速度
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-drive-speed-en.png" alt="ドライブ速度" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-drive-speed-en.png" alt="ドライブ速度" width="62%"></p>
 
 ドライブの回転速度を測定します。 より代表的な結果が必要な場合は、測定回数を増やします。
 
@@ -609,7 +609,7 @@ ROM ファイルが供給されていない GW GUI. 使用する法律で許可�
 
 ### シークヘッド
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-seek-head-en.png" alt="シークヘッド" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-seek-head-en.png" alt="シークヘッド" width="62%"></p>
 
 ドライブヘッドを選択したシリンダーに移動します。 **極端なシリンダーを許可して下さい ** 通常制限された位置を許可し、 ** モーターを活動的に保って下さい** 運転中のモーターを去ります。 ハードウェアの手順が明示的にそれらを必要とする場合にのみ、極端な位置を使用します。
 
@@ -617,7 +617,7 @@ ROM ファイルが供給されていない GW GUI. 使用する法律で許可�
 
 ### ドライブアライメント診断
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-drive-alignment-en.png" alt="ドライブアライメント診断" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-drive-alignment-en.png" alt="ドライブアライメント診断" width="62%"></p>
 
 ドライブアライメント解析の繰り返し読み出しを実行します。 それはトラックの選択、回転および読まれた計算、解読のフォーマット、未加工フラックス、索引、速度を支えます、 PLL、密度ピン、堅いセクター、 TG43、および逆データ オプション。 具体的な作業には、適切なリファレンスメディアとハードウェアの知識が必要です。
 
@@ -625,7 +625,7 @@ ROM ファイルが供給されていない GW GUI. 使用する法律で許可�
 
 ### ハードウェア ピン
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-hardware-pins-en.png" alt="ハードウェア ピン" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-hardware-pins-en.png" alt="ハードウェア ピン" width="62%"></p>
 
 サポートされているコントローラーピンの読み込みや変更。 ピンを選択します。 **変更ピン ** 値を書くときだけ、選択します ** 高いレベル** 意図したハードウェア操作で必要な場合。
 
@@ -633,7 +633,7 @@ ROM ファイルが供給されていない GW GUI. 使用する法律で許可�
 
 ### リセットコントローラ
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-reset-controller-en.png" alt="リセットコントローラ" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-reset-controller-en.png" alt="リセットコントローラ" width="62%"></p>
 
 リセット Greaseweazle コントローラー。 コントローラーが検出されたが正常に応答しなくなった場合に使用します。
 
@@ -641,7 +641,7 @@ ROM ファイルが供給されていない GW GUI. 使用する法律で許可�
 
 ### ディレイ
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-delays-en.png" alt="コントローラーの遅延" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-delays-en.png" alt="コントローラーの遅延" width="62%"></p>
 
 選択、ヘッドステップ、決済、モーター、自動選択、書き込みタイミング、インデックスマスクの遅延など、コントローラーのタイミング値を読み、変更します。 変更する値だけを有効にします。
 
@@ -649,7 +649,7 @@ ROM ファイルが供給されていない GW GUI. 使用する法律で許可�
 
 ### ファームウェア
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-firmware-en.png" alt="ファームウェア更新" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-firmware-en.png" alt="ファームウェア更新" width="62%"></p>
 
 コントローラーのファームウェアを更新します。 **bootloaderの更新** 明示的に危険としてマークされ、公式のファームウェアの手順がそれを必要とする場合を除き、無効にする必要があります。 更新中にコントローラを切断しないでください。
 
@@ -659,7 +659,7 @@ ROM ファイルが供給されていない GW GUI. 使用する法律で許可�
 
 操作履歴を開き、保存したログを操作で検査します。
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/operation-history-en.png" alt="運用履歴" width="68%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/operation-history-en.png" alt="運用履歴" width="68%"></p>
 
 左側のログを選択し、その内容を表示します。 **エクスポート** 診断またはサポートのためのコピーを保存します。 パスとコマンドラインは、個人フォルダ名を含む可能性があるため、共有する前にログをエクスポートしたことを確認します。
 
@@ -673,7 +673,7 @@ ROM ファイルが供給されていない GW GUI. 使用する法律で許可�
 
 ## 適用データおよび携帯用使用
 
-GW GUI アプリケーションバイナリからユーザーデータを分離します。 選択したパッケージとモード、設定、ログ、ダウンロードしたツール、エミュレータコンポーネント、キャプチャ、状態、および機械構成は、アプリケーション内で保存されます。 `Data` 設定されたユーザー・データの場所のディレクトリか。
+Retro Media Lab アプリケーションバイナリからユーザーデータを分離します。 選択したパッケージとモード、設定、ログ、ダウンロードしたツール、エミュレータコンポーネント、キャプチャ、状態、および機械構成は、アプリケーション内で保存されます。 `Data` 設定されたユーザー・データの場所のディレクトリか。
 
 ポータブルインストールを交換または移動する前に、アプリケーションフォルダを一緒に保持し、バックアップします。 `Data` フォルダ。 個々のファイルを移動しないでください `lib`, アプリケーションは、その構造から独自のサードパーティのライブラリを解決するため.
 
@@ -762,7 +762,7 @@ GW GUI アプリケーションバイナリからユーザーデータを分離�
 4. コントローラーの状態を確認し、設定を運転して下さい。
 5. ログイン **コントローラ情報** 検出が成功すると、コマンドが失敗します。
 
-それでも現れない場合は、別の直接お試しください USB 港およびケーブル、そしてrescan。 新しく検出されたシリアルデバイス用のWindowsデバイスマネージャを確認してください。 Windows に表示されるコントローラが、 GW GUI 通常は、忙しいポート、ステープル構成、またはホストツールの問題にポイントします。 Windowsポイントから欠損するコントローラー USB、力、運転者またはハードウェア。
+それでも現れない場合は、別の直接お試しください USB 港およびケーブル、そしてrescan。 新しく検出されたシリアルデバイス用のWindowsデバイスマネージャを確認してください。 Windows に表示されるコントローラが、 Retro Media Lab 通常は、忙しいポート、ステープル構成、またはホストツールの問題にポイントします。 Windowsポイントから欠損するコントローラー USB、力、運転者またはハードウェア。
 
 ### `gw.exe` 見つけることができません
 
@@ -772,7 +772,7 @@ GW GUI アプリケーションバイナリからユーザーデータを分離�
 
 ### 操作は間違ったエンジンを使用します
 
-オープン **オプション > エンジン** そしてその厳密な操作に割り当てられたエンジンを点検して下さい。 GW GUI 他のエンジンに沈黙的に落ちません。
+オープン **オプション > エンジン** そしてその厳密な操作に割り当てられたエンジンを点検して下さい。 Retro Media Lab 他のエンジンに沈黙的に落ちません。
 
 エンジンの設定は別々です。コンバージョンエンジンの変更は読み取り、書き込み、または Disk Explorer. オプションを保存した後、失敗した操作を再開し、生成されたコマンドをコンソールで確認します。
 
@@ -815,7 +815,7 @@ GW GUI アプリケーションバイナリからユーザーデータを分離�
 
 ## 用語集
 
-| 用語集 | 意味で GW GUI |
+| 用語集 | 意味で Retro Media Lab |
 |---|---|
 | コントローラー | ザ・オブ・ザ・ Greaseweazle ハードウェア インターフェイスは接続しました USB |
 | ドライブ | コントローラーに取り付けられた物理フロッピードライブ |

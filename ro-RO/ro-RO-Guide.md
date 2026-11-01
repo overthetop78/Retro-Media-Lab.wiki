@@ -1,8 +1,8 @@
-[🌐 Languages / Langues](https://github.com/overthetop78/GW-GUI/wiki/Home)
+[🌐 Languages / Langues](https://github.com/overthetop78/Retro-Media-Lab/wiki/Home)
 
-# GW GUI Ghid utilizator
+# Retro Media Lab Ghid utilizator
 
-GW GUI este o aplicație Windows pentru citirea, scrierea, convertirea, inspecția și emularea imaginilor cu dischetă. Poate controla Greaseweazle hardware, lucrați cu fișiere de imagini de disc prin motorul său intern, și executați configurații de mașini emulate salvate.
+Retro Media Lab este o aplicație Windows pentru citirea, scrierea, convertirea, inspecția și emularea imaginilor cu dischetă. Poate controla Greaseweazle hardware, lucrați cu fișiere de imagini de disc prin motorul său intern, și executați configurații de mașini emulate salvate.
 
 Acest ghid descrie interfața engleză afișată în versiunea curentă a aplicației. Acesta este scris ca sursă a manualului de utilizator imprimat: capturi de ecran ilustrează controalele, în timp ce textul din jur explică ce să aleagă, de ce să-l aleagă, și cum să verifice rezultatul.
 
@@ -10,7 +10,7 @@ Acest ghid descrie interfața engleză afișată în versiunea curentă a aplica
 
 ### Cum să utilizaţi acest ghid
 
-Dacă aceasta este prima dată când utilizaţi GW GUI, complet [Începem](#getting-started), apoi urmați [Citirea unui disc](#reading-a-disk)Dacă aplicaţia este deja configurată, mergeţi direct la capitolul operaţiunii pe care doriţi să o efectuaţi. Capitolele opțiunilor servesc ca referință atunci când o procedură vă cere să modificați o unitate, motor, profil sau setare emulată-mașină.
+Dacă aceasta este prima dată când utilizaţi Retro Media Lab, complet [Începem](#getting-started), apoi urmați [Citirea unui disc](#reading-a-disk)Dacă aplicaţia este deja configurată, mergeţi direct la capitolul operaţiunii pe care doriţi să o efectuaţi. Capitolele opțiunilor servesc ca referință atunci când o procedură vă cere să modificați o unitate, motor, profil sau setare emulată-mașină.
 
 Numele interfeței sunt afișate în **aldine**. Numele fișierelor, căile, comenzile și valorile literale sunt afișate ca `code`. Note explica comportamentul normal; avertismentele identifica operatiunile care pot modifica un disc, controler sau configuratie stocata.
 
@@ -40,7 +40,7 @@ Numele interfeței sunt afișate în **aldine**. Numele fișierelor, căile, com
 
 ## Înțelegerea fluxului de lucru
 
-GW GUI separă operațiunile cu disc fizic de operațiunile cu fișiere de imagine:
+Retro Media Lab separă operațiunile cu disc fizic de operațiunile cu fișiere de imagine:
 
 | Gol | Intrare | Rezultat | Pagina recomandată |
 |---|---|---|---|
@@ -63,7 +63,7 @@ Pentru conservare, face mai întâi o captură brută și păstrați-l neschimba
 - O cale configurată către `gw.exe` atunci când se utilizează Greaseweazle Host Tools Motor.
 - Obţinute legal ROM fișiere atunci când o mașină emulată le necesită.
 
-Cererea verifică durata de funcționare necesară .NET la pornire. Dacă lipsește, urmați prompt instalarea, apoi reporniți GW GUI.
+Cererea verifică durata de funcționare necesară .NET la pornire. Dacă lipsește, urmați prompt instalarea, apoi reporniți Retro Media Lab.
 
 ### Înainte de conectarea hardware-ului
 
@@ -75,11 +75,11 @@ Verificați următoarele înainte de a efectua o operație fizică-disc:
 4. Confirmă că dimensiunea și densitatea motorului se potrivesc discului.
 5. Dacă este posibil, protejați discul sursă.
 
-GW GUI nu pot preveni daunele cauzate de cablare incorectă, de o putere necorespunzătoare sau de o unitate nesigură mecanic. Testul hardware necunoscut cu un disc de consum mai întâi.
+Retro Media Lab nu pot preveni daunele cauzate de cablare incorectă, de o putere necorespunzătoare sau de o unitate nesigură mecanic. Testul hardware necunoscut cu un disc de consum mai întâi.
 
 ### Prima lansare
 
-1. Deschide `gwgui.exe`.
+1. Deschide `retromedialab.exe`.
 2. Deschide **Opțiuni**.
 3. În **Controloare și unități** Scanează după controler şi configurează unitatea.
 4. Verificați sau selectați calea spre `gw.exe`.
@@ -92,7 +92,7 @@ Un setup de lucru ar trebui să arate controlorul și conduce în bara de stare,
 
 ### Alegerea unui motor
 
-GW GUI pot expune mai mult de o implementare pentru unele operațiuni. ă **Greaseweazle Host Tools** motorul invocă configurația `gw.exe`; intern GW GUI mânerele motorului care funcționează în cadrul aplicației. Selectarea motorului este explicită și independentă pentru citire, scriere, conversie și Disk Explorer. Dacă o operațiune nu este susținută de motorul selectat, GW GUI raportează această stare în loc să schimbe automat motoarele.
+Retro Media Lab pot expune mai mult de o implementare pentru unele operațiuni. ă **Greaseweazle Host Tools** motorul invocă configurația `gw.exe`; intern Retro Media Lab mânerele motorului care funcționează în cadrul aplicației. Selectarea motorului este explicită și independentă pentru citire, scriere, conversie și Disk Explorer. Dacă o operațiune nu este susținută de motorul selectat, Retro Media Lab raportează această stare în loc să schimbe automat motoarele.
 
 ## Fereastra principală
 
@@ -129,7 +129,7 @@ Partea stângă a barei de stare identifică unitatea fizică activă. Centrul a
 
 Deschide **Citit** fila pentru a captura un discheta fizica ca o imagine.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-read-en.png" alt="Citiţi fila" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-read-en.png" alt="Citiţi fila" width="78%"></p>
 
 ### Procedura de bază
 
@@ -186,7 +186,7 @@ Dacă citirile repetate diferă, se păstrează fiecare captură brută în loc 
 
 Deschide **Scrie** fila pentru a scrie o imagine existentă pe un disk fizic floppy.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-write-en.png" alt="Scrie fila" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-write-en.png" alt="Scrie fila" width="78%"></p>
 
 ### Procedura de bază
 
@@ -225,7 +225,7 @@ Atunci când motorul susține verificarea, utilizați-l pentru medii importante.
 
 ă **Conversie** fila convertește o imagine sursă în unul sau mai multe formate de destinație.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-conversion-en.png" alt="Conversie filă" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-conversion-en.png" alt="Conversie filă" width="78%"></p>
 
 ### Procedura de bază
 
@@ -263,7 +263,7 @@ O conversie poate completa în timp ce raportează pierderi de informații inere
 
 ă **Vizualizare** fila afișează structura și distribuția datelor unei imagini.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-visualization-en.png" alt="Fila de vizualizare" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-visualization-en.png" alt="Fila de vizualizare" width="78%"></p>
 
 1. Click **Deschide o imagine de disc**.
 2. Păstrează **Detectare automată** activate sau selectați mașina și formatul manual.
@@ -292,7 +292,7 @@ O culoare anomalie este un motiv pentru a inspecta regiunea, nu dovada că discu
 
 ă **Disk Explorer** browsează imagini de disc acceptate ca ierarhie de fișiere.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-disk-explorer-en.png" alt="Disk Explorer tab" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-disk-explorer-en.png" alt="Disk Explorer tab" width="78%"></p>
 
 1. Deschide o imagine existentă sau citeşte un disc.
 2. Păstrează **Detectare automată** activat cu excepția cazului în care aveți nevoie pentru a forța o mașină sau un format.
@@ -316,7 +316,7 @@ Mai întâi confirmați că calea imaginii este corectă. Apoi verificați mași
 
 ă **Unelte** grupuri tab Greaseweazle operațiuni de întreținere.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-tools-en.png" alt="Tools tab" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-tools-en.png" alt="Tools tab" width="78%"></p>
 
 Selectaţi o comandă din lista din stânga, revizuiţi parametrii săi, apoi faceţi clic pe **Execută**. Comenzile distructive sau de schimbare a hardware-ului ar trebui utilizate numai după verificarea controler-ului selectat și conduce.
 
@@ -330,7 +330,7 @@ Dialogurile individuale de diagnostic sunt descrise în [Diagnosticare și într
 
 ă **Emulare ** liste de file salvate configuraţii. Alegeți unul și faceți clic ** Deschide**Fiecare mașină de rulare apare în propria filă.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-emulation-welcome-en.png" alt="Ecran de bun venit emulație" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-emulation-welcome-en.png" alt="Ecran de bun venit emulație" width="78%"></p>
 
 Creează și editează mașini în **Opțiuni > Emulare > Configurații ** şi ** Opțiuni > Emulare > Amiga**.
 
@@ -338,7 +338,7 @@ Dacă nu apare nicio configurație, creați mai întâi una în Opțiuni. O conf
 
 ### Comenzile mașinilor-unelte
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/main-emulation-running-en.png" alt="Mașină emulată" width="78%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/main-emulation-running-en.png" alt="Mașină emulată" width="78%"></p>
 
 Bara de unelte a mașinii de rulare oferă comenzi de putere, pauză, resetare, stare de salvare, stare de încărcare, captură și afișare. De asemenea, arată:
 
@@ -379,7 +379,7 @@ Deschide **Opțiuni** din fereastra principală pentru a configura aplicația.
 
 ### Generale
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-general-en.png" alt="Opțiuni generale" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-general-en.png" alt="Opțiuni generale" width="72%"></p>
 
 ă **Generale** tab conţine:
 
@@ -395,7 +395,7 @@ Actualizările previzualizarea fișierului înainte de crearea oricărui fișier
 
 ### Jurnale
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-logs-en.png" alt="Opțiuni jurnal" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-logs-en.png" alt="Opțiuni jurnal" width="72%"></p>
 
 Logging-ul poate fi configurat independent pentru fiecare operațiune. Pentru fiecare categorie, alegeți dacă să salvați jurnalele, setați o dimensiune maximă a fișierului și decideți dacă jurnalele anterioare ar trebui păstrate. O dimensiune de `0` înseamnă nelimitat. **Deschide dosarul** deschide dosarul jurnal curent.
 
@@ -403,7 +403,7 @@ Activează **Păstrați jurnalele anterioare** pentru lucrări de conservare și
 
 ### Controloare și unități
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-controllers-and-drives-en.png" alt="Controloare și unități" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-controllers-and-drives-en.png" alt="Controloare și unități" width="72%"></p>
 
 Utilizați această filă pentru:
 
@@ -433,15 +433,15 @@ Utilizați controlul gunoiului doar pentru a elimina configurația salvată; nu 
 
 ### Motoare
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-engines-en.png" alt="Selectarea motorului" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-engines-en.png" alt="Selectarea motorului" width="72%"></p>
 
-Alegeți motorul independent pentru citire, scriere, conversie și Disk Explorer. Motorul selectat este utilizat strict: dacă nu poate efectua operațiunea solicitată; GW GUI raportează limitarea în loc să schimbe în tăcere motoarele.
+Alegeți motorul independent pentru citire, scriere, conversie și Disk Explorer. Motorul selectat este utilizat strict: dacă nu poate efectua operațiunea solicitată; Retro Media Lab raportează limitarea în loc să schimbe în tăcere motoarele.
 
 Această independenţă este intenţionată. De exemplu, citirile fizice pot folosi Greaseweazle Host Tools în timp ce conversia imaginii și explorarea utilizează motorul intern. Înregistrați opțiunile motorului într-un profil sau notă de proiect atunci când reproductibilitatea contează.
 
 ### Profile
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-profiles-en.png" alt="Profile" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-profiles-en.png" alt="Profile" width="72%"></p>
 
 Profilele păstrează setările reutilizabile pentru operațiunile de citire, scriere și conversie. Alegeți categoria relevantă pentru a gestiona profilurile sale. Un profil selectat este afişat în bara de stare a ferestrei principale şi în ecranele de operare.
 
@@ -453,7 +453,7 @@ Utilizați profiluri pentru fluxuri de lucru repetabile mai degrabă decât ca c
 
 ### Dosare generale de emulare
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-general-en.png" alt="Opțiuni generale de emulare" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-general-en.png" alt="Opțiuni generale de emulare" width="72%"></p>
 
 Setează dosarul de stocare emulație comună și dosarele implicite pentru capturi și stări salvate. **Deschide dosarul** deschide locația comună în File Explorer.
 
@@ -461,7 +461,7 @@ Păstrați capturi și stări salvate în dosare separate. O captură este o ima
 
 ### Scurtături globale
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-shortcuts-en.png" alt="Scurtături de emulație" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-shortcuts-en.png" alt="Scurtături de emulație" width="72%"></p>
 
 Căutaţi o acţiune sau o misiune cheie, atribuiţi sau eliminaţi comenzi rapide, restabiliţi implicit, şi conflicte clare. Coloana privind statutul identifică sarcinile valabile și contradictorii.
 
@@ -469,7 +469,7 @@ Pentru a schimba o scurtătură, găsiţi acţiunea, faceţi clic **Atribuiți *
 
 ### Configurații salvate
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-emulation-configurations-en.png" alt="Configurații de emulație salvate" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-emulation-configurations-en.png" alt="Configurații de emulație salvate" width="72%"></p>
 
 Această pagină enumeră mașinile salvate. Alegeți o configurație pentru a o edita în **Amiga** tab. Puteți reîmprospăta lista sau șterge configurația selectată.
 
@@ -481,7 +481,7 @@ Interfața curentă oferă detalii Amiga Pagini de configurare. Aceeași structu
 
 ### Generale
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-general-en.png" alt="Amiga configurări generale" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-general-en.png" alt="Amiga configurări generale" width="72%"></p>
 
 Alege Amiga model, salvaţi configurarea, instalaţi sau înlocuiţi versiunea emulator, şi defini foldere implicite pentru hard disk-uri şi alte medii. **Versiune căutare** Interoghează sursa oficială de emulator-versiune.
 
@@ -489,7 +489,7 @@ Alege Amiga model, salvaţi configurarea, instalaţi sau înlocuiţi versiunea e
 
 ### CPU
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-cpu-en.png" alt="Amiga CPU configurări" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-cpu-en.png" alt="Amiga CPU configurări" width="72%"></p>
 
 ă CPU pagina prezintă procesorul selectat de modelul de mașină și oferă o precizie compatibilă; FPU, și alegeri de viteză. Opțiunile care nu se aplică modelului selectat rămân dezactivate.
 
@@ -502,7 +502,7 @@ Pentru o configurație de bază, păstrați modelul derivat CPU şi viteza origi
 
 ### RAM
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-ram-en.png" alt="Amiga RAM configurări" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-ram-en.png" alt="Amiga RAM configurări" width="72%"></p>
 
 Configurează Chip RAM, Încet RAM, Repede RAM, și a sprijinit memoria de expansiune. Mesajele de compatibilitate explică restricțiile pentru mașina selectată, iar memoria configurată totală este afișată în partea de jos.
 
@@ -510,17 +510,17 @@ Configurează Chip RAM, Încet RAM, Repede RAM, și a sprijinit memoria de expan
 
 ### ROM
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-rom-en.png" alt="Amiga ROM configurări" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-rom-en.png" alt="Amiga ROM configurări" width="72%"></p>
 
 Alegeți sistemul Kickstart ROM, opțional extins ROM, și ROM Cheia. Detectat-ROM lista afișează numele, revizuirile și compatibilitatea cu modelul selectat. Alegeți un detector ROM și faceți clic **Utilizare**, sau naviga la un fișier manual.
 
-ROM fișierele nu sunt furnizate de GW GUIUtilizaţi ROM-uri care vă sunt permise legal să utilizaţi.
+ROM fișierele nu sunt furnizate de Retro Media LabUtilizaţi ROM-uri care vă sunt permise legal să utilizaţi.
 
 Lista detectată este preferabilă presupunerii dintr-un nume de fișier: raportează ROM identitatea și revizuirea și evaluează compatibilitatea cu modelul selectat. **Compatibil ** este alegerea normală; ** Parţial compatibil ** indică faptul că ROM poate boot, dar nu se potrivește exact cu mașina. ** Reîmprospătează ** rescanează configuratul ROM locaţii. ** Utilizare** atribuie detectate selectate ROM la configuraţie.
 
 ### Video
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-video-en.png" alt="Amiga configurări video" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-video-en.png" alt="Amiga configurări video" width="72%"></p>
 
 Configurați standardul video, raportul de aspect, rezoluție, modul linie, bordură, rander, adâncimea culorii, cadru sărind peste, gama, și pâlpâire de fixare. Setări suplimentare chipset sunt disponibile mai jos pagina atunci când este susținută de modelul selectat.
 
@@ -541,7 +541,7 @@ Schimbă setările de ecran pe rând. În cazul în care fereastra de emulare de
 
 ### Audio
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-audio-en.png" alt="Amiga configurări audio" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-audio-en.png" alt="Amiga configurări audio" width="72%"></p>
 
 Activează sau dezactivează audio, alege dispozitivul de ieșire și latență, apoi configurează interpolarea; Amiga filtrare, tip filtru, separare stereo, sunet floppy-drive, și CD-audio volum.
 
@@ -549,7 +549,7 @@ Latența inferioară reduce întârzierea, dar poate provoca abandonuri pe un ca
 
 ### Depozitare
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-storage-en.png" alt="Amiga setările de stocare" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-storage-en.png" alt="Amiga setările de stocare" width="72%"></p>
 
 Pagina de stocare enumeră identificatorii dispozitivelor, tipurile, modelele, media asociată și acțiunile disponibile. Adaugă, configurează sau elimină dispozitivele aici. Discurile și CD-urile floppy pot fi introduse sau înlocuite direct de la o mașină de rulare.
 
@@ -557,7 +557,7 @@ Pagina de stocare enumeră identificatorii dispozitivelor, tipurile, modelele, m
 
 ### Tastatură
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-keyboard-en.png" alt="Amiga configurări tastatură" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-keyboard-en.png" alt="Amiga configurări tastatură" width="72%"></p>
 
 Caută Amiga chei și misiuni gazdă, atribui noi chei, elimina cartografii, restabili implicit, sau conflicte clare. Coloana de stare raportează dacă fiecare misiune este valabilă.
 
@@ -565,7 +565,7 @@ Coloana din stânga numește emulat Amiga cheie; **Asociaţie** arată combinaţ
 
 ### Șoarece
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-mouse-en.png" alt="Amiga configurări mouse" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-mouse-en.png" alt="Amiga configurări mouse" width="72%"></p>
 
 Setează viteza fizică a mouse-ului, alege care stick analogic controlează mouse-ul, reglează zona analogică moartă și viteza, și configurează cartografiile mouse-ului. Restaurarea cazurilor implicite sau a conflictelor clare de cartografiere atunci când este necesar.
 
@@ -573,7 +573,7 @@ Cresteti zona moarta daca un controler cauzeaza deriva pointer. Reglaţi viteza 
 
 ### Controlori
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/options-amiga-controllers-en.png" alt="Amiga setări controler" width="72%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/options-amiga-controllers-en.png" alt="Amiga setări controler" width="72%"></p>
 
 Detectează controlorii conectați, atribuie dispozitive și tipuri de controler Amiga porturi, și configurați cartografiere controler și setările turbo-fire. Opțiunile disponibile depind de hardware-ul detectat și de mașina selectată.
 
@@ -585,15 +585,15 @@ Aceste dialoguri sunt deschise din **Unelte ** tab. Fiecare dialog previzualizar
 
 ### Informații privind controlorul
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-controller-information-en.png" alt="Informații privind controlorul" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-controller-information-en.png" alt="Informații privind controlorul" width="62%"></p>
 
 Afișează informațiile raportate de operatorul selectat. Extinde **Producția brută** atunci când aveți nevoie de răspunsul de comandă completă.
 
-Foloseşte asta ca prima comandă de diagnosticare. Un răspuns de succes confirmă că GW GUI poate porni instrumentul gazdă configurat executabil și comunica cu dispozitivul selectat. Înregistrați informațiile despre firmware și hardware înainte de a efectua o actualizare.
+Foloseşte asta ca prima comandă de diagnosticare. Un răspuns de succes confirmă că Retro Media Lab poate porni instrumentul gazdă configurat executabil și comunica cu dispozitivul selectat. Înregistrați informațiile despre firmware și hardware înainte de a efectua o actualizare.
 
 ### USB lățime de bandă
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-usb-bandwidth-en.png" alt="USB lățime de bandă" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-usb-bandwidth-en.png" alt="USB lățime de bandă" width="62%"></p>
 
 Măsuri disponibile USB banda de bandă de comunicare. Utilizați-l pentru a diagnostica transferuri instabile sau nepotrivite USB Conexiune.
 
@@ -601,7 +601,7 @@ Măsuri disponibile USB banda de bandă de comunicare. Utilizați-l pentru a dia
 
 ### Viteza de rulare
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-drive-speed-en.png" alt="Viteza de rulare" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-drive-speed-en.png" alt="Viteza de rulare" width="62%"></p>
 
 Măsoară viteza de rotaţie. Creșterea numărului de măsurători atunci când aveți nevoie de un rezultat mai reprezentativ.
 
@@ -609,7 +609,7 @@ O singură măsurătoare este o verificare rapidă; mai multe măsurători arat�
 
 ### Caută cap
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-seek-head-en.png" alt="Caută cap" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-seek-head-en.png" alt="Caută cap" width="62%"></p>
 
 Mută capul de unitate într-un cilindru selectat. **Permite cilindrilor extremi ** permisele de ședere în mod normal restricționate; și ** Menţineţi motorul activ** lasă motorul pornit în timpul operațiunii. Utilizați poziții extreme numai atunci când procedura hardware necesită în mod explicit acestea.
 
@@ -617,7 +617,7 @@ Căutarea normală este utilă pentru a confirma mișcarea capului sau pozițion
 
 ### Diagnosticul alinierii motorului
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-drive-alignment-en.png" alt="Diagnosticul alinierii motorului" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-drive-alignment-en.png" alt="Diagnosticul alinierii motorului" width="62%"></p>
 
 Rulează citiri repetate pentru analiza de aliniere. Acesta susține selectarea liniei, revoluție și numărătoare de citire, format de decodare, flux brut, index, viteză, PLL, density-pin, hard-sector, TG43, și opțiuni inverse de date. Activitatea de aliniere necesită mijloace de referinţă adecvate şi cunoştinţe hardware.
 
@@ -625,7 +625,7 @@ Rulează citiri repetate pentru analiza de aliniere. Acesta susține selectarea 
 
 ### Piulițe pentru scule
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-hardware-pins-en.png" alt="Piulițe pentru scule" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-hardware-pins-en.png" alt="Piulițe pentru scule" width="62%"></p>
 
 Citeşte sau schimbă un ac de control. Alegeți acul, activați **Schimbare pin ** numai atunci când scrieți o valoare și selectați ** Nivel ridicat** atunci când este necesar pentru funcționarea hardware-ului prevăzut.
 
@@ -633,7 +633,7 @@ Cu **Schimbare pin** dezactivat, comanda interoghează pinul. Aceasta este stare
 
 ### Controlor de resetare
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-reset-controller-en.png" alt="Controlor de resetare" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-reset-controller-en.png" alt="Controlor de resetare" width="62%"></p>
 
 Resetează Greaseweazle Controler. Utilizați acest lucru atunci când controlorul este detectat, dar nu mai răspunde în mod normal.
 
@@ -641,7 +641,7 @@ Aşteptaţi ca orice operaţiune activă de disc să se termine înainte de rese
 
 ### Întârzieri
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-delays-en.png" alt="Întârzieri ale controlorului" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-delays-en.png" alt="Întârzieri ale controlorului" width="62%"></p>
 
 Citeşte sau modifică valorile de timp ale controlerului, inclusiv selecţia, pasul şef, se stabilească, motor, deselecţie automată, sincronizarea scrierii şi întârzierile cu masca index. Activaţi numai valorile pe care intenţionaţi să le modificaţi.
 
@@ -649,7 +649,7 @@ Câmpurile necontrolate lasă neschimbată valoarea corespunzătoare a controlor
 
 ### Firmware
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/tool-firmware-en.png" alt="Actualizare firmware" width="62%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/tool-firmware-en.png" alt="Actualizare firmware" width="62%"></p>
 
 Actualizează firma de control. **Actualizează bootloader** este marcat în mod explicit ca fiind riscant și ar trebui să rămână dezactivat, cu excepția cazului în care procedura oficială de firmware o cere. Nu deconectați controlerul în timpul unei actualizări.
 
@@ -659,7 +659,7 @@ Actualizează firma de control. **Actualizează bootloader** este marcat în mod
 
 Deschide istoricul operaţiunii pentru a inspecta jurnalele salvate prin operaţiune.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/GW-GUI/images/operation-history-en.png" alt="Istoricul operațiunii" width="68%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/overthetop78/Retro-Media-Lab/images/operation-history-en.png" alt="Istoricul operațiunii" width="68%"></p>
 
 Alegeți un jurnal din stânga pentru a-i afișa conținutul. **Exportă** păstrează o copie pentru diagnostic sau suport. Căile și liniile de comandă pot conține nume de dosare personale, astfel încât să revizuiască jurnalele exportate înainte de a le partaja.
 
@@ -673,7 +673,7 @@ Atunci când se compară două încercări, verificați dacă operatorul, unitat
 
 ## Date de aplicare și utilizare portabilă
 
-GW GUI păstrează datele utilizatorului separat de binarele aplicației. În funcție de pachetul și modul selectat, setările, jurnalele, instrumentele descărcate, componentele emulatoare, capturile, stările și configurațiile mașinilor sunt stocate fie în aplicație `Data` directorul sau în locaţiile configurate de utilizator-date.
+Retro Media Lab păstrează datele utilizatorului separat de binarele aplicației. În funcție de pachetul și modul selectat, setările, jurnalele, instrumentele descărcate, componentele emulatoare, capturile, stările și configurațiile mașinilor sunt stocate fie în aplicație `Data` directorul sau în locaţiile configurate de utilizator-date.
 
 Înainte de a înlocui sau muta o instalație portabilă, țineți dosarul complet de aplicare împreună și înapoi în sus `Data` Dosar. Nu muta fișierele individuale din `lib`, deoarece cererea își rezolvă propriile biblioteci și terțe părți din această structură.
 
@@ -762,7 +762,7 @@ Imaginile de disc pot fi mult mai mari decât setările. Magazin de masterat de 
 4. Verifica starea controlerului și configurarea motorului.
 5. Fugi! **Informații privind controlorul** dacă detectarea reușește, dar comenzile nu reușesc.
 
-Dacă încă nu apare, încercaţi un alt direct USB Port și cablu, apoi rescan. Verificați Windows Device Manager pentru un dispozitiv serial nou detectat. Un controler vizibil pentru Windows, dar absent de la GW GUI de obicei, indică un port ocupat, configurare vechi, sau problema Host Tools; un controler absent din Windows puncte la USB, putere, conducător auto, sau hardware.
+Dacă încă nu apare, încercaţi un alt direct USB Port și cablu, apoi rescan. Verificați Windows Device Manager pentru un dispozitiv serial nou detectat. Un controler vizibil pentru Windows, dar absent de la Retro Media Lab de obicei, indică un port ocupat, configurare vechi, sau problema Host Tools; un controler absent din Windows puncte la USB, putere, conducător auto, sau hardware.
 
 ### `gw.exe` nu poate fi găsit
 
@@ -772,7 +772,7 @@ După selectarea acestuia, executați **Informații privind controlorul**. Dacă
 
 ### O operațiune folosește motorul greșit
 
-Deschide **Opțiuni > Motoare** și verificați motorul atribuit acestei operațiuni exacte. GW GUI nu cade în tăcere înapoi la celălalt motor.
+Deschide **Opțiuni > Motoare** și verificați motorul atribuit acestei operațiuni exacte. Retro Media Lab nu cade în tăcere înapoi la celălalt motor.
 
 Setările motorului sunt separate: schimbarea motorului de conversie nu modifică citirea, scrierea sau Disk Explorer. Redeschide operaţiunea eşuată după salvarea opţiunii şi confirmă comanda generată în consolă.
 
@@ -815,7 +815,7 @@ Repetați citire la un nou nume de fișier, creșteți revoluțiile, după caz, 
 
 ## Glosar
 
-| Termen | Semnificație în GW GUI |
+| Termen | Semnificație în Retro Media Lab |
 |---|---|
 | Controlor | ă Greaseweazle interfață hardware conectată peste USB |
 | Condu | Drive-ul floppy fizic atașat la controler |
